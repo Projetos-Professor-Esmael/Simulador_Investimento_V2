@@ -1,55 +1,141 @@
 {
- "generated_at": "2026-12-04T07:29:55.972237+00:00",
+ "generated_at": "2026-12-04T17:42:43.751918+00:00",
  "indicators": {
   "selic": {
    "v": 13.75,
    "d": "09/12/2026"
-  },
-  "cdi": {
-   "v": 13.65,
-   "d": "02/12/2026"
   },
   "ipca12": {
    "v": 4.63,
    "d": "01/10/2026"
   },
   "dolar": {
-   "v": 5.6065,
-   "d": "03/12/2026"
+   "v": 5.6934,
+   "d": "04/12/2026"
   }
  },
  "items": [
+  {
+   "title": "Dólar sobe quase 2% e vai a R$ 5,68 com dúvidas sobre o pacote fiscal",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR2FfRHcyX1ZzN1E5UVE4SFA2bzcwMWdNV205LS1yY0hmVWVBOHFvWDhIdm9HZGNQQ1BaZU1HYzlRS2NpWUZkTUlBelBhQmRxWUV5WE02MWRCOTBSU0w4QUgxTjQ4dXVpQ24tVGI0R29jbTVqVUNtcmxGNlFZODUxeFdrM3BIS1Z1WjBURERqMmlTUGJ1d2N6THFvb2JqSmw5ZVFZX2l5YjVsQWt5NWc?oc=5",
+   "source": "WebTV Paracatu",
+   "published": "2026-12-04T14:33:05+00:00",
+   "image": "",
+   "sources": 3,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa tem alta modesta com cautela sobre medidas fiscais e dados dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51Y3p1NDVrR2lNM1pMcV9RQjU2MVFoem5HSEFIZGdBa1RsUzRNd3h3ZlpfRWVLS0Y3VHRRM3FnVFJiMzNrbk01STA4UjVLbHo3Qzh6dk1SY1dCc2lFVFg5QTN1WDFNaFI5M1BhS054bmw0dGx2TXNn?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-04T14:18:34+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar sobe com frustração fiscal e expectativa pelo payroll",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0k1cXViOWVsNjlKbFNSa2lwMkdpN1laaHk4aWlQRS1nVmdyc2VWV2NSdlY4Wm5GaXhIRGFOaUlRa1RackZOUUFJS0pPM3VSdm1Zb3BuRFc0VXcxZ2tIT2dsdGxDNm9xRk1RdmtMZ2FJMFBnUkt2eFh2NDU0ZTRON1VBcHY5SUhPVEc1S0FRVHJCNXlxZWZsc3dSZXFLU0hm?oc=5",
+   "source": "Times Brasil | CNBC",
+   "published": "2026-12-04T13:18:00+00:00",
+   "image": "",
+   "sources": 3,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Taxas de juros sobem com moderação ante fechamento, em linha com dólar",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3lfVi1TNnVuMGdSYVN5a3F4QzdRU2FMN3duWXVwQzBheVIxYjdRRFJ1LVJNSmxPRktJS1pwLVB5SWttQ3dsSzB3UWlvVGlaX1VxeWVwQ3IzSUlzTjhLdV95c3Z2b29MZVk0LVFHakd0dllkZGE3ZU1tRi1sSU1Ibi02Y0tqREFSVFJlZk00WHNfR3BNaEFjVDMxc1JLYVhEZVRwbEJoREdrTVV4ZTk2NkxJUldrYmPSAbcBQVVfeXFMTTd5X1YtUzZ1bjBnUmFTeWtxeEM3UVNhTDd3bll1cEMwYXlSMWI3UURSdS1STUpsT0ZLSUtacC1QeUlrbUN3bEswd1Fpb1RpWl9VcXllcENyM0lJc044S3VfeXN2dm9vTGVZNC1RR2pHdHZZZGRhN2VNbUYtbElNSG4tNmNLakRBUlRSZWZNNFhzX0dwTWhBY1QzMXNSS2FYRGVUcGxCaERHa01VeGU5NjZMSVJXa2Jj?oc=5",
+   "source": "Folha PE",
+   "published": "2026-12-04T12:55:00+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Dólar sobe e Bolsa avança após divulgação de dados do emprego nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVXVhOUJQY29JRkxsWm9JMXVoRXFWZFpUODQwUVBURkFYSjQwWjd4RW52aE5jQjVhRVBuT2U5YnNtY1d6T3liUWVsbWNUc2lQVFZwS2xnV3h3Z3VjSEVBaUxQd3hoX1VITmNBRzFQNmtrNllTUmlBblppV3UwUHdjLTk3bXJhcEpWVXZJMzdLV3I3QnBEV0Yzd0dtYUk1M0ZRbmx4X1hnSGV0TndCbWdtdWRYT01tajVmdmtRWjlJbENxYjB2V1oyRTE5TDk5NWJHRlE?oc=5",
+   "source": "Folha de S.Paulo",
+   "published": "2026-12-04T12:52:00+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa futuro cai 0,57% antes do payroll dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTkpIczhHVG1KbVBMeEYydVc0T0t3WWFhT1g4LU9BclZLOENhMTBxWHlCVGRrUlVwMG8zODBpSGVxN010dVV0c2ZwVGltQlc5Yi1sbXo3b0pMOEZoRFJpLTFRcHN6aHZnM0ZYb2Y0clNfNmxfcDExTFNzNzhWM01PV1pRY0hFSVdjRFp5RXRRajlKM01oaHpuZ05Hcw?oc=5",
+   "source": "ativovirtual.com.br",
+   "published": "2026-12-04T12:32:18+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar e Ibovespa operam em alta, de olho em dados de emprego nos EUA e pacote fiscal no Brasil",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/dolar-ibovespa.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-04T12:00:20+00:00",
+   "image": "https://s2-g1.glbimg.com/5b3No2jzOqlFV_iL1WjQlBxTNwQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/f/D/MS4yEaTkqIFoMjdGfx3A/2025-12-31t181616z-716243511-rc2tria44ux8-rtrmadp-3-usa-moneymarket-liquidity.jpg",
+   "sources": 2,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dúvidas sobre segunda etapa do ajuste fiscal pressionam dólar e juros",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaExFZFlYTldNYl9kVmlJMWMyY0kyVmhFQVB6bzMzSzk3blN1SGprbVpCLWZlekdhSnZHZnNvMXV1eXUyRmJqa3Z4eWNnZ2FxMGlWeUtQNDZYTzdETXRQd2tOVVFfbUFWUmRNMDJDVURwVW1sd04tOUhrX1lsd1BXNWIwMGxMb3NFY2FOSHBvaVBVdHZQcl9ZNlhJcWtJZW5MYUEtOXkzVDA1cjNWanc?oc=5",
+   "source": "Canal Rural",
+   "published": "2026-12-04T11:39:56+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar sobe 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEE5R3JzcURpRUJEOGlncGNNWnJJc19pYzVKUWN3d2h4ZkE4b3VvVkdpVGRvUkNGMDBRTFpJdFpFcWdadmttN2JiX3pqaGdKQ1UtNU0tc3lla3hnZ3o0VHVGV2NuOGt2VTVIX2lCdUhhSFl3R1BpWjRrbEJnZEp1eVltMnR6UkFRYUJPWDFXRQ?oc=5",
+   "source": "Notícia Toda Hora",
+   "published": "2026-12-04T11:30:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 2,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
   {
    "title": "Dólar tem 4ª alta seguida e fecha a R$ 5,68; Ibovespa cai 1,11%",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMWNyUWE1Wlg4VXlYMi1SMkV5QUZMRk1wa243bXpMSDBrY1B6S0F6U3lZZzVoSlYwSWh0ZldkaDZRNHV1N3ptYVJYMld5ejh4M0dkR1NHY2hSc1VlTXM0RVY4V1cwams2dFktLVFoelRULU4zUmFFU0p5UXgtb0dvTloxejlXZFlxaDh3UzhKd1VaTkhvQmhnN2JYd0VUc2VxMHFn?oc=5",
    "source": "brasilagro.com.br",
    "published": "2026-12-04T06:37:17+00:00",
    "image": "",
-   "sources": 4,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar dispara e bolsa recua em dia de tensão fiscal no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVmM3alF3R0pFMDI0UHBGUHR6TFVJUlBWS2pUQXpEVEFPN2pVNWh4YnFUSDZXVmtQQlFGdG9wSTZCRDdtX1dwNks3WTZTbVIzMFNoRWJ5WW5GemhCN1RjVnZucGI3aEtXR0tSTlc4QkttUFdwR1lESlI4VTlnMkZ5UVNOa3BDdkxRV1BFNTJrVFc?oc=5",
-   "source": "Metrô News Jornal",
-   "published": "2026-12-04T00:04:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 2,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar fecha em alta de 1,77%, cotado a R$ 5,68",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Na1lpSWtYbHB1M21GMjhjNUFaeG9mcGFWT0NQdFRlQmJMbUVQb2Zmall4WHN0MS10a2RqX0EtbmVfRElYNkloZW9aa2g4bjV3RjhjSHFGR2h0WFBSVjQyUUhkTDBGcUNUTHJaZnVsR016SEhxWlBybTNlTERPTXc?oc=5",
-   "source": "Pleno.News",
-   "published": "2026-12-03T23:00:00+00:00",
-   "image": "",
    "sources": 3,
    "category": "Câmbio",
    "assets": [
@@ -57,23 +143,10 @@
    ]
   },
   {
-   "title": "Dólar vai a R$ 5,68 com dúvidas sobre ajuste fiscal; Bolsa recua 1,1%",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU3hNR2tnbFN3bHNTM3hUbmQ4RkI0cFRRWU5jVE9nU0VsNTJ3TDBOUzVnZWROeldZWENmaGRLQzhUSTlhX3BvcGNhWXA4b21iLUZ0UWpzeFJqUjByOVd5ZFB0SU11NWRyWXl2bmY1WncxRUVNNTlyRzJCa1Vzd0o3aWVpVWQ0al9JQjI1VGhBajh0WV80Vmd4TGRKQ3dZUFMwcXk1T3l5WXAtS1VaZ2dUSE9XLUZ6N1NR?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-03T22:58:19+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa pode chegar a 300 mil pontos com Trabuco à frente da Fazenda, afirma gestor",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObFM5T2NDNXpLc0lPdUdtaVVQSFFiMTBhOGNPMWkzeU1DVU5wTk5DdklWM2Q1TDJ0Z3N0cjlOWmdMNXBqUDFEQ3dpRTdyQl9tS2JETWhReFd4c0NvVUFQc0ZuSHlabnh2SV9QUzJLdWxheEN0Y2JKSVo2YTQ1SWVIWExmLXNsY0pFUzQ2SF8wcHdlX29BR1ZVdzFNbjQxVkExZ3NrR0xPZVdNb2RlWXdncENjVzh1ZHdVUWU4?oc=5",
-   "source": "Brasil 247",
-   "published": "2026-12-03T22:25:54+00:00",
+   "title": "Ibovespa registra 3ª queda seguida sem anúncio de novas medidas fiscais",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNlV5NG9jZ2xiMk9ZLXJZRmZZSU94djlEaXpqVnFZZ2t6S0hPWkxoV0RMNGxjTkhtZDFqMVV1Y2xZckM2aVlxX25DNklkeDBjR1kzaGhjTmtoS013OXdhOXRkVVZJbjIzNmpLYVNSaVBsOExISkZwY2pMODROU2Z6Mkpn0gGHAUFVX3lxTE9EVEh4anV2cXJ5aHlGVHZ4QXhFeGd5NDR4VkVFMUZ0N3Ztb2RYNnVCa3lDcWFqY2kxUXBGOXhST2cxNkx3Z3dJNjg4a3I4aHhIX0dkQzJuVHZmZVNzQlU1R2lnTjVJN2NOS1lOWFdtMzdYYUo3SlFjd3ZVOXNQeHRKdkQ4ajQ4VQ?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-03T21:31:32+00:00",
    "image": "",
    "sources": 2,
    "category": "Empresas",
@@ -82,82 +155,20 @@
    ]
   },
   {
-   "title": "Ibovespa tem 3ª queda seguida sem anúncio de novas medidas fiscais",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wODhxQjdUTW1KSF9DSFBzQzlMbWw1emJSS2RMdXdVZjhFSHdlVi1YRHN5SDRnZFYtYW9kN2pzU0o1eVVDaURKdzNpOURRLW05MjJEMVZuaGxrazBOWXQ0clpVa1NmemU5TnNsbnkxakpSWkhwVm9n?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-03T21:34:17+00:00",
-   "image": "",
-   "sources": 6,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar sobe e Bolsa cai com investidores atentos a novo ajuste fiscal",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbGxuNF9USWhiUEpXdUJBZzM4UkdlbUJ5VFg2TlhTWlg3MGVudE51SXlib08yaVdNX05LWW5zeE1MaG1BZFFpUHhXbGFEcFF5RUgzVUt0aW45WVFiOENmWUNjeVI4S2FjLV9oMkJvN29YM1BXdDdiQldXVDk1MGpSU2JYcEtOSlZrYk50azFuZ0NQMERXX0hsdGgtYWJ1Vk5MYXltT3Roa0toTHd3VkZQYWFR?oc=5",
-   "source": "Poder360",
-   "published": "2026-12-03T20:19:56+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar sobe e Ibovespa cai com exterior e transição na Fazenda no radar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFwQW9lbGJCWC01MUZBV0ZpbnItSVpNVUtQREFveENscVpNQjFPa0ptN0JhaDhBYkdHZ0ZlbXd4c3JkX1Fwc2pDcEl2eXpqUVVXaml2QzJyZUNjNzQxY2dMYmZ0YlBuMTNiSk5tZXVhUVM2SnN3?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-03T16:39:41+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Exterior negativo, indústria fraca e cautela fiscal jogam Ibovespa para baixo",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdkZJdV9hZWhNTk1EcG1qX3JhZVh5V1ZnYVNCNkN1QWJvLUFvV0UtMG5GcV9rbjRiTng5SW92dkRwS2dZVkxNb1ZIQWgzRFdObVBaNi1hdlc1VUxGMEdFZXFTdWktejdhM1dsQXFxNENaTWNVVlFJdGlFVXBxWi11RFdoZllaUU81S0YyeURObFpINGg4aGFNai1JQlVJckNYZ01Pc01WMWlqUTRHSFl5Wkx30gGyAUFVX3lxTE92Rkl1X2FlaE1OTURwbWpfcmFlWHlXVmdhU0I2Q3VBYm8tQW9XRS0wbkZxX2tuNGJOeDlJb3Z2RHBLZ1lWTE1vVkhBaDNEV05tUFo2LWF2VzVVTEYwR0VlcVN1aS16N2EzV2xBcXE0Q1pNY1VWUUl0aUVVcHFaLXVEV2hmWVpRTzVLRjJ5RE5sWkg0aDhoYU1qLUlCVUlyQ1hnTU9zTVYxaWpRNEdIWXlaTHc?oc=5",
-   "source": "Folha PE",
-   "published": "2026-12-03T15:17:45+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar tem leve alta e fecha a R$ 5,58; Ibovespa recua 1,15%",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1FpUVE2QkMyMjRYT0VkS28weC1uQjJYN3QxQ0JvMHB2cDM0Wkk5SEVaVllIN0dtT1c2eTFpVkVXMVNYdUJfX0xNSkJ4X3pHYWlmX1g4b0diOW9tVE1Ca2Nvb3ZvaTFiRVNBbTdmdXlzM0hNZlcyMC16MzZpRUQ1eGwzd3RaUE4zR3JpVnhWSlA5dmxIeHd3SFhGT2pjMEE?oc=5",
-   "source": "brasilagro.com.br",
-   "published": "2026-12-03T08:08:14+00:00",
-   "image": "https://s2-g1.glbimg.com/XNe-iZGShwcfxKKIu_dUZJjCMZA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/A/W/pNqFkwSSG90RoeSZ80Pg/drf20241217001.jpg",
-   "sources": 3,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Saque-aniversário do FGTS: Caixa libera calendário de 2027; veja datas",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/03/saque-aniversario-do-fgts-caixa-libera-calendario-de-2027-veja-datas.ghtml",
+   "title": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
    "source": "g1 Economia",
-   "published": "2026-12-03T03:00:00+00:00",
-   "image": "https://s2-g1.glbimg.com/V5-LQAXgk8-Nopee8MHIAfQX2ds=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/9/kfyrwXTjGb4jZVbeBmjw/videoframe-187523.png",
-   "sources": 2,
+   "published": "2026-12-04T17:37:36+00:00",
+   "image": "https://s2-g1.glbimg.com/G5-RdgfwDYlkKlNcgIuuH23fYwA=/4727x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/C/mHvnpdTz2OAFgf89S8vg/2026-07-23t161059z-1628526678-rc2qjma3ti4v-rtrmadp-3-ecb-policy-banknote.jpg",
+   "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Ibovespa fecha em queda com cautela no exterior e retração da produção industrial",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOGo3WGpHV3lqYW52WU95ajI1YkZxd3FJRjZQWmV3Mk1FSW9VcFRsTnd2OU9tNGsyUGVvQjF5dkV3YTFpdkVPZE1DdEdPaXhCMWE3dmRZWWg5MlZEVVFhWmhNTUVacjF2ZmxqNjRqOHRoOEN4MU9MSXRLWkJxbnNoQzFQUXU5NENYM2llaXhQNFNvWXphdWtpODZFLVYwRHVsTGdkTA?oc=5",
-   "source": "Acia Araçatuba",
-   "published": "2026-12-04T07:07:15+00:00",
+   "title": "AZEV3 sobe 9,1% e DASA3 cai 7,8% nesta sessão; Ibovespa tem alta",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS1I1cnYyT0dkRXc3bE5BOFpJUmpST24xUTdSWGhBeV81SW1KNkE1NTJsS21BbmJJWEN4aFNpbV95Y3JYVWZmSldvM3R0VTNfMGgtZktDckZUUE1VdEFURUVIQ25CUDFMalF6cTA5bVYtemdzNDZXNVVHT2s1Y0EyOXBBSnlzM19KVjQwcG9SMEY2eWp3UmFoeURwdFZKQQ?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-04T17:35:46+00:00",
    "image": "",
    "sources": 1,
    "category": "Empresas",
@@ -166,231 +177,22 @@
    ]
   },
   {
-   "title": "Câmara avança com projeto que prevê até 3 anos de prisão para quem organiza ou divulga rachas",
-   "link": "https://g1.globo.com/carros/noticia/2026/12/04/camara-avanca-com-projeto-que-preve-ate-3-anos-de-prisao-para-quem-organiza-ou-divulga-rachas.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T07:00:02+00:00",
-   "image": "https://s2-g1.glbimg.com/QyQWXHX_c8woyIAflR7TUe0WUc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/6/PInIAGSDawzFKOF5ojEg/fotojet-23-.jpg",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "De conflitos de interesse à resistência da China: o que pode barrar a fusão entre Tesla e SpaceX",
-   "link": "https://g1.globo.com/inovacao/noticia/2026/12/04/de-conflitos-de-interesse-a-resistencia-da-china-o-que-pode-barrar-a-fusao-entre-tesla-e-spacex.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T06:00:00+00:00",
-   "image": "https://s2-g1.glbimg.com/e8ALRBoXDLJZlgYFmfSIWlfTI2g=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/2/YrqHg6RB6vzwrDEksQqw/fotojet-9-.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Dólar atinge máxima de 20 meses antes do payroll; moedas asiáticas caem - Investing.com Brasil",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaW1VQmFwZ2Z0bEZxalpsTmNIRllfa1czSmw3YjZfcHN1cEVWaW9Yall0c2ZIS0ZJLVZhbWJCUXJqaE1TN0NZbURjM1BRNzFwd2tGb1ZlVU9BVUhTdHBVdlAxTm5ZSGczekxldnpqYzVkZ1NRZFc4cmlZalhRWHNfOVcycnJucG5OV2FqaU03ZGJvYmw4dmF4MTFLeGc0b0dWU3ZDNFIxZGE0cjNQNDQtWWo4NFdvZmg5WjJZ?oc=5",
-   "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos",
-   "published": "2026-12-04T05:10:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
-   "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T03:30:00+00:00",
-   "image": "https://s2-g1.glbimg.com/eST-fjbfVOtRL7983dWF5hu94jc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/t/xdZBW3RWeDC1x52jcijA/2026-11-24t130310z-1-lynxnpeman147-rtroptp-4-nvidia-ceo-taiwan.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+   "title": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
    "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
    "source": "g1 Economia",
-   "published": "2026-12-04T03:04:17+00:00",
-   "image": "https://s2-g1.glbimg.com/R8hPlG_cZR-U2I5XFp04whn1n_w=/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/p/U/NQo77ZQaOKcQ5j2QFVeQ/img-facebook.jpg",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Filho de Warren Buffet defende doação de 99,5% da herança para caridade: 'De quanto dinheiro uma pessoa precisa?",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/04/filho-de-warren-buffet-defende-doacao-de-995percent-da-heranca-para-caridade-de-quanto-dinheiro-uma-pessoa-precisa.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T03:00:01+00:00",
-   "image": "https://s2-g1.glbimg.com/bjV4Jc8wE-fvCyC38uu7AamUcJQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/f/BJTW2vR1GQmWd97lUjPA/1900x1900-000000-81-0-0.jpg",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Brasil passa de 47 para 61 bilionários em um ano, e patrimônio do grupo supera R$ 1 trilhão",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/04/brasil-passa-de-47-para-61-bilionarios-em-um-ano-e-patrimonio-do-grupo-supera-r-1-trilhao.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T03:00:00+00:00",
-   "image": "https://s2-g1.glbimg.com/E8LK4BTZ5h-xCehLkbwUKv2jYQA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/j/ekL8YAQbAda81pleSByg/pexels-pixabay-259103.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Dólar vai a R$ 5,686 e Bolsa recua à espera de pacote fiscal",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbzVJVVU1bVhSQVJ5amZNNjNFaW9lSlJRcC1iNzdYSFdoZ3hPaHJGRFpuWWd0d0hzTUk3eTZsZXUzR3IzeG5ZZ0RLVkhCNDFEblZFME90TkdLY05mMDBIcjlmbGZiREpqQ3pLMThQNE5lMW1zbXQwUXhVd0ljb3FCU3VoWUdsTXFWWi1vZ1Fpc29FQ3hhbi1CRQ?oc=5",
-   "source": "Vero Notícias",
-   "published": "2026-12-04T02:00:00+00:00",
-   "image": "",
+   "published": "2026-12-04T17:33:26+00:00",
+   "image": "https://s2-g1.glbimg.com/VsOZ_z8Jmmkb-xfR3atAY2erUHI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/V/uPrfYfSgWYfIBT4KJ5bw/captura-de-tela-2026-12-04-110059.png",
    "sources": 1,
    "category": "Governo e fiscal",
    "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaUtEYnQ5d0JaV0owQ3JNczAxMFE0SUkwYVExeW5STjNIcXk4dDdrTHdfdVBvQXNCR1hHZngtSXgwcEk1bzJpVUM3OHZNZ0tNYzFLbjEzRWJCN3lMSFA1OUxjaGExLURLOUFVeC1lOEI1Vi1lZGNkSUFvVUpxdGRxbzZ5eWRLcS04ekJhNWgybllqUE0?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-04T01:50:05+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "PF, Abin e mais: saiba o que muda com a criação do Ministério da Segurança Pública",
-   "link": "https://www.infomoney.com.br/politica/pf-abin-e-mais-saiba-o-que-muda-com-a-criacao-do-ministerio-da-seguranca-publica/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T01:08:12+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/05/plano-bioeconomia-mc_abr_01042026-2.webp?fit=300%2C225&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
     "acoes"
    ]
   },
   {
-   "title": "Moraes nega pedido da federação PSOL-Rede e mantém o julgamento virtual da Dosimetria",
-   "link": "https://www.infomoney.com.br/politica/moraes-nega-pedido-da-federacao-psol-rede-e-mantem-o-julgamento-virtual-da-dosimetria/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:50:46+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/02092025-pzzb0229.webp?fit=300%2C179&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Fachin prorroga por 60 dias investigação contra Claudio Castro no caso Master",
-   "link": "https://www.infomoney.com.br/politica/fachin-prorroga-por-60-dias-investigacao-contra-claudio-castro-no-caso-master/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:48:39+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/03/FTA20260306208.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Justiça autoriza Discord a retomar lives para maiores de 18 anos",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/justica-discord-lives.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T00:22:06+00:00",
-   "image": "https://s2-g1.glbimg.com/G9FqRhGEi6XbpjI7aPBEXs4fnMY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/8/buPHArRkWwcvnTMZussQ/discord-1200.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Dia de Sorte: confira o resultado do concurso 1363 sorteado nesta quinta-feira (3)",
-   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1363-sorteado-nesta-quinta-feira-3/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:19:15+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Quina hoje, concurso 7177: confira o resultado sorteado nesta quinta-feira (3)",
-   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7177-confira-o-resultado-sorteado-nesta-quinta-feira-3/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:11:30+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/06/Quina-3-e1771069291316.jpg?fit=300%2C175&quality=70&strip=all",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Lotofácil hoje, concurso 3845: confira o resultado sorteado nesta quinta-feira (3)",
-   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3845-confira-o-resultado-sorteado-nesta-quinta-feira-3/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:09:56+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/11-09-2020_loteria-5.webp?fit=300%2C225&quality=70&strip=all",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Mega-Sena hoje, concurso 3094: Confira o resultado sorteado nesta quinta-feira (3)",
-   "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3094-confira-o-resultado-sorteado-nesta-quinta-feira-3/",
-   "source": "InfoMoney",
-   "published": "2026-12-04T00:05:17+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2019/09/mega-sena.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Mega-Sena 3094 acumula e prêmio vai a R$ 130 milhões; confira os números sorteados",
-   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/03/mega-sena-concurso-3094-confira-os-numeros-sorteados.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-04T00:05:06+00:00",
-   "image": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Ibovespa encerra pregão com volume de R$ 26,42 bilhões",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcE1Sc18zVXdxLTVtdVZ5WDJPT3IzMjFZSFVyeEIyalprb2k3RWRydHdubEJZQ3J6ZXBtNGJsUWFlaTVVOWczMUwwRDItRTlSdmVPTThLZk0wcDFESER1ZEljZFA4NnRyWEVfLU5qY2FGT21nTEFFcjFUUmhvRXFLTE0wRng0eDVITnh2dHA4dldad9IBlwFBVV95cUxNVjRzakpucTJVdzJrQzRyZkdXZHVCV2NaelQ1U0h0NmRHSjhCSjJuZHJucjhURG5oUV9xbXNPNmlLVWtvV2FYaWw1MDNLR2tZU3ViZEVSZE92T2xxYWw3U3hhUEZNc1ExWVJPcVVUaVFMT2JYdVB1aVNPUF80VWtrazhoOERQSnFvYW5Fdk5VcDY5aXZaTW1R?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-03T23:35:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar dispara a R$ 5,69 e Bolsa perde 171 mil pontos com temor fiscal",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjFpSXJjajh4X0M3MVNQaS1wbTVVaEdmaHJCRzFHT2toZ2JJeGRnN3NsUGE1YkJya1UtMTdzRTA4TVd4VUk0aWJtdG5XWHB4OFhmU3MzM3VwOHA4U0x1M3d0aFN0bTVrdWF1NjNWcmhFanU3ZkFXb2IwX21OUU5YQlpJVTdERGVfc0sxc0hCQ0R6RmhJYXNQYmRLbjZtT1g0Z0pHSW0wYzdCM29YNmRtbGZn?oc=5",
-   "source": "Campo Grande News",
-   "published": "2026-12-03T23:34:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar fecha a R$ 5,68 com payroll, tecnologia, BIS e euro",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmczVDk4X190OUdRYWlWVXZpT2hhRWpKOTVidmtZN1JLT3NuRDBsSzh3cVlkNXNMUEo3enBkWXhZeUE4Q21GQkpScUljdEg1WU5lWlFvcFE5UERmbGV4TElMSVZBc3NUcU1lbV9rcDMxZ0dhZVhjWE92bTg1ZlVUSl9RSXZyTVhCcnlJc3BVZ0ZKQ1HSAZgBQVVfeXFMUDBpWGUtYW1lMVdTOEhkTExSeUVtV0hOdnRRNFBiaDc3QmNYZ1ZtTDFESHoyR2t3LWZ3YWU1eGJRUWhhb0RHUDRhMW01LUdPUEJSRF92UjRjNDRzZWVyazhLZkEwRkJPOUdQV05lRUQ2bGg2SktfcWlyR2xQYmM1ejFhSmdyLWdWc0YwZDhVOUpnUlozWFZMZFU?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-03T23:20:00+00:00",
+   "title": "1,4190: valorização do dólar canadense coloca suporte importante do USD/CAD em foco",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnFRbVE2Vmg5UV9FLU1HNVc4eEFzT29VOW5tZzh6WlhqblN4d0ZtdDBfUnBadE04TWc3MlFfWl94Y2hfRzF3bUwzT2hXUFpoZzR5Nk5IVWlKcmNRd0VScHRzR2N5cTk4SVhhbVpGdzNXcG9QOXNwdklVZkIyQ2NDVjJEZXpXMmRJaUR5U2h3R1lyWjlJZy10d0lrUm15VUszU055UzdKT2ZSRUE4T3lBbFhGZUd4S3JmNlNvOEg0VnZoVm1xdHc?oc=5",
+   "source": "www.tmgm.com",
+   "published": "2026-12-04T17:33:14+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -399,20 +201,53 @@
    ]
   },
   {
-   "title": "73% dos brasileiros apontam impostos altos como motivo para comprar produtos ilegais",
-   "link": "https://www.infomoney.com.br/brasil/73-dos-brasileiros-apontam-impostos-altos-como-motivo-para-comprar-produtos-ilegais/",
+   "title": "Analistas elegem 10 fundos imobiliários para investir até o fim do ano; veja lista",
+   "link": "https://www.infomoney.com.br/onde-investir/analistas-elegem-10-fundos-imobiliarios-para-investir-ate-o-fim-do-ano-veja-lista/",
    "source": "InfoMoney",
-   "published": "2026-12-03T23:16:43+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2024/07/25marco_101219img_02524494-e1751983556732.webp?fit=300%2C151&quality=70&strip=all",
+   "published": "2026-12-04T17:30:30+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/06/anthony-delanoix-b5POxb2aL9o-unsplash-1.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Governo e fiscal",
+   "category": "Geral",
    "assets": []
   },
   {
-   "title": "Ibovespa sofre 3ª queda seguida e dólar tem alta firme em meio a discussões sobre fiscal",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nQlY5REhHaTlWN0hqQmNpQWdmQ3hpNHc3TEtSUEVKcklucFg2M05VeGJOOFhZWmJQY2p3MXprdk1KMUVBSmw1cUJsTldQWXVjZExDRXVFOTBlUGtKOHJTS3JoRnc4NExpbnFxc2JHdk5adDZEOUh3?oc=5",
+   "title": "Itaú Asset: Quando bolsa, dólar e juros passam a responder à mesma pergunta",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjAwX0Q4eS1hVDdCNUFBYXhWVDVZajZndmhlYldleUlQcGJGb2x2eUdCMlVQcEMyTzR0VGpsZG9MbnVZeW1VNDJpZGpzbDJJc0Q2VUVsWVpFM2xSLVB5cmxENGxMNFl2NWhOSmVjQjFsbTAzdDl5SnV0a3lrVzZ0azNZNlNjZGctcndXUXhCOUpIcjMyTjlzTW9jWlZwM3l3aFNEU2g1cXB3OEN1ZzZXTmtIbk9ndHc?oc=5",
+   "source": "Bora Investir",
+   "published": "2026-12-04T17:26:15+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Desafio para a Previdência: pirâmide etária do Brasil assume forma de barril",
+   "link": "https://www.infomoney.com.br/economia/desafio-para-a-previdencia-piramide-etaria-do-brasil-assume-forma-de-barril/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T17:22:24+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/mulher-aposentadoria-pixabay.jpg?fit=300%2C200&quality=70&strip=all",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "TikTok mostra o que mais fez sucesso em 2026; confira rankings do Brasil e do mundo",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-04T17:17:05+00:00",
+   "image": "https://s2-g1.glbimg.com/-8paVFF5aJr1Rneo2ypDs01quKc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/C/Wgc3ieRJuZVOsUAjObIg/befunky-collage-5-1-.jpg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Dólar zera alta e taxas dos DIs desaceleram em meio a expectativa por pacote fiscal",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92dE1lR2JvQ19SeUZLYTBhT0hJOF92UUFSVTl4a3RNWjVyeE9LSXBGOXNPZFhxd2F2cE1fWUd0R0JWc1BtV29GcnhqTGx2NHlpUXo0UWlsNEI0Z3VLcHc0cnBkS3VKTTdYZDNQMmFEZEE5MWs0bUhr?oc=5",
    "source": "TradingView",
-   "published": "2026-12-03T23:15:04+00:00",
+   "published": "2026-12-04T17:05:30+00:00",
    "image": "",
    "sources": 1,
    "category": "Governo e fiscal",
@@ -422,151 +257,52 @@
    ]
   },
   {
-   "title": "O REAL foi a PIOR moeda do mundo (e você vai pagar por isso)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONl9BLTBJX29SN282bjFUWl9XT3Awa085alNsemp5UTQ1eVVxSXZQdG5EUFExRjIwTVJzQlkwajlDQTkxWUZmVklEQlQxSWZreldrN1VrUGVmU29Lb19UV0NwNW5QUnNRMmlYblB4VWJWc0Z0MWE4VTM4RFE3ZmhTenFIaXZTOU1kckwtUEhFR1NJamk2X1M2cEZITm9lbkhjdTUw?oc=5",
-   "source": "Investidor Sardinha",
-   "published": "2026-12-03T23:15:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": []
-  },
-  {
-   "title": "Muse, a IA da Meta, terá acesso à Shopee e Magazine Luiza para ajudar em compras",
-   "link": "https://www.infomoney.com.br/mercados/muse-a-ia-da-meta-tera-acesso-a-shopee-e-magazine-luiza-para-ajudar-em-compras/",
+   "title": "Como a IA da Meta pode mexer com o negócio de anúncios do Mercado Livre",
+   "link": "https://www.infomoney.com.br/mercados/como-a-ia-da-meta-pode-mexer-com-o-negocio-de-anuncios-do-mercado-livre/",
    "source": "InfoMoney",
-   "published": "2026-12-03T23:08:56+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/09/Meta-Muse.png?fit=300%2C202&quality=70&strip=all",
+   "published": "2026-12-04T17:00:00+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/2025-08-04T200919Z_1_LYNXMPEL730SO_RTROPTP_4_MERCADOLIBRE-ARGENTINA-CEO.jpg?fit=300%2C198&quality=70&strip=all",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Ibovespa recua 1,15% e termina o dia na mínima após divulgação do PIB",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObHo1Y1BsbG5HWVBKa3FPdzg5SjRqaUF3STBTUGVnY0VoclRDRkNHTTc2YkJIaXdHY25IUnpyNkdtanNKMHNkRnFYSGxreTd6RUpxd1J4RUQwajI1dGpFZGVnM3NMMFlxVm10aS1OZVZCU0czdGtaV0pPMDFWRERKcjBEZmZYbEhocXc?oc=5",
-   "source": "Acia Araçatuba",
-   "published": "2026-12-03T23:02:12+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar sobe 1,76% e fecha a R$ 5,686 na véspera de novo pacote fiscal",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHZ2S19NamRuejhwZjdlcy1CcTVPX1NJenhXM3NPQ1VLVWNfRHFGekpuODlMc3JUaGc4OGt3cmV2TnlIZldmWVdzVThNaWhid2ZyTThUTThTSGRyeFRGRkdzVEFzRjZmRG40V1ZDRS1yelF5Mi1tWkF1eFJENDYyS2hEZnBSWTVYNC1GalVESkRScG9KTnc1WTlqQnZ0azBJakl6T2FhQlUtN3Vmb3lfSGtwZWZsZ9IBuwFBVV95cUxQdzc4emQ1R3VLNTB0TmEteWp5V211VHdKeXpYaWxKR1R4dm1iWi13RFJpNmowX25MczhmcWtVV085RjViTEs1R0dGYk1BU09Yc0tiam9SLVZ1T3doOFEzQzlzcUJ5a0QxWVZORzZEdks3WjVQVzZhZ2FkOFRUbzZuRmc2NTJRUEI2Z2xmOUFXblVZSC1kUVZYcnZzd19SZGFpVTgxUzl1V2dLTHYweU83SERuSEc5QlF0R1hR?oc=5",
-   "source": "Diário do Poder",
-   "published": "2026-12-03T23:00:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar dispara 1,77% e fecha a R$ 5,68 em dia de tensão fiscal",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOXE0VUxoeUUzVURKSXU0a0ljSmVvblRLT1VpR2NGdGN2eU5XY1NwRGNQRW10cFZnNFdDZlltZWRuQ29XLTJzc2RoTnZZVmhJeXY5SXRZVDVCNFpqeVk3M29wQjFjRnY0QWhDNVBqaTYwRWZwRTB6bWh0RF8wdzd5Y18xZjFCTDRSWVQxalZjOWJBNDVGcFB5SDFPMGFzX1E5d19wX2kwVDBkYlJZeHhDdjhRVQ?oc=5",
-   "source": "Agência Brasil",
-   "published": "2026-12-03T22:56:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-   "source": "Agência Brasil",
-   "published": "2026-12-03T22:46:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Governo transfere PF para Ministério da Segurança Pública; Abin ficará na Justiça",
-   "link": "https://www.infomoney.com.br/politica/governo-transfere-pf-para-ministerio-da-seguranca-publica-abin-ficara-na-justica/",
+   "title": "De olho na Copa do Mundo Feminina, Bar Brahma Paulista inaugura novo espaço esportivo",
+   "link": "https://www.infomoney.com.br/business/espaco-esportivo-bar-brahma-paulista-abre-portas/",
    "source": "InfoMoney",
-   "published": "2026-12-03T22:41:12+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-03T170212Z_787446644_RC2E0PAEYJ8H_RTRMADP_3_BRAZIL-POLITICS.jpg?fit=300%2C200&quality=70&strip=all",
+   "published": "2026-12-04T17:00:00+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/sports-bar-bar-brahma.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Governo e fiscal",
+   "category": "Geral",
    "assets": []
   },
   {
-   "title": "Políticas ampliam participação feminina e transformam instituições",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/politicas-ampliam-participacao-feminina-e-transformam-instituicoes",
-   "source": "Agência Brasil",
-   "published": "2026-12-03T22:40:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "title": "Fecundidade cai para 1,53 filhos por mulher em 2025, aponta estudo do IBGE",
+   "link": "https://www.infomoney.com.br/economia/fecundidade-cai-para-153-filhos-por-mulher-em-2025-aponta-estudo-do-ibge/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:56:42+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/2180.jpg?fit=300%2C169&quality=70&strip=all",
    "sources": 1,
-   "category": "Empresas",
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-04122026/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:50:49+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Captura-de-tela-2026-08-18-125421.png?fit=300%2C201&quality=70&strip=all",
+   "sources": 1,
+   "category": "Câmbio",
    "assets": [
     "acoes"
    ]
   },
   {
-   "title": "Fechamento: Ibovespa cai firme e perde os 171 mil pontos com dúvidas sobre ajuste fiscal; dólar sobe a R$ 5,68",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNd1RmZlc3Wm11eTVwUUNuMDlmb2RkMWdjdEt1RW1rQmRtOElqTktpZk9Da2ktaWo4LWI3dkJBODdRZEp0WGNoRDZzV3NycUZpU1YwcWdrenhOaFY0LXM0WVdOYnBXeDNTLWxXQkpPVVI2X1JFZGcydF83cUg1N2p3NVZ5YS0tWU9CeEMyZGRzSEEwVW51U09EcllyVnpzN1NhNnRUNVpzbVllVVB1YVo3Q3VPbktHNk1NX1RrRmRDTUxjV2JoazUxUnh5WnlPVUprX19wUlRNYlpHaEMzVEMxbWJvdjBqY3VadnNWTjR5UF94U2VtU2pQYTZZRHBySHpScG5XNHRXOTltQnc?oc=5",
-   "source": "Bom Dia Mercado",
-   "published": "2026-12-03T22:17:17+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa perde 7,6 mil pontos em apenas três pregões; Magalu (MGLU3) desaba - Suno",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZEUxRm5rdGVVMGo0TmJ2QVBod1RMcHZpam8weldJSk8xQl81YTREQnpxNTM2c2pqTTVKRjRWbWFWeE00QUs4YW1HbnBQdUxyS0JRbV9VdHA0aTJkY21YZjJOVkVGTWFLVnV2UTEtRUZ0ZmlTdkM4VkxfcnR4a0w5azVwMHDSAYoBQVVfeXFMTUpzcWpIaFhZcmxXVHlmS2MyT3FnOGdEVkdBam15bFZVbGxDeTRYVExTWElkNjdJNnVlY0M3MVlfc01WdENWa2FvbHhvbjBMbWdnYkhCSzBrTlNacVBwenVMZEdwVnBJOS1WX0xXckY3YU41S0ZTM21abWtSMzViWU9HUGxjRm9WSTJ3?oc=5",
-   "source": "Suno - Investimentos Inteligentes",
-   "published": "2026-12-03T22:13:48+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa recua 1,11% e dólar atinge R$ 5,68 diante de impasse fiscal e retração industrial no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbk5QOWw3WWJtdDBZem9YMGtFbmJvbmhYZFgwR3YzWXIyVUc1MFY0VmNrSklqcVVGUWp2b09JeFlhb01EUW1TXzl0cXRWdzFObmw4VXBvVG4yTmszR3hNWUJIa3l0UEhFdHFFVTdENXhsanByYTM1LWFEYy1vallFS2RGSzVDWFRaWXl3ZWxsSW5va3hIUHBueFl4anZFUkVVdk81dzd4czNDVzdYbk1jRzRTQ0IzS3NkOGJFS1dWcno2T252WWc?oc=5",
-   "source": "Brasil Inovador",
-   "published": "2026-12-03T22:03:49+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,11% com temor fiscal; dólar dispara e chega a R$ 5,68",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzdCRnB5dHpERVd0MHdjMURPNFRzVXFrcEFYUkZpQ2wzbUREVVhMWVlGMHNIcGZXLXlhTHFkX1FXdTQyTG54U3ppaXhGMDdScmN5ZGR3eWhyejBCUkNlMElJRmxRVXgyOXJfM3oyX3dvNmhNNzFITi1PeUNIY1drZDh1dEdUczBQNzExb1oxNFVVM1VraFNhR21oUm05V0o0LTlHajJmS0QyNFh5RElBZQ?oc=5",
-   "source": "Times Brasil | CNBC",
-   "published": "2026-12-03T21:53:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Fechamento (03/12) | Ibovespa recua 1,11%, na terceira queda consecutiva; dólar sobe a R$ 5,6864",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ1VvYTE3b2JyWm5hNDRKbVl1WkpUb1NXWkZmblVzV21ZeVdyVDBNNHkyS0Y1NlRuLXk4SWphTnVIOG1ITVQ2aWpzUTBKeE9BcFlzUHRaWjcxVTFTUFVWc1NOX0RmX3R1eG52a0xkTUlSQXd6dWc?oc=5",
-   "source": "InvesTalk",
-   "published": "2026-12-03T21:50:00+00:00",
+   "title": "Dólar volta a zerar alta, em dia volátil após dados fracos de emprego nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVjJRLVJDMVJXZG8tX0dTV2ZWcXpVUzJtb0tPSXA0dThzVEZiUjg2ZEJodVoyTFpQWDdLWkNRdnFtek95alB2SlptNjk1WVoxV2ZLTGd5NVBLdlZON0JSaHY4amF5WG9GMVo3aF85Tlk3UnZBakxOcWdKYlV2TmxuUTBUb0JjU0UyV2NmTVp2Q2NneUIzYnl4VlNPNFbSAaIBQVVfeXFMTjJlaTFMUVpTSF96aTJxMlRsNXVfVGl2WnZDTmpTbi14YjFvTk5yenJJY29yc3lVTm42RDlhUTdUVjk5NTAwQzZjdjVrWkh3U3hlbWVra2NUOExGYVlFamJzRUsxQU9pSFhXaXJVMGNTVm9LdEtMZVZxdHp4QTJSTWJVd1NnUVNScE9QTDlCTEdhOG5xeVVhczNTZmE0T012YTV3?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:50:49+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -575,23 +311,11 @@
    ]
   },
   {
-   "title": "Ibovespa fecha em queda de 1,11% pressionado por incertezas fiscais",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa0lXUmFqcWo1WndjWjdDdFhGMjh6d2luVXFKSlNqRklCOUJNOVpqSm9DN3FITjhmUlI4dERTYkpOUE9wc1RTamxzMWlPNjZRLWQ5VHFqUXFjdnNEUk9ObElqWlBITDhXc3FaOWVQM0hXMk9VbGxRZU5pWHhJV3JnX3NzOEhUODM3MEd1VWZZeUZkcjJ4Q3ZUOWZSaHBTVE9QdTNN?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-03T21:42:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Expectativa com pacote fiscal e com juros altos nos EUA pressionam Ibovespa",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkgyVDVnRG8xYWZIUEZNYmMtY0RWVC1oNFRzbUlyRVdVc1ZZbmJDT0lGWEdWOVBrQlRRQnFZVmd1QjZBS3ZqNTBReTZTNzcxVmkxaVF2ZHRYMUdYX3hiVHUzM01fcklfLW9RTDdMZFJoUzZkWFFaZFZqZmhWYkphTFVkdC04RVlnc0UxX0xLbXc0WW5zUHhianNMZV9JalN0YzVFRGNfak1BVTQ4b1RnZ3JWSmJpQ1Ixb3BjNTJBQVRWSU9kUFB3d0NubjFCZGxrcmc5SXJaa3k5MlNv?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-03T21:38:00+00:00",
-   "image": "",
+   "title": "Payroll dos EUA expõe estagnação do emprego, mas inflação justifica alta de juros",
+   "link": "https://www.infomoney.com.br/mercados/payroll-dos-eua-estagnacao-juros-fed/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:49:01+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/Payroll.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
    "category": "Juros e inflação",
    "assets": [
@@ -601,100 +325,58 @@
    ]
   },
   {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWmdpZkxxWHFNRS1SQ3ZaMDlZcDNXTTBsQmVHbEs5aU1JUFQzd3JqYVc2cGVjOE5HcEtsVzFWU0dsMHB3cnBmcm5RQl9vQ2RweGcyNExHcldCejZxSTQ2ajQ2M3VQU2c2UUt1VUs1YkVBQUZnejBPVXVibl9qdUpJNllkMU9SNjNoMVhUR3piUkliaXc?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
+   "title": "Uruguai defende flexibilização do Mercosul para avançar em acordos comerciais",
+   "link": "https://www.infomoney.com.br/mundo/uruguai-defende-flexibilizacao-do-mercosul-para-avancar-em-acordos-comerciais/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:47:51+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/2026-01-17T172109Z_1092772308_RC213JAQSIYP_RTRMADP_3_EU-MERCOSUR-PARAGUAY.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Sam15RGRsOHEyN2ppTC02WF91Zm56YjV6M0JXZGRyaDltNWZ0N1l6UTQwNmtzdktjU2hzSFRNdi1iWHdvQTljT19ETEp1d2I4WGtzUXdITWg3S2VXQUtFVUVvMXMxS1VZUlE?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ec1R3bEhGYUp6X1d6eHhaMko3a3puN0pSQXBYYnJ2VHhRNGZlWkNrV1NoV1NNbHVidVlMdG1yZklzZTVSUk51NGZMNmhlYUlEMXh5dGFRMEt1NmIxaVVETEJtSkpLc19hbXc?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qQi1Vc2ZydUdSN1AzTDNDNEcwYzBPMEJCUzhIampVRV9PM1J3ZmZGSGNteTdYa2VWZDFrRDU2THQ1ZkloNXR5NFpGbDJjdEZJc1J1YWVtM0pYVDBqRVR4ZGlKQkJDU3luNnc?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFMk12aV9wV3ZaQlZFSTNINXl6M0c3c1A2OFdPRG81NjUyZnZlTUtDYzVYRjhHbklsYm5WOFVUYncyUGZxakFicktDd2VTcE9ka0FpSjQxVTFGbUdISnBzVm14TmtLMjU3NVE?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa cai 1,1% aos 170.703 pontos com risco fiscal e dólar a R$ 5,68; Vale e Suzano sobem na B3",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZaXFyTVVLZEFRZXNOZ3lxX28tTTd0aXdOT0FaU0Q4QWVsNDU2QjdSZWZ2blFiRWd2b09YMGRRVlk3UXd6cXVwSGhNeklwQW5Pam1TSFpUVzVIRWVoc21uY0FNV2hmLVR1Rmc?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-03T21:37:28+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa perde os 171 mil pontos e dólar dispara após governo descartar cortes na saúde e educação",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4ZnVaalVheUFnVmwwS3Y0ZS1tbkdGbXVQeERpellLQTBGMk5rUWd0V2M0UnlaZ0NMbVdOejdnS2l3Mk5xT21jME4tbXNfZXhZem9ILVBVbll1bHRjZ1JWYUZuOGQwUURfX0d3?oc=5",
-   "source": "Exame",
-   "published": "2026-12-03T21:29:13+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Governo e fiscal",
+   "category": "Empresas",
    "assets": [
     "acoes"
    ]
   },
   {
-   "title": "Informações Financeiras - Enfoque",
-   "link": "https://news.google.com/rss/articles/CBMimARBVV95cUxNNEpYbnNkZnRZY29yNWMyMk5JOXozLUlTeWJVUjlGb215aFIzRjBHREkxNTBmX3UwR202ZEF2QzhiUmpVeVVISTF1ZC1oX3V4b2YtN3k0UW1sTXVVNXRpOUx5SS1zNWhjLXZ2c1FnSmM5aktvQk5ocjJ6SGRiV2FIYmo0NXU3ejFhX3lDajdDSW5rbE93ZnR4VkU5b0VXVEpmMnBFdHZVNFJsRmN3RWpERDZDRU5ERXVwN00ySm9RSEZYVHIyYUo1T1hUMzhBSEJJdERlMFd0cmhpbGlNTHJDU3dOM1gyUEkyVDRjcWppMVUxUDhuaE9rY1VFdGdPQkFXWFJEd3BKVVpHUW5XNUVFSVVvMkR0X0ViQjJyN05lNmZVOGhRVXFnTDhnZk9DX3pkUmlMdWxaa2JtcVhJTnhQbldDN0xZeXpxc2NSalhrWEpYWU00U0RVc2x6dFB4cVRwQWZtaHY0el8tc2VIWmNJYWVnN290ZjFnczg2b1hjcDFWM1c1a0M5Y2ZvM29YSkVNbVF4bzdyQ2NGalM1ajBJRm81M3phaEpnb1pXOGo5c3NRTU1BNWYtS3hhUGJDTm1ETmFSc2s1QzVFb3R3OEVET1dsOFQ1S3NBWFpGd1h0TWtXM0hZRmRfcURNMWFtTGx2a2pSekRJdHVVWVlMdFYwZ1hSSkVoVnF5WDRObjNfYTNVUkRtbXhQNA?oc=5",
-   "source": "Enfoque - Informações Financeiras",
-   "published": "2026-12-03T21:28:33+00:00",
+   "title": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+   "link": "https://www.infomoney.com.br/mercados/exterior-pode-ajudar-o-ibovespa-em-meio-a-volatilidade-do-mercado-com-fiscal/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:45:06+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2024/10/Captura-de-tela-2024-10-03-175402.png?fit=300%2C194&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Exterior pode “ajudar” o Ibovespa em meio à volatilidade do mercado com fiscal?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZG1ocEtkQjJTUUtMbGJXVkxxcEVKSWhZbE1wX2p2ZDJLeGJDRUNNR0g4T1k2MVNzdUtuS3R5Z3NLOHlSRWFZZTg4V1dCYUZHb0ZQZ19ienl6ZVY2WlJzWnY0RDhicjRFOXo1YS1pQTIyaXFxWjBjS2lXSHRDQWZ2XzlrZFB0dmlNU0o0YXJSSHp0VXJ1ZUp1YnNlcGR4M21sRGtJX0lHSGtNVXBhdElpaHFWNjlCQdIBuwFBVV95cUxNd212WkJvcTdmdUoxejNWMllvWGhGT3Z0QWpZYWpkaWZZdTVCMG9qNnNpYWNjdVBrRnlaa1A0ODliWnlmMWJpZVdUdHg2dENmTTBHSTRTeTRSZUg2TlE4UTlIMkU5NFpVWDRBUVpqMnFvLTJ4cW1aZEtkVXAyZ1pMR21SQnZNc3JPZGttU0N5cUJUY1BaN3JOX1NBVENxWElnVnNNaWxQR1RodGZPaUdhSldhT1h5Ymc5SHow?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:45:06+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Internado há duas semanas, Jair Bolsonaro não tem previsão de alta",
+   "link": "https://www.infomoney.com.br/politica/internado-ha-duas-semanas-jair-bolsonaro-nao-tem-previsao-de-alta/",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:43:20+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/Legend-status-confirmed.-2.png?fit=300%2C169&quality=70&strip=all",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com dados de emprego dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEoxQXBnSEtRS3QzSkhGYTRvTGp2cVAyWFNXNWszYndVUmRuSnRhckhTQXplQU1pRlQtaW9zai1Sb1BWZjM2eVZCWlFiSzZ1aFJwZVlHYm1nQjRORGZ5dW9kSC1JYjdVVG5xeTk5d0VTZmpjUS1CSy1BZWRZS0FuOFNPOFBDeHJROW1weTg0RQ?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-04T16:36:34+00:00",
    "image": "",
    "sources": 1,
    "category": "Empresas",
@@ -703,10 +385,22 @@
    ]
   },
   {
-   "title": "Ibovespa desvaloriza mais de 1% e dólar atinge R$ 5,68 nesta quinta-feira",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTk2b0RTLWU0YWNqRUNCNVNlQlFDQUJFX0FJbVJvR283NzMwRG9lRXNwbjZHdnlVVU5jMXpWeGM4UEllU2lMUjl3cEJ0Qmt5YkI0MlVZT3JtR1RKWVdsalVGV3VfcHAxTmZ3LWxpcEM3M2xZeF95Z0F2WXZYRnFtak9xRmpqZFAxSEdYSXVweDZQTUVoNE9LY2NYM00zdjVYV04tRmZCb0tXdw?oc=5",
-   "source": "VEJA",
-   "published": "2026-12-03T21:26:40+00:00",
+   "title": "HBOR3 avança 7,3% e DASA3 recua 7,0% na bolsa; Ibovespa sobe 0,4%",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzlyYXJjR2dGTkY0aHdxeGJIY0hCYWlCaVdWcHlwMWlvN0JfNDVYRjctVWdnS21rVG4xTjBadzBqMi1qX2M4cDJOVDJjNFhyeTRpNXlaNDhCWFNHY2JGMkhEMlIwUWQybE9EWnQ3NzlIQ2wxNHpyQ3pIemRSREtVUmRMbFFtR3pyVy12c3pKc20ta2Ridlg3N3ZZTjI?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-04T16:31:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Boletim Cambial (04/12): Euro e Dólar PTAX",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aRXVPQTZxSzVPQ2lrcXI5S2htT0x1X3l5NTZSeXpGM0NKMGg0bExuRUZrMFR6VjMxUWg4cWJwU2N5dkZkVkp4QWtiR1NkNENFcExEeWNIQk8?oc=5",
+   "source": "TradeMap",
+   "published": "2026-12-04T16:11:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -715,10 +409,321 @@
    ]
   },
   {
-   "title": "Ibovespa repete pregão da véspera e perde mais de 1%; dólar sobe a R$ 5,68",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMGhMLTY2emdZRWxaemdPcGNOdW9ZS1dVNEo4bGRFUnA4UVN6a3hVMERfVG5MQzdXWFFhbE5tdERkNjBvczJzeGFXdEwyX3FVVUpsZFBJWEh5aGp3a3N1eHdyenJnM0VKbUpJdVFybFdxODRHeFItR215VEVJcG9zMENLSEFaVHBCQk1IWVJ3SQ?oc=5",
+   "title": "O trisal de Warren Buffett: bilionário dividiu a vida com duas mulheres por décadas; entenda",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/04/buffett-trisal.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-04T15:57:24+00:00",
+   "image": "https://s2-g1.glbimg.com/KLgfYxeMIC3DIBuaXOSw5uzJtfs=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/m/k19ierRWWJhAlt0XLWGA/montagem-horizontal-1280x720px-43-.jpg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa sobe após dados fracos de emprego nos EUA, mas risco fiscal limita ganhos",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3ducnIzN3Zyc3JsUEl0Q1RaY0xGLWpaVktoYlpuSi14M2tCaUpxV1BsNXJkbjZ0Wmx5S3pnNzlRbGxJdm1DUzhmMzJETnBvOHdtTWw0UWs1V3N4RjdlM295aWx2R1RnTEE5TmxsTk9ESk5ubGp3U3Y0MlQ2N2gzUjZScVRaeEU?oc=5",
+   "source": "Times Brasil | CNBC",
+   "published": "2026-12-04T15:51:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "O PIB caiu. Por que os juros futuros subiram?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZWluMkRpNkFWSDRaMElzQnNlem1QM3FFV3RfaVdMVEh4bEhaUndNQnBZMk1NWmQwMU5ydE13UkhuSElid2l1YnotaTRTdU84cFA1WHN5dF81Qi1aeUp1QnlQX0lQVy00dVJkdlVLanowU2NDZWRoUDlLUHg5WjBoT0Z3YWNVVnlwRFE1M1ZwaTY3dzQ?oc=5",
+   "source": "InvesTalk",
+   "published": "2026-12-04T15:36:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar hoje: siga ao vivo o valor da cotação",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTmJHYktmLTN3QS00TkNUbUE2eldoR1ZyOUZRdTVQMHBYd2x2LXQzTjhfQUxGdkxwa2kwaWhtb2JaTm9hTXdsbVJ4WWxRSlRUSTJJZU52eThZZURsQTI5OTN6X0FOZVRwTW1aY3JoNFBOSl94VlozekdJTUFIbUZNUHFZa0RCRkJRSi1NaUVrYWJ2SFZTekpWaXFwVWc5QXJQNnl0MlFXZVpJNkh2eG0zbG1jRk1hNFFNNUo5cDY2YlY3aDVSa2c?oc=5",
+   "source": "GZH",
+   "published": "2026-12-04T15:33:45+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "LIGT3 sobe 6,4% e DASA3 cai 6,2% na bolsa; Ibovespa avança 0,4%",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVVRlRzcxNW9HUnJfWDdUdWFPTkg4ZHNUOEVXUWM0UkRPYmQ1aDhzbUktS3RqOEVNTUhpblc1UDU5aTktSUxSU1BNZ281ZXdfdnM0ZDVfVlA4YUpnN1ZRN3QyUHlteUFETUVHNVdpc0M0ZHE2QUtrLXdsUkVtWmxaVzVsbW9qOUlNR3FGY01ZZ1ZBUWNvMFZEd1VR?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-04T15:25:47+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa sobe com corte de vagas nos EUA, mas temor fiscal no Brasil limita avanço",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMVY0QjRaU1FiVWhzbFZHYlg3aTVNVDFvTGlDSVpLVUNYX2w3LU0zc2d2VGUtSHlkeDNXZWxwOWFHTG1UVWZYVHkxMDczTElUQVZJUUZGcF95c2tEcThmaW41c3FKdTJHOE9KX3F6MXV0M3BYeEd0T045RVJDT1VBdzBCRHF4ZEZuV0V3TXd5NjJpREd0dnhtaDFjTDRHSUgxLXdUTFRFSTMzNzJVMmlubmFZOUV5dlNWemNSV9IBwgFBVV95cUxNXzFyNTZTSlN3R096MGVrX0tzOWMtNnNnRnpFVHVyMklLMGwzZDdSTmFnUGhUd3l5YXNaRlh4TFljazh4TndxdlJXRURZMGRWc09yaDk5MkZHLTB6bnhtOWxja1lDRFdpdFphN2RFUkg5TzRXcFpUdm5XU2FDdkJpQUJ0SDJsckV0VXUxWDhmdkFiRHFxNnRoeVdGZWRwck9uVnZKZ2xCbGVtU1J5eHlkZm1xS3o2anl0cG5BRTNLTmVXZw?oc=5",
    "source": "InfoMoney",
-   "published": "2026-12-03T21:25:53+00:00",
+   "published": "2026-12-04T15:25:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Itaú vê características de estagflação em 2027 e Selic parada em 13,75%",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZjdXUnJUbjZkSHNYc0daZ1VRNG1ac002RVg5VzBPZVJtSmYtUE9qeDA1OXljTDlFZU00Zmh3eW5OU1N3R1dSdmNWSHZRUEYweDNvQ1lZbTMtcFJLNzRxZ2tWVmtRNS1TUFN1ZVFGMDFmZ0lLeGJOa3JtSVF6VHpETjlQOHVMSGpoNHRRaXY4S3hkZw?oc=5",
+   "source": "UOL Economia",
+   "published": "2026-12-04T15:21:06+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Ibovespa (IBOV) sobe à espera de pacote fiscal e dólar vai a R$ 5,70",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc2loN0NPYThrbUVDemJLN01DUlE5akZLNTFpVDlDb21KTmwxZ2pBelI1TEpsQk5mdzhyV1NfM3hWeURZT3c4dWFlVklzc3hlSXNmVl91NXlETzdfWUxibklKa0xDa0hHV29zX2wxTlptd3NqMV9ZSmxsLTFKM0MtMFJXRmlaeUN5UFg2NDlRcVRyNkRlUUJYQnkzdmdyeVdTUnZGd0gzcFZpanVkLW840gG0AUFVX3lxTE9jbkZBRXBYMzNnbUdXY1pXVVpibVM3aUlkUkFqTGdQMmpqZ2lsbzBBZWtkeXpGdlRLeWx0R2N4bnJ2emRmZjJJdTNmTnZMc2QwOUg5ZE9vVWUtVW84QnFoSDF2VFJieWsyTk1yNzBLU3NpcUVtQ3h6SmRNS2Z6ZS1UODh4T194ZV9zWVJ4eG9kR1haMWRNaWlXSmFLWjlWX3BaYjhPNk5KdmxMTnNvZzd3elVqbw?oc=5",
+   "source": "Investidor10",
+   "published": "2026-12-04T15:13:21+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar sobe com tensão fiscal e expectativa por dados dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWjNZc1pPRVNncHhMOFFSaWlGZkJpNTBpTkFxOXVwTk1XYkdoeHdHSnJVZW1pTERId2J3MkY0Vm9IRzQtMEZtZ1g5SE5qa0hTcG1iRi1aZzNlSjluSEZlU3lQT1JWMFZ0OFRtM2dNb0Fub1N3cXNNTGExSFgzS3B4RTJFTXdCZ0RZWUE?oc=5",
+   "source": "Jornal da Orla",
+   "published": "2026-12-04T15:13:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Informações Financeiras - Enfoque",
+   "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxNSkpjLTd6T092c2E2amJ2Yy1UaVhnTjZwNlM0UW1DdW5oTnBPdXVjRFRoUUszQjZzLWpkV2RkV2hsM3YwS2dUR3NucTRHUkZMMDFJS1hBYUFjdm9GMzNtLXhUWi1wdVItSFpFNTlJbl9zclJ2dTFpeTdRZGVVQWpMT0JhMDVTM3Z2ZlE1eEJtbXI4NHNQNllTcGMzS3RwTS1LNE55YnYza1RWdHpLamdvVnNQTTV1WnNRWHVVRHluc0RueW9OaG9ZSXg2Y2RYRkZqbUtlQ0xrTExabFhLaEowSGlZWllfVFFrX1VxZ3hXaDM0SW0tc2E0OEUtN3Y5ZVAzQzRPeXVIN3lrLVNHZFhtSmpEXzBKSUJTWHZORlBMUjhEU1g3dzlNVS15UlpYOGhEX3FaN3I1R3ZYODB5V1huUk5SbWR3aDM4OU5ZNWtockJLYld5ME9Fald0STlETjAyRnZUTjRYc1BQQzNkN3U1QVhXQWNQVl9MYnhZS214WElSckQ4cUdTZmhlUEJOS2ZTUV9KaGQ1LUtfaDNiUXBjdXNxa01sTElPR0FKTFVla2JJNlg5b1N2VGhYcS1TTEhoUlVIcm43ME5aQWh0MnltVFNNNUZWeERrbjFKMUdmOU9qakRvQTN5QV9lXzlLcjROaHh2TGlDajJmUXZGZXFOODNqZWdqd2FzbE1hNE1NZTJoeC03NnVBRVJnYnM?oc=5",
+   "source": "Enfoque - Informações Financeiras",
+   "published": "2026-12-04T15:07:43+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar cai após relatório de emprego dos EUA, mas ainda registra alta na semana",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RWk5UTGhFMENSY1YtZDlqVnc5RTlETWNPNGIySklnaVdiSlBpMVFqZVNCd2drQ2xlYnZNLUxQUkhVTERDTzZ4aDJoZkV0M2JTa0txR0RVSkE1YWIybGtoQ19HcUhIenJsckNJQllwdG1ETTJyeHZR?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-04T15:02:03+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Supermercados vão fechar até 2h mais cedo no ES com fim da escala 6x1; veja horários e quando começa",
+   "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/04/supermercados-vao-fechar-ate-2h-mais-cedo-no-es-com-fim-da-escala-6x1.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-04T14:51:30+00:00",
+   "image": "https://s2-g1.glbimg.com/gsBSMi-TC8_Fc80F-uGR3c1__eI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/Z/V9jfF4R0SRAclInDkBtQ/thumb-fotos-11-.jpg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Milho cai em Chicago e na B3, enquanto saca recua a R$ 62 no RS e sobe no Paraná",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbHZ1YkI1SzRsZnJGcmRHX3pMal9ORkVsLXQ4cUVxaURxbk1aU2tzNktJNENpbXF3Z2N1dTJycENmSGlQS3g2YVA3QlNnc3lNVFRCd2l0b0NpVkQ3S1d5a3VkQXBIR3VQMG83ZFVkQkNiNUd2UllSNVVFdHFyNWZlM3FkWlFfRmJKUTlRdmJlUTNvTHFhMFZVMndwaDNzVXBuYWhwWFRibUp6UkdjVGlKZUdjRElrNjlDaWh0RUtLQWJLSnZfRGFZVnNYUlpYS1d2SmwzUDFEeXNiQnpuWXpmck5zNkk0TXM?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-04T14:50:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa busca recuperação após sequência negativa, enquanto payroll fraco e pressão das techs dominam os mercados americanos",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQZVJOVEo0QzlUMTJvcFA1aDBUSVI2Snk4ak93TlVjeVB4YjVvZk43QTE4a2NZS3JFSEFYYnhCbUJDdDd6MnFzbWxxSzhFak0wM1Z2NXB3UzJHUEJXandmZzB2SXFSMnpTSTl6bXhUWi16N2JUV1dTbGMwZ0M1Yy14cF8zRF9saVNFLWhFdG5pWXdKUkFGSUlWaVJmRUk5cUYtN09nUzJ4MnRmSmdMcFZTUE1MM3pXT1pPNUYwUUdQZURWWTFiemVfa2NrSm5PcUxIalhYU1dHV3ltUTNKVlVOMFNhU2hvV205bmFVd3AzRDhyZw?oc=5",
+   "source": "ADVFN",
+   "published": "2026-12-04T14:47:19+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa opera em alta após dados de emprego dos EUA mais fracos do que o esperado",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSUx5cUYzdk9tQkFYeXlWdWtPTVdtTGVWakp5WEN3c2wwWlFpNE9wU3YyZ3h0dlYtWnpNY0lQdWNRaGNsQzJpbWExVC1DTjFjR0Z0emNoSGlqa0RncUlQNUZfVEV2Q3FvbVJpcno4TjVCZU8wTDVjSEtnY25vWDB4MXhoU2VpaFQwNFphSmxscGxid0YyMkhKbzc2MkZmQWRuTlkzVVFISWxWWXVOTG5tbFc5RFYtRXJkRlE?oc=5",
+   "source": "VEJA",
+   "published": "2026-12-04T14:45:36+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Desconfiança do mercado com ajuste fiscal volta e afetam Bolsa e real em dezembro",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk5GaDBjaGdoUlR2RDRKZ1hRZjg2bk5IOXFuQ2h3bXozUTlmOGVOUGxZY3QzM24zNDhpS0VUVWZwN0tvOHlJdDRoLUc1NWhrLWJZWDBONEtOd3huVkVMVF93NXpvWGprWC1sOGJTTmhIT2NOaWdCUTJncUJtcG4tMkN4cEJUZk5GdlpaN0ZSbl9kbzh6RFh0XzBFWFVNQXdubTI3RXZxSmpPRU9ROVM1U0VyVm1Oc0J5TDRaaTBPbG8?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-04T14:43:37+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "ipca"
+   ]
+  },
+  {
+   "title": "PIB do Brasil cai 0,4% no 3º trimestre, e CNI defende retomada dos cortes da Selic",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYUNSNnRmNExoWVJsR3Q3cDd6SWVCbG5ldlU4RE00aDJIMTJfTldKNVM3ZVBMdDB3RkQ5REl1em9YNHliLXVvUmYydGNud3JKcFNzVGhVaG9Ya2V1ME9vUzBqSWV6ZmItVElqenpOSkdtZ2RmUndQMC1XUnNyQzFHMGFUVWljUEMzUFM2dkZqUl9NemVpd2d3TjgxZGtHeWJMRTFGOGJOYzdObWx6UzdDbUVUbnh2V2JjdEtiamtVd2wyeDl6clRNeEJMQ2RTcFIzNjJ0ZnFpOEJUMDdr?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-04T14:35:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic"
+   ]
+  },
+  {
+   "title": "Soja cai em Chicago e recua a R$ 166 nos portos brasileiros; dólar, petróleo e realização de lucros pressionam mercado",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPanlzNm1vYUxHR18tVFM2WHlOTENxTTJrclFsM2YwOGxuN2l4M010VzRfTmhJc0tSZ09hVzhUS1V0WDREcm9weUxGdE92S09qQzhMejZDcHRjVm9fOENHY2ZDdDJOLV9sVUVhQUFkdEJjTEt4ZWxneHI0RHdYM05QT0x3a0VvOXJIRkVtWEJDcHJtTE5aV1lLeWZ3OWNFNlg5T3JHQkNmVDR4a21sajdTLXRqZjNhOVB5NlljSGZOVDM5cTFEdkR5WUR3cmZkVlU2bVNDMmxpbHdkR0ZvZkhIcVVHa1d6dkJCOFVnY0tRVjJtVnVScWR2QWVMdExzX0xXZTZxMlRqNmVlTEJN?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-04T14:20:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar hoje sobe a R$ 5,695 com emprego nos EUA e pacote fiscal no radar",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdHEzUTVYcEVZZGVGWFQxMlZBa2RUQXQ5a2Vud04yclVjNEowVU1HWndkbEx3YmthTEtXS1FmV3czZWhjRGQ4Ri1tc1FmWGl5aUVSODE5S0hyenpSanhQUkJiOHg3VnUtdXN3TnpxbmgtbVpkem5NNFVaSkZPZGE2aXZTVHEwYUpEcElrYzJKVjJxSXlKTnZOMDdtNGlMX0cwZTdESTRpTVpSbDVwd2V1UVQ1bV9rYk5CdVM1S3puRlNpTzJZejBFc3gzUEUyZlJuU0UwcGtWellWWU15Wk5r?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-04T14:05:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "FGC se reuniu com BC antes de comunicar afastamento de presidente",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/04/fgc-decidiu-afastar-presidente-apos-reuniao-do-orgao-com-a-cupula-do-banco-central.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-04T13:59:56+00:00",
+   "image": "https://s2-g1.glbimg.com/afRflZ4cYMaTon9WPq8hqLHNQgk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/J/V/AbrwkqRpG8FBGDUwx9zw/vjwijqhrejbhvhbfvh4khvzjs4.avif",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa ensaia recuperação com dado de emprego nos EUA; dólar toca R$ 5,70",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56cC1SSmhKM0Y5eGFZdDRzRmkxam1oOXc4Q0ZnYkItN0h4MTZzdWlTYmVKb3NUZ1JDdC1SZ1dLa051dlQ5Mkt2X21lTkRvVjh0ME1HOXp1cXZ0eXczOVk1cnFrWFNKMXB6UTc4?oc=5",
+   "source": "Exame",
+   "published": "2026-12-04T13:59:05+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa abre estável em meio a monitoramento de indicadores nos Estados Unidos e medidas fiscais no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQREFGdGVhRlBuMzctMlAxc3p5THo5VFEzZFFLNjdDSGpUTFQ1NnhOWGVtcE4zMkQxc0lpeW5VaEdmVTBZcjY3akR2WjFEYWRNcTl0RHU4MFVoemtYTDJ5dDRZbUo2dnhPWTVRdFp6S3R0S2RYRlRVNnJ1YnBXWG5VOUtfTWpJQzN1VTd1UDU1VWphQVozd0E0WnRMUEFJOVJvNjdlWjN6MWlHRGd1dThfakk1TmdRdTN5M3FoN1lqTHNCLUhlYWNkcHpaUUtETzZ0UzYwMjJDbHhZUlJBa2RidU0weUs?oc=5",
+   "source": "Portal VV8",
+   "published": "2026-12-04T13:57:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa: dólar toca R$ 5,70, bolsas asiáticas caem e mercado aguarda payroll dos EUA",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONFFtcVdId0tjVEFTNHkydGZRRElXTTNhVUs1VnNLdWpxUmFjaHJwX2xRM0NoUC03NE1wOVRydG1SVFhkNm45N2FuUDBXdVBmajcxNVlFZTk3RXZLNGFLMzRUdmdWZnV6YWl2c1VOZkVwczR2clY2TEM3UUV4bnFENmR5NXlGcXdIVjV6VURuczcxN0lOaFVrV1lucTV2TVI1UVJ0Qy0taVRfZHRWblJlVUZiVXFfc0tNcFdRVE1XQzg3cldNTVhuN1NoWGJhQWVjcDlzQjdjc0NTVldTNURJVHo1amVOSmVsVFROd1M2NA?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-04T13:55:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Tempo real: Ibovespa ganha fôlego com payroll mais fraco do que o esperado; dólar retoma alta e opera a R$ 5,70",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Nci0yMmZ1blY5WFdSNlFuQ0JTbmJjeWNtZUZJaVlUOUc1U0J3WV9XcmJBekYyNkxaNHIzM280Yjh6dUdWZWpaQWNWVXh2dTNwbDBvUnExT0hXQ1Vqa2puZzd0eVMyUFQ1QWxmZkpmdTU2QmFtWkpF?oc=5",
+   "source": "Money Times",
+   "published": "2026-12-04T13:52:29+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa muda de direção e passa a subir após dados do ‘payroll’",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbFdJUnY0akxvWlZpbXo2NGNCTnJyS1hQMWVrdW5JNjlfb000eHQ3UUtQM1JFTnZTM2JvNk9fUmlFVElqcHMzWEhUNU1CT0gxekhybVJuTzVGVUNGbE83QlZxS2IwM1QzZk5vLVBRV21JNzdMdGtfYVJaS2lzQVRnVWpLUGI5WnpIbXplczQ5ZURFa1dmMm1senBPaVV0aldKYlM0ZDRqbTY4eGwxYWYzbGVfOTlMUW96VWFWTNIBywFBVV95cUxNTDcxRWRSMHd3MDZMLVlLUlBwa09CSVVraUhGdHNoVDdwS0xHLUpGRzBBc2JuS0VzXy1jVzUwWERvWU0xaEh5VTFPM1d5OUlfWm5xd3ZUdi1POV94aWZCTWhqWU0yRUVZbkxXTEtIcjBYSUhYLXNVMTgxMkVocWN6YUUxT2k0Uno0WlJtNWhUZWNmQ05qcExPdjVyYUgyQ04tNThWaVJibWRfOUEwaWp5Rk01SkNVQnQ3THdyajktbjY3b1hPR3ZoeUtpbw?oc=5",
+   "source": "Valor Econômico",
+   "published": "2026-12-04T13:49:17+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "IBGE: pobreza atinge menor valor da série histórica",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+   "source": "Agência Brasil",
+   "published": "2026-12-04T13:47:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Dólar hoje vira para queda após EUA perderem 6 mil vagas em novembro",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ1E4YU9ucEJ2YU5DcGpPeXFxRE5vcDhOZEJKRXFNWVBkR0N2Z1JyY1RCYkxoWEZaT0dkNU1NWkNHUWVJUHotV3p2S1RZemw1Y01TM2RpYk5adEJKNzdGZ0ZCMi1pNGp0dm9vOTU4TG5kdEZrbzB2YlpJRUx4Q2g5STdva2pwUWV3QVdUOA?oc=5",
+   "source": "BPMoney",
+   "published": "2026-12-04T13:41:02+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
