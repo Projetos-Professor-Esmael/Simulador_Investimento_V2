@@ -1,204 +1,40 @@
 {
- "generated_at": "2026-12-09T23:53:15.138082+00:00",
+ "generated_at": "2026-12-11T02:19:48.130979+00:00",
  "indicators": {
   "selic": {
    "v": 13.75,
    "d": "27/01/2027"
-  },
-  "cdi": {
-   "v": 13.65,
-   "d": "08/12/2026"
   },
   "ipca12": {
    "v": 4.63,
    "d": "01/10/2026"
   },
   "dolar": {
-   "v": 5.6853,
-   "d": "09/12/2026"
+   "v": 5.7344,
+   "d": "10/12/2026"
   }
  },
  "items": [
   {
-   "title": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T23:48:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 3,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Ibovespa tem 1ª alta de dezembro e dólar cai com Fed e BC no radar",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zaFpxM1VEZ0NOSWRNZ2hIdjMtTnpIYmNHV2MxOUVGUGtoM1h0NjZrajMzTDFkSXBNdDFYNFlmcUNmUkFwOVpOVXQ2cjBRaXducTlvMlZ6aU9kVk9oc0lWQnJxN1BzVGRNekJZRkdraEVXSG9Ob3Qw?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T23:29:16+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Banco Central mantém taxa básica de juros da economia em 13,75% ao ano",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZXZzU2hVWksxSVlsbkFwNXlKVXdTUGhPa0RrOU9TUjVfYVZhSDdwOFdZdHBNODJUMURSdjZtSnl3VU9vb3pZYUZObUpVX0libVV2YlJiZ2xjZGlxbEI3R1ppNDRLTDBLRW0ySTl1NGlnY3lkcGcxdWNjM1c3X25KWTRqOUVzV3pfNEppZmZYOEE1TWtVc1pJOHg5M21FZEZIWGlBX0lRWlVFbFk3VndIZHROTWNLcWpZNjFncS0xUzgzbDNza2swblFSc2hibzJUNGZHcWpXeUFfZHU1SC0w?oc=5",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T23:01:00+00:00",
-   "image": "https://s2-g1.glbimg.com/r5BUQ9i77SkPBytfYJOatu6l2VU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/q/VAeLO1Sf2V2yBaaTHg5A/261209-grafico-selic-a-trajetoria-da-taxa-basica.jpg",
-   "sources": 3,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T22:58:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 2,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém taxa Selic em 13,75% ao ano e reforça cautela com a inflação",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGxoVkRLTnRsSi1IQmNISUxOcUFDREdOVnJFNEEyazhQYU1sb1ZxVUQ3dWNXUXdjSzRsM2t4cTFEMkN1UThfQnNOSDZSNDhTSllLOVR0NzE0NHZkOVptSkE0RTFjemRXV1dRU2lBNHNNbk95dTB3Q2hCUW9HMnpRZW5IZUEzUGpCRFYyVG0zZjBtVm53QmM3b2xkaHFPMkR5SmtueVd4cjlsazMtTko2NA?oc=5",
-   "source": "Canal Rural",
-   "published": "2026-12-09T22:41:30+00:00",
-   "image": "",
-   "sources": 3,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Copom mantém Selic em 13,75%",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tWjhROGoyNkd5bVl2R042cHNiRkZURElwd2U2WEg2N2RtZzVRMGFRSTFjczFPSk5ZbWVuNGQ2SHh0N2U4MUNhQU1nOGZQQmotNjE2SElJS2NqUG93SUtZUENn?oc=5",
-   "source": "TradingView",
-   "published": "2026-12-09T22:39:08+00:00",
-   "image": "",
-   "sources": 9,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Banco Central mantém taxa Selic em 13,75% ao ano na última reunião de 2026",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNHVpeWsyNmgzUjRPemM0ekxRdnVXMUlUTXp1U0Y1UGJlRFZyOWdBTTVsenY1eWZheEZ6ZmxKMVBqUlRXT0s1cGFIeHNRTU0ydkVZMGZBNHRiMGRONTRHUUFBdW03MDU0eHBnSEpRX2s1RFBHTGlkT3VES29VYk5lYnJTc29XN1pIeXJVVUh1d2hlUERfeGozR1ZpUXRLQ044b1p5RkNRbXBEcGlLRGl1Qjh0NmxLY0Jk?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T22:38:17+00:00",
-   "image": "",
-   "sources": 6,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-   "link": "https://www.infomoney.com.br/onde-investir/selic-fica-em-1375-veja-quanto-rendem-r-10-mil-em-cdb-tesouro-lca-e-poupanca/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:25:01+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/raf0979_1.jpg?fit=300%2C172&quality=70&strip=all",
-   "sources": 2,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Banco Central mantém Selic em 13,75% pela segunda reunião consecutiva",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR2ZGOVRON1Q0aGRiYnh5dVZKR3E0U0tnZDJHZmMxdmIwVm5iQlRrRmRWVEE4Z0hSMGFhV292bE9kTjBYX3BaamNGaE92b3UyOG0tRFptazR4Q0g1QkR2eVNKeGN1UmF1UG0td1ZISW84ZHdQN3NuUVA1ZjZBMmFEdk9VT1NZd0dXZnIzMzdVU3pCcEFZWGxJOTlPVQ?oc=5",
-   "source": "Exame",
-   "published": "2026-12-09T22:09:38+00:00",
-   "image": "",
-   "sources": 3,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "BC mantém Selic em 13,75% e defende \"serenidade e cautela\"",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc2hBWXFCTE1zN0R4bnJJNTJoSkdOazQ2R0xnTHB3VFlfWjZLQ29GUEs3bWdQLUJVTkd2Znc4YWxSaHZzMmdDM2N6cUhXTThxRDFVTFNHaURBNjJCX0hacWJSSlBlTTZ4WGYybUMxcWE3V0wxdHhUTU4wZjRoUkc2WXM0UTlVdWdFQndacnJqVGx5ckNSQjVEaVY4aEdUS2lDY25PbkFWeTdqdVN0SmpETElGQlZFbGJZY0VIeGoxMA?oc=5",
-   "source": "UOL Notícias",
-   "published": "2026-12-09T22:02:42+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Juros sobem nos EUA: entenda os impactos sobre o dólar, a inflação e a Selic no Brasil",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T20:00:30+00:00",
-   "image": "https://s2-g1.glbimg.com/9XzrLeC3LkOLIev9-S9Kivf8O1U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/K/n8V4ADRfaBKMQdYFWJhg/2026-07-29t183919z-490088164-rc2qnmadym75-rtrmadp-3-usa-fed.jpg",
-   "sources": 2,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar cai e fecha a R$ 5,68, de olho nas decisões de juros no Brasil e nos EUA; Ibovespa sobe",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/dolar-ibovespa.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T12:00:14+00:00",
-   "image": "https://s2-g1.glbimg.com/g7sRHcWa5mrIJamJJ72qOUwyd7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/U/i/NqrtyVSkGWwLDrtEfzpg/close-up-view-economy-money-concept.jpg",
-   "sources": 2,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "Jensen Huang: diretor da Nvidia aceita receber salário de um dólar por ano até 2028 e abre mão de milhões em ações",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSm9ISi1KU2piVTgxSFdZUlllVDR5Wk1UMUtJSG9FVnBkU201cmZXRDdieTVZMEVmZFV2ektHby12UE1UblhKMkNXM3gyZHBwMUliN2laOHZjbk9SYUdDYzdMeHRtR3dibGU1dWp4VWNrWUE3eVotSlRGaWU0U2FnVHYzeG5XVUxyN0RsQVNRWVBEQjBnM1cxTWtwUEVDNlVVYWR6RVh5VkxZZWtNMlNBb05ZYjgwWWUwT3pfQjV4VURNQlpsT0dpWXl2VmVPWno4ek9JYlhVQzFkYnhDdUJjMjB4bGhWWWtTZzFvblFtODhPcGZYTzY5cF9VcHFsbVdUa1HSAZACQVVfeXFMTTdHM0J2NDZpazYxLS1abDVPV21RZDh4dG9VMlYxZmhHX0hVVEtjVWcwTW9EWm11djhuelA3TXdmWkFTbUNCNkVockhQM0N0dERLMTVERC1mbmllcW1oS0RPVUZydktVdzUxWFVzYkhQZjAxaXMxVXlhWDdxNHVVbzVISDgyZ1BTZWNXZjQ3SDNBbTlVcjVvYVpTNzlJdkxpNWx5Njd6NFgwNWhVcnFvV1BlaUtCWG0yY281UFFRSW9hekVpcVUyNDdJTmxpaktPREFkc0tJbFBMb2Q1UzZHMi1yNmxJY0RVWmJydWFiLVBtbXhqQkQ5Wm1LYkJmMkFmWm1RTFBhQjJQLWhGTU5Nc3I?oc=5",
-   "source": "O GLOBO",
-   "published": "2026-12-09T23:42:18+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "BC não poderia mudar Selic com incertezas sobre câmbio, escala 5x2 e reforma tributária, dizem economistas",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNGUzbzB1RG96cWVpS3FYMGhua0o5YzZxOHBOQ05HUWNhWk9Kam9rY0M0azdHY1FxVW5xREEzRDBJbkNsZEpkUG5oSDhlYzljTzJ2NU5zLTUzZlZLWHBicWx5VmZUdmg0U29Fd0EzbGpuNUVrT0x4azdReDJFVjdld3JxaVRkOFJFS2JpQzk3X3YzV2dXeE1OcDhrbVIxYmYwcmNIUWtzczJaQlV2TUV4TFE0Rzd6R2dXV3o0Zi1UUVBNOXU4c3JQVlZTMlk1eGo0a1c1TXRaM0xFTzhSUkRUc1hMMzIzZW9LTWNxOQ?oc=5",
-   "source": "Folha de S.Paulo",
-   "published": "2026-12-09T23:42:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém Selic em 13,75% pela segunda vez seguida e eleva projeção de inflação para 2028",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaVdlZzVpMFBHQ0ZSU1o4UlNKTDVLUk1ZWVg4clNFUVpYSGhMNVY1dUhGX1VfMnZUTEFfbEMxVUo5czNjcC0yVzFlTXQ2dFF1T25Db2Z2cjJqM1hSSlF5SWRpZjVFalNJSkNndG4xT2lNV1loeEVEWjh3VnJnVU50OUtpemxtY2RLMHpv?oc=5",
+   "title": "Dólar sobe 1,71% e fecha a R$ 5,78; Bolsa cai 1,51% com juros nos EUA e dúvida sobre ajuste",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTlR0a285YXlwU2RzTHRma0toV1psREJja2ZteXNXMVhibjh3bmNtV09RVC1iZlVPdGYxc3BzSC1XV3M0d1ZXc05jMkEyc1hOMkJDM21KS0ROZGZ0UmRZZlNJRVc3czI3N0FnYk9OdGJpMkFGMlFpSUJBby01a2FKU2VB?oc=5",
    "source": "A Crítica de Campo Grande",
-   "published": "2026-12-09T23:36:00+00:00",
+   "published": "2026-12-11T01:21:00+00:00",
    "image": "",
-   "sources": 1,
+   "sources": 4,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Dólar sobe 1,69% e Bolsa cai 1,51% com PEC fiscal e pós-Copom",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanpNM2lSeDRRLU5HcU9jWkt6MWx5X0IxQVZSUDVjLWI3elVjU08xLXl4dnA1b241aVgyNVFpZ0RHZEFRZU9DYVUtMEdnZ0JLY1V4dDZETXkxS0EtYURTdXdtcllXM3VUOUxudEF6ckZuV2Y2T3dFYkZ2TDI4X3F0dlFjaTZiVjFpVFM0UTB4ZTVvZ05LRjl3LW9QQktfbzZqTDdUVkc2OA?oc=5",
+   "source": "Poder360",
+   "published": "2026-12-11T00:08:28+00:00",
+   "image": "",
+   "sources": 2,
    "category": "Juros e inflação",
    "assets": [
     "acoes",
@@ -207,12 +43,12 @@
    ]
   },
   {
-   "title": "Análise: Alta do dólar e risco fiscal não tiram Copom da estratégia de espera",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWEdjWHBnbzMyQklDOWJmNWJGV0hQTm50UWsybC11SXI0VnhiMDBNREY2aWY2dUFGOWxrZzY4NkxWM0J6RjNBMi1Ha2EwYkJFc242YndWVVZIOGJwQURGdnEtQTJ0UFNycFlMT0d0UEVXM3lKMDl5eWtCTk9DT3FzMGtmLWp3c1AwUnFiYTAxX1l2RDhYZ1pCdHprTUNVNF85aXlFYkRIUnhWOFpEVTk5SVNRXzhDcTIxQkVkdzBRVDBLS0kteDdKd3BKTzlXRTDSAd4BQVVfeXFMTm5mcllLajdnT2pzOHVxNnJIOGZmXzV0VGRqelRCaWhabTUwWXZkMUR4MjBKMGhCVlY5cTJPanBKSXQzb0FrSGFKNW1mVHhHYjlIbDJFZTBWdlk2VVVlZldVX2tzcEFfb0RTWk1PQXdzUTc4Y1hpbFN1V2M3LU9FNXRQeTFWMWNmQWcwV29pbXdEWXZBaWR2Wlp2TE5rdEZqd2l6MWlBdHJvUElKeEp0RmJGM0tzUjhfblBkUlJNN2NoZi1vdzhudkE0WUZ2OW1FVDhfMTJIYWxjTkdWdk1R?oc=5",
-   "source": "Valor Econômico",
-   "published": "2026-12-09T23:34:36+00:00",
+   "title": "Dólar tem alta forte e Ibovespa cai com pacote fiscal e perspectiva de juros elevados",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zUzBBaDI0LWJDTTBkZ0c3TDZHTHlCb2pNano2Z1V5NlJLWHRobURRc3JGcmJKSnA2MTM4WTR5a29BMlgwMTF4Qkt1U1pmOXdmWDN0WnRSODluMThRMXZQX3kxWlNRclJCa3RBb0hGeVRnUXdiN2x3?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-10T23:38:31+00:00",
    "image": "",
-   "sources": 1,
+   "sources": 2,
    "category": "Juros e inflação",
    "assets": [
     "acoes",
@@ -221,11 +57,87 @@
    ]
   },
   {
-   "title": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "title": "Ibovespa cai 1,51% e dólar sobe a R$ 5,78 com ajuste fiscal enfraquecido no Senado",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbE4wOWRHTmZpd1NkTXNIR2thTGpkZ0NfbldoSDJnd28xTjAxdEhpbkRQai1qeFJwVmxLUFJwZVE2OG4wTlFtSjNKbkVZNktPSTV1QVVjOE9rYTh4SVJUSmpZVmU2OW9XbG1GUlAzQTJKR3ZkSUdIMi1Za3RzMDc4cjFtSjJhMDNNMVpSZVB0c19ybE9IaUZ6ZjJWZ1V6cHA4cmZsWXZvZFpjR3cwQVdBYzd0TlNaN3pDNWNKSg?oc=5",
+   "source": "Gazeta do Povo",
+   "published": "2026-12-10T22:30:00+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Sob pressão: Ibovespa cai 1% com tropeço em pacote fiscal ‘diluído’ e tombo de Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS0NxZmR2MTZSMmdkbkNqNFV6QzdkMHBLanhrUGM4TXdrSFI5ZklqanZvQmJJWW1VREU2VkxQbFFzazRQMFNlZ1c5WUp1OFZBTWRwT2EwdVR2WG9BeHNyYkc1NWZaQ1V3V1lkUVlxY2RmLTA1MjNCcVZFZXhLRm1GTTJ6WVZsR2pLUHdMYmlpSlRSNzRRV2YwT3JoUGJyT19ScmhJamMxT3A0bmVsa1N2bVROS21LRXRGYmN3ZmVGbFBjc0dVY2ZWbG9UY1o?oc=5",
+   "source": "Seu Dinheiro",
+   "published": "2026-12-10T22:21:56+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa cai 1,51% e dólar dispara a R$ 5,78 com pacote fiscal",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRDBuSVZwMm52RlIxVjJ5MmpCUWxwbUtldGQ4WWNqeW5hM05tWE5WRkYxYzN6bVhyc3FfLUJNNGlvYzd4MFBTWEgtSGJfWWRkekhjLTVvdVFNYTM0MlJpWUE3dHVrMlptTWRoS2w2X3QyaHFSRFhjQ3l5dlRrVlNTbDB1XzdkSURrcE56YmdQNTdGcER2Sk9pdXJJd0t3b083OUZyUExoRQ?oc=5",
+   "source": "SBT News",
+   "published": "2026-12-10T22:06:35+00:00",
+   "image": "https://s2-g1.glbimg.com/flrGTzCGA7rcqIkU-pbLKhRAjM8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/H/q/DVW4KVTAm4HtV81KBWKg/pexels-karolina-grabowska-4386431.jpg",
+   "sources": 5,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar fecha em alta de 1,78% a R$ 5,7796 nesta quinta-feira (10/12)",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NWGlwbXVMenQ3R2JBUGpNVU02WlBEYXlNN1UwOGptTExnaktOejVfUTVuUU0xbjJQU0JSWlNJeXdwWFNBV0s5VE5pT2FQT3hOSVZZeXNvTDZlb25PYU12RzhYNERyYVU?oc=5",
+   "source": "Jovem Pan",
+   "published": "2026-12-10T21:31:53+00:00",
+   "image": "",
+   "sources": 2,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
    "source": "g1 Economia",
-   "published": "2026-12-09T23:33:53+00:00",
-   "image": "https://s2-g1.glbimg.com/L7Utx3b-GnTfYiP7zy_hHDuXBeQ=/smart/filters:strip_icc()/s2-g1.glbimg.com/67Ry1mMKryttCmqVUHqhYhIVRvM%3D/1280x0/filters%3Aformat%28jpeg%29/https%3A//thumbor.globoi.com/unsafe/fit-in/1280x720/s03.video.glbimg.com/deo/vi/66/87/1328766",
+   "published": "2026-12-09T21:54:31+00:00",
+   "image": "https://s2-g1.glbimg.com/r5BUQ9i77SkPBytfYJOatu6l2VU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/q/VAeLO1Sf2V2yBaaTHg5A/261209-grafico-selic-a-trajetoria-da-taxa-basica.jpg",
+   "sources": 2,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic"
+   ]
+  },
+  {
+   "title": "Dólar avança 1,67% e fecha a R$ 5,78 após votação do ajuste fiscal",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX2c1ZE9qU0FQTjBxTlNNYmVTSXktM3pmNnZzY2lOU3B6V0I3dDBDZ3RoSHJvbzJUN3I2LVNuWVFqOVRyMldPelNBd1hTbDVIVV9GcXAzRW9jajlXMlZBRS05UEhFaGY3RnhtMy0zUWZVRmNuRkZkRjM4cExPS3NCbGQ4RUhINTJvTTJhcEZNdWtHRm1DM3FZMFFSdWJPQQ?oc=5",
+   "source": "Vero Notícias",
+   "published": "2026-12-11T02:00:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
+   "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-11T01:34:24+00:00",
+   "image": "https://s2-g1.glbimg.com/5rrj_iFLqHsJAwKKEbibfNqFNK4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/u/Sx78uHRAayauIbpB0AJQ/55631489082-d00a059e0d-k.jpg",
    "sources": 1,
    "category": "Governo e fiscal",
    "assets": [
@@ -233,35 +145,37 @@
    ]
   },
   {
-   "title": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-   "link": "https://www.infomoney.com.br/economia/selic-1375-economistas-divergem-cortes-pausa-2027/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T23:29:28+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/20231025_150126-3-1.jpg?fit=300%2C193&quality=70&strip=all",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom cita cautela, mas parte dos economistas crê em cortes na Selic ainda em 2027",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmYxYnpIdnNHWGJPaFQ1eWhQNjFja2tGUFNuWklSVGx3cE1HR2dQMmxjUGVrSnotNGpmbG1WNENTcGVqN2I5MVc0SFY3SlI5djdvV2ljNHhxRmF3bG5TUkFLRUxESHhhTEF2Uk9oUHVma3N3Rjh4SGtpTjFJUlhFR2lmU25hRlR4aVhvX3RGU2g3Z9IBlwFBVV95cUxOb3E2MGJMdVpKZVNPREt1STdnb3dQZUZKc1oxRlp3QlJucFFON0djU09GaDRKZmVXZzZtMDYxWU50LVcxdlJhbkJVMFI5clc0N0lYcHpRbFE2a2ZtUW1mT3pKQk1WWEFUMGttd1NDRVVFZTFvSVdTdGxjNzAwUng3RUoyM2x6cWJVSVdRVWpNaThZbGp2Y1dj?oc=5",
-   "source": "InfoMoney",
-   "published": "2026-12-09T23:29:28+00:00",
+   "title": "Ibovespa cai 1,51% com pressão fiscal e temor de juros altos nos EUA; dólar vai a R$ 5,78",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlR0hVMThpNGhCQ3p0aHBLQUYzOTBtc2FBOWYzNGpTRTZ4bEY2bXM4alRJM1FwTE05alB1aDl1clNDQ3BkdHdpVjVCTXh1RzlGQlVpZ254eUtoVkdaMlFranltUFByNC1TWG13?oc=5",
+   "source": "Exame",
+   "published": "2026-12-11T00:56:28+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
    "assets": [
-    "selic"
+    "acoes",
+    "selic",
+    "ipca"
    ]
   },
   {
-   "title": "Renda fixa carro-chefe e 15% em dólar: os destaques da Super Quarta no Onde Investir",
-   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-renda-fixa-exterior/",
+   "title": "Câmara discute PEC fiscal que pode levar a uma economia de cerca de R$ 70 bi em 2027",
+   "link": "https://www.infomoney.com.br/politica/camara-discute-pec-fiscal-que-pode-levar-a-uma-economia-de-cerca-de-r-70-bi-em-2027/",
    "source": "InfoMoney",
-   "published": "2026-12-09T23:21:00+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Onde-Investir-2027-·-Thumbs-diarias-das-lives-1.jpg?fit=300%2C169&quality=70&strip=all",
+   "published": "2026-12-11T00:54:18+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/11/img20261123200014322MED.jpg?fit=300%2C185&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar sobe 1,69% e fecha a R$ 5,78 em meio à cautela nos mercados",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXBUS1htMDRYNFFsdmMxSk12czdRUWRMSUkwTlZMWTBQeFM3VHRhU19DeFVYUTFxclZQQURTSi1tUFNrZ2xuMWNVa1RHZzFtRTBHTXF3OHUwNGI4dWtnMGRzTXNVaHRmMHp1QXk0LWoyR1cwNUpxOGlSRDdpZ3ZWbWx6amYxOVpiWHRyMTdON3gxTWZJTUxUU19JOHBVT0XSAaQBQVVfeXFMUGU0Z2RFakFMTHQwUjZjWWIyWFZMZGR1alFfdzlQM05HUHNpX2FtaktEcWhIcmhESk5wS3FCdmNpNEkyUHFoNE81cmFDekFKQ2JVems4bTVGblpKWkZ4UzNzUnNXNVhpa1M5bzRIaUt3dHJkQjBkdTNrM0xfWmUxZ1lCUFZBTEYwejdWTkJKVk4wXzlVVmNHSVBMUURDSDZHYWNJNnA?oc=5",
+   "source": "Brasil 61",
+   "published": "2026-12-11T00:45:00+00:00",
+   "image": "",
    "sources": 1,
    "category": "Câmbio",
    "assets": [
@@ -269,98 +183,31 @@
    ]
   },
   {
-   "title": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T23:19:17+00:00",
-   "image": "https://s2-g1.glbimg.com/lwWOqVnY3QURtydgMU-TlF0cMGU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/T/eCBrtrTkqrTzpyHvPnSg/ton-molina.jpg",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ajuste fiscal barra queda de juros, que ameaça recessão, dizem analistas",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWnNfTGFzbTZ3UkJBSGRld3VNNXlGa0Q2NENObWRjeGxfeEh5OVBnWF8ybXU3TVBLM0VXSnBCUGpXMEY4aUhrZmNRajNXcmVLODVHSmU3Q1cxOElsZkJwSzkwamlRcXdXc01RbVpvRVRhaVNpaG9Nekt5cmZRNjlzUEdYc2Z1LVVSYUZWOEJBLTN3bHJmTktQNjJR?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T23:03:36+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Copom desconsidera queda do PIB e erra ao manter Selic em 13,75%, aponta CNI",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZTNKZVpwYW10LTdfWW9rRE9DZS1BbTYtYzNTNU05cGtDSkwxczI0b293SWx4THJySG00akY2Y3BMcThpcFAwNmpnU2hsbjB1cnZsUFZXRkZ5NXlQWmlDMUxIaWRzVDhsdUtBRzR1SEdJWkEzcERfUG1GWDNLU1duRjNQaFBxa1h5eU5uWWVVZThRWnFHcDlnaVBkd2tnZm9fQ1VOTjlIdjdUNkx2bUg0UHdwU0tBYi1RWllfazljWmFCcUU0QlYzTXNHTTQ?oc=5",
-   "source": "Agência de Notícias da Indústria",
-   "published": "2026-12-09T23:00:53+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUDlzV0IwcXE0UnQ1MlZFeUNTazRpaXdvc3RscFFxZm9sR1FJUVBDdWZPa3Rrb3U4Uy1oaU5zSm9fRDJINjFfek1OeHByTnljaGhjVGlUU1RScEFjUF9rVXV3a0xiRkR5cS1jcUlYd2trWl80M2dBNmdid3QzWi1oSmdNUEpMSEFpODFIVURfQXkxZnVLYWRtT3N2MFRlc3NzYlpiWTRtU1hVY1hzSFJjWA?oc=5",
-   "source": "Agência Brasil",
-   "published": "2026-12-09T22:58:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "Selic a 13,75%: Como o Ibovespa, os juros futuros e o dólar devem reagir ao Copom",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRVFXbG40dHkyRF9HNmpzRXhGQ1EwM3dWemtjdGtqRVc5VzcwWnlFX1VybkllaTJVdVZFY3RBemhiU2VadWZISXF6Y0JWclFnNi1IenhCRkdITUhncFl4QVV5Q3lVTUFMa2YwZnl3VU93QVRlZUFHS1ZEakJqVXVEU1JFQzR6RHdoRHZMamFDUzZSdUFneGJ6T3lNRnJoN2h1ck9Ib1puWExlWTVLN2RLUkUyWHE2UQ?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-09T22:57:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Entidades criticam manutenção dos juros e voltam a defender ajuste fiscal",
-   "link": "https://www.infomoney.com.br/economia/entidades-criticam-manutencao-dos-juros-e-voltam-a-defender-ajuste-fiscal/",
+   "title": "Dia de Sorte: confira o resultado do concurso 1369 sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/dia-de-sorte-confira-o-resultado-do-concurso-1369-sorteado-nesta-quinta-feira-10/",
    "source": "InfoMoney",
-   "published": "2026-12-09T22:54:42+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/Metalurgica-Mattheis-Borg_Rio-de-Janeiro.jpg?fit=300%2C169&quality=70&strip=all",
+   "published": "2026-12-11T00:24:05+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/dia_de_sorte.png?fit=300%2C170&quality=70&strip=all",
    "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Câmara discute projeto que aumenta impostos de big techs",
-   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T22:54:01+00:00",
-   "image": "https://s2-g1.glbimg.com/RXxV339AOLOIswYvrL-rB3QIB6s=/smart/filters:strip_icc()/s2-g1.glbimg.com/DAyBqIJVqjoqDo9B1ScLS-RpsZk%3D/1280x0/filters%3Aformat%28jpeg%29/https%3A//thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/59/45/4064559",
-   "sources": 1,
-   "category": "Governo e fiscal",
+   "category": "Geral",
    "assets": []
   },
   {
-   "title": "USDA inicia nova investigação sobre JBS e National Beef, da MBRF",
-   "link": "https://www.infomoney.com.br/mercados/usda-inicia-nova-investigacao-sobre-jbs-e-national-beef-da-mbrf-diz-wsj/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:52:56+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/08/Captura-de-tela-2025-08-13-150055.png?fit=300%2C204&quality=70&strip=all",
+   "title": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
+   "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-11T00:17:16+00:00",
+   "image": "https://s2-g1.glbimg.com/qy4fKjxagQL_B-wFUYEdO2hUGeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/j/P/SWmVpCSYe2ZiGlHFWwmQ/mega.jpeg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa cai 1,51% e fecha aos 165,5 mil pontos em dia de cautela global",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORzhiallYNUFvMWVlTnYySXJQZ1NjVWQ5UlpLWExJa3A2NDA0S2RSZk9HaWM1TDMyUkNHM2F2UmppRzcxZVJVRThzbmxLd1VmcWZfT1lyN3h3QWVTbGF0MHVDa3hyMWdIZUlIRHhyNmFaVTNxOURYSUpGVVNiWkRUOEJ0U24wTVpvOVhTY2RWZWl4MXJtZ0t2UUZJSUUyM0lqUjRnVWFyanlhWkFIcm9r0gGvAUFVX3lxTE5HOGJqWVg1QW8xZWVOdjJJclBnU2NVZDlSWktYTElrcDY0MDRLZFJmT0dpYzVMMzJSQ0czYXZSamlHNzFlUlVFOHNubEt3VWZxZl9PWXI3eHdBZVNsYXQwdUNreHIxZ0hlSUhEeHI2YVpVM3E5RFhJSkZVU2JaRFQ4QnRTbjBNWm85WFNjZFZlaXgxcm1nS3ZRRklJRTIzSWpSNGdVYXJqeWFaQUhyb2s?oc=5",
+   "source": "Brasil 61",
+   "published": "2026-12-11T00:15:00+00:00",
+   "image": "",
    "sources": 1,
    "category": "Empresas",
    "assets": [
@@ -368,320 +215,189 @@
    ]
   },
   {
-   "title": "FecomercioSP apoia manutenção da Selic em 13,75% e cobra volta dos cortes",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX3c3Z2YxRVhuTEpUY0RFa1oyNW9JN014NV96V08taF9MSm95dk9Gc08ycTZBYnMyZFF3Q0tJbDBJM2ZGY2NOVHlhNWFvYk5qUGNrQ09mUzUxX3ViNGRqWFhObHBUVkp0Y0gwM3VBUzZ2YTJRN2laTnE4MnRnT01HN2FBOU1iZ3QtcWpIejRzTC1KQlNybUc5eS00R1Y1aEFieWFsSkFoZDlVRWJuaTFQUg?oc=5",
-   "source": "Canal Rural",
-   "published": "2026-12-09T22:52:03+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "FecomercioSP considera acertada a manutenção da Selic em 13,75% e defende a retomada de cortes",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYlBJOTdoOVQ2VWtZZllWeUM1cXdzeTdIZE12aHJ6b3pIMHV6Qlh4QkppdUJ4X2NOMVdJNUJQQTdhWTdMald4S0JmYWdIaDBWTGRSbjZwNHliaW9jUHpSNlZteUxoSzdlZEhSSzdCd2VlNTZQQlhLdWtyQk5GaXh1cnprWDd2OHZ3UGQtbWhzOVE4b0pXTHZwcWFBUGFvZjVjc09VcE1kNG9vZXBZOXFmRWFCV19WSXpZcEpzZ2g1U0lrRGUyZmE0bnlCMXA2ZHpxczlOQzIxamw3TXhFUVozVVpPTDVWcUpmWS1waGhWd1pQQ2c?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T22:47:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém assimetria altista no balanço de riscos para a inflação",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTl9GVG00ZDdGSXdrSXJLYkI4cXRIVllBem8yZllsdzRwek9BTEtsaHBJYVNOcTNGcURPcUtScm9Odk9CU1M1V3pSWjVScjFZN3RkaDNUcERpWFVUTnZIa0hoNzNVcG5RQ3ZfOFRfSkRySHBLV01RUExoR1NueDhJbno3RkVaOFk3UVZhalRPdnFSS0NmbUxrU21ZU2lYTXpuMEdudlU5aUx1UzYw?oc=5",
-   "source": "Canal Rural",
-   "published": "2026-12-09T22:42:11+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "O quanto o cenário externo impacta os juros no Brasil",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaWt2clYxY0JXU1Q3R1pFeWkzR2VaQ0dxUnIxWWpjNW5LRlAtSGJVdnBJcTFFellGaG9td0c1Tm81UHNzSjNadDFFVHV1TEZoV3Z2MHJtYmpzXzl6Z0NkRERQU0pPVzF2UFkyTjV6QkZZSVQ0Q0xDZmlIaUJGVzBOeUlsZ0NuelJBZWloTnhEdncyNzQ4a0s4?oc=5",
-   "source": "Nexo Jornal",
-   "published": "2026-12-09T22:39:14+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém Selic em 13,75% e cita conflitos no Oriente Médio",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSjZxUTB2YVNJeXZaVjdpdWVmeTVfSWVfR0tyWloyNExtNnZTenRYZjJnWnZCS2hSR3doMkRoeVIyTmRfT3N0Nk0yMHBLSFpQQmpXWnRTa0RpVDVkMHJ2WndjVVhIOXJLU1lBRHpWRERzWTBaekJtbUIxMG5seW1rd25ja2NHTTY1ZDc2Y2VVQ09fVk80Rkx5RTI0MWFiWUF6eGc?oc=5",
-   "source": "Canal Rural",
-   "published": "2026-12-09T22:37:43+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém juros em 13,75% e frustra Natal dos trabalhadores e setor produtivo",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQnJMSV9vOWdCWkluUFV5dlhpcmotR2JTeUJpZ1E2TzN6ajlDcW1fTjY4LUhXcktUMENkZVdNTEVSNnhSMEdOQmR0TWd2d05Zc2dhcTZxbFpYUHJtVnA1MDRqc2dfVUN6d05HS09pSlhyNzNOVWpoVWZTdERTTjZ2MnBtdG9xYi1FSmtjVnNnbmV5cll2STRaM1h5bC01U3RZN19sMEg3aWJJUjhSb1Y5eE1IZms?oc=5",
-   "source": "Vermelho",
-   "published": "2026-12-09T22:37:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Mesmo com pacote fiscal do governo, Banco Central mantém Selic em 13,75%",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNkVibUhFS2tjNnl6Q3VVcDNQSDdGeUhkelFNSlI0WHF1Y29IMWtUMTZFOWI1Zmh1SmFqcExacFhmclJOMmJUd3Bva3J0RW5UUm5DdlZLS2JBUHlFMVVZeWc2aFl2Mkg4Z3pyZ3VNNXFUTHJoWE4zMjhRSnltbHA0Mm5WaEpFQmszOFZhOE1nd2l5U3RLXzRaMC10Um5oOG4yTkVFekZydUVkd2hLcFQzSzgwUkl4RWRyc0lOb211bEFXQlBpNE9KYWdkVdIB2gFBVV95cUxNMWR2RDVRdXZiUVlIOXZYSDJRcE5FY0NZczZwN0lXQVRQZzBxSktkSzA3a04xbnVuLVZzSjZZQ0g1OHNIbFlYZmZmWXpreTUwanVXUGNKOXdvOTA5WEwwYTBNZlZaeEpXdDFWNmtNMXB2bFotNzVlaG5aN1VtRU9hX3o4QVV4bWluOV9NT29iU0V1TFN0Wms0WjU2Wm1oNWFmZUpmU1QtZmJwbklJT2lJMnZWaGthNTJMRU1XREN1Y1MtRHA5NDgyT05MUko4NjliWFhGdUlqcGZldw?oc=5",
-   "source": "Extra online",
-   "published": "2026-12-09T22:33:25+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Copom cita cautela fiscal e expectativas de inflação desancoradas",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZWNBbG5iWXFNelRZSnBuT0MxUGV3NHgxelBXNzhTTGhpUlU2MHRNZ3FocVYyZ3BFNHRta184cjdhTWl3UTMwWjVkSldoQWMyRlhXMmNNOVFOWHNfMjlvTDZKUW1leXFVMk80SmNTZjZVbXpNbmc0OGpYT1B2aDlKR1RzajZlbldSdW1nMzFJQXo2a3AtYVd3UzNkZ3NmcTRKcUw0UUNfaEdfUmsxN0E?oc=5",
-   "source": "Poder360",
-   "published": "2026-12-09T22:32:05+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Endividamento das famílias volta a subir após 2 meses e atinge 81,8% em novembro",
-   "link": "https://www.infomoney.com.br/economia/endividamento-das-familias-volta-a-subir-apos-2-meses-e-atinge-818-em-novembro/",
+   "title": "Quina hoje, concurso 7183: confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/quina-hoje-concurso-7183-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
    "source": "InfoMoney",
-   "published": "2026-12-09T22:31:02+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2019/10/shutterstock_1113160412.jpg?fit=300%2C200&quality=70&strip=all",
+   "published": "2026-12-11T00:10:19+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/06/Quina-3-e1771069291316.jpg?fit=300%2C175&quality=70&strip=all",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Copom mantém Selic em 13,75%, e analistas apontam obstáculos para novos cortes",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdm9Pb2dyZ3Z1WTNrNnFVMEo3OTBBNUFRdjBoZVZUN2MyUDF6Y2RJLXRPWERsV1JUdnRia1ZxTEFoal9ORVR2UVRucF9heUVvTk56aWw0cHB6TGpNTlJUWlI4VTF5Ni1ERjRzM2JlWGo4WFlsTWJYVEMyS3ZULXBrdThXMGhoZmFpNG5fcUJRcG1ELVNnaUJhRUxIdnZHYnhzOHZfam45c3N4dnJOTER0bw?oc=5",
-   "source": "VEJA",
-   "published": "2026-12-09T22:30:13+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom eleva projeção para o IPCA no horizonte relevante de 3,5% para 3,6% | Finanças",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcWFLUVQ5bHA3ak80VGZmbUpoVnNUMUtGUlIzTzgzcmFYUEg2QjZxS2xLNHhVWXF3c3dReXR4amRSMnZfWVRpRHZGLUtQZXVlNTVQNnFuaUJ3ZEl2b2FaM0dYcEMzM3VzbURkTTZGRTQ3dDQwdkU3d1N1UGZub0JZYzNHM3c2MlB4X1B4M0xPMjFUYmR4TnMtMXJsTGpGT3FPdVotTDhGazE3U1g2T0tCUUxtZnpscXlmdTNldlpOODUzRU90VFdMdjQ0UEcyNjlabmlHR1dJc1d6Tkdr?oc=5",
-   "source": "Valor Econômico",
-   "published": "2026-12-09T22:30:08+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Decisão do Copom em manter juros está dentro do esperado, diz economista",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRC1Bd0xtRkNNSEQ5Ylg5VVM5cElQVVFGdm5LcGdfR1NMSHNuekdCdUdacUhSSl8wSWFabXdLMGpQWFF6X2pzMDc0R0RQclp4V0RYZVgyamZBU2lvNE5EWjdWaW82SnNScl90NGROOUFpODh0SDU0Z1l0WEZPZF96cmFZUVU5ckpwaWluMF9zNU5QZXhqUlBZckMtNDlmek5uR05ZSkdPSlVjZnBDdno5azlEVzYzUjhYRmM4VTRIUmlGV0NHVW9YLTJvdXg?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T22:29:33+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Selic parada e fiscal fraco: onde investir até o fim do ano em renda fixa e bolsa",
-   "link": "https://www.infomoney.com.br/onde-investir/pacote-fiscal-copom-o-que-fazer-renda-fixa-bolsa-dolar/",
+   "title": "Lotofácil hoje, concurso 3851: confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/lotofacil-hoje-concurso-3851-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
    "source": "InfoMoney",
-   "published": "2026-12-09T22:27:31+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2024/11/2024-11-29T114716Z_1_LYNXNPEKAS0GN_RTROPTP_4_BACEN-EXTERNO.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Nvidia alerta para multas “relevantes” ligadas a um cliente e a Taiwan",
-   "link": "https://www.infomoney.com.br/business/nvidia-alerta-para-multas-relevantes-ligadas-a-um-cliente-e-a-taiwan/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:25:16+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/07/2026-07-27T134722Z_1_LYNXMPEM6Q12L_RTROPTP_4_NVIDIA-ASIA-CHIPS.jpg?fit=300%2C200&quality=70&strip=all",
+   "published": "2026-12-11T00:08:59+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/08/sorteio-lotofacil.webp?fit=300%2C225&quality=70&strip=all",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Selic fica em 13,75%: veja quanto rendem R$ 10 mil em CDB, Tesouro, LCA e poupança",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUQ1NVFDdWZxNk01MFN4WUNwYU1Xcl9acHUtUGhDZ1ozaXJ3bG9GQ29tdzNuRkhuWjJlZXJhRHo4OWdaU3ozb1dEbHJSckVxZy1yVmZjNzhWTTl0QVg5UXhyd3FWajM2TDBya1lNWnZYYjhfa2hOUHJlajRtZG1LM1Vxb1AycGU4cE9tWDhYWW4xeWszMzlxa0dFa2tYWmp1bVpwejI3azY4M2phUjZkd3hiOHdNQ090NzZEMNIBwgFBVV95cUxPWHJSVmtGZmx3dXozNnNRZTByWDE0RE9Sa0tSZVF5LUtTd2Rzd055ZjdmX1FQWHRyYU4wajJsaDhpUnVyZUc5S3BXU1p6WHdWSm80OXBxc1lNMTlKNnUzMTNIbjB0T2pRRlVJMVdfUkpHVDhnaDREUXVBcm1UOE1uQzFOQTc3YnY5MlpXbmZqUE5aOHliQ1A1bEZWdTFtYzhkOFpFRndhM0JRTkFXZjRWbTdlQnFZMzB3SzlOMFc4T1NhZw?oc=5",
+   "title": "Mega-Sena hoje, concurso 3097: Confira o resultado sorteado nesta quinta-feira (10)",
+   "link": "https://www.infomoney.com.br/consumo/mega-sena-hoje-concurso-3097-confira-o-resultado-sorteado-nesta-quinta-feira-10/",
    "source": "InfoMoney",
-   "published": "2026-12-09T22:25:01+00:00",
+   "published": "2026-12-11T00:07:42+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2019/09/mega-sena.jpg?fit=300%2C200&quality=70&strip=all",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Bolsa de valores brasileira fecha em queda e dólar comercial sobe",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcUlDdHdQVGJkWEh0THpZVzFpTUdzRHR5RUg2WjNJM1hSZUJsejRhaFN6N09jUmxSMEZjcWpHYjRVRW9aczBZZmhDOWMzcmdmdG50MlBNUHpGZnpLY0RvaURJNDNIM1YzU2lpR1JSUlNGQk9fd3BwRVNXUkpNX0hqVlJwM3d4NkhpNXl4R000czJ1Snc3OFVhajhXeGpISTl1MzNGdWdLYV9BOUhfQWdUUjhScElEclRSa2ZLakVHZUzSAc8BQVVfeXFMTUg3a0xMUHdrc0JBNnotWEpkYnF4RG9IQkVoVlo4Q0FXUk9UWGY1Mzl0emVQeEFiZW1fX3R1V29OQlFpVGtyUmFvaURBdnhVNEVHNFBndGVCTFV0UmR3Z2Z2QW9pb1lGS2ctNlBOMVdRdmloa0pFWlhDcVNzcTh4WXppZlFvMVJxZjdXX0dmTnpMY09ERmI1bEhMMG1vTzdJSGtFRUkxUzBxLUl1Zmx4RVBuSHhJVy1CRDhjZGpTVzVwdldTcERpZDBsMVk2Ui1V?oc=5",
+   "source": "G1",
+   "published": "2026-12-10T23:48:57+00:00",
    "image": "",
    "sources": 1,
-   "category": "Juros e inflação",
+   "category": "Câmbio",
    "assets": [
-    "selic",
-    "ipca"
+    "acoes"
    ]
   },
   {
-   "title": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-   "link": "https://www.infomoney.com.br/onde-investir/13-acoes-devem-pagar-dividendos-acima-do-cdi-com-selic-em-1375-veja-quais/",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:24:37+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/04/money-1632055_1280.jpg?fit=300%2C199&quality=70&strip=all",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "13 ações devem pagar dividendos acima do CDI com Selic em 13,75%; veja quais",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUHhXZVJBbzhYQVlPZ3RPSXlKYmxzRXphVjBzM2lOakk5aFc2Uk1LalJfbllWa1gwc1dJMFMzODBSdk1kVEFYSUZNV3VUTUh1SnUxRW9iRVFqZUhxbFk1dXR3OWg0ZkF5amtEc3Z3Q1h5ZVdHZTNHU1hMVGJtTC1HVUxobjRYeHA3QzV4bDlZMExtRDBZYWZIZUs0YjRMVzFab1B1VFhadnhKVXdISlRUaThaV1hnVDBR0gG-AUFVX3lxTFBkZWd2aDc5RDd5bzZlOExlbUlRbVVzNjVpTndDZGJtcFpiVWhORTlGN3FBbFlISXZmSWpzd09jQ3N5bEVWSnIzaEUyN3hsbkhGZzVTVFMzcjh5M0syLUhHZDJxQzBuS3QzeXd1SlhjRXZhejZyS3VVUnlTN0JNSXoxdUFIbGlFOXNheThqUmhRT250dEtCblFJdzhxUThGdWppaEd2V1NrX2sydV9IbjhaSms4SW90aTdjd2dseGc?oc=5",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:24:37+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "Copom mantém Selic em 13,75% em meio a risco fiscal e inflação persistente",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLXkzZXl4Znc4LUVBVTRTTU1HN08yWjZyMEp0NXFNb25TdnZmdThkaUtISzJIVUZJNkh4QnR5LUNDVFJIRnhzN0FHckdfSWlwRjR0NVJyZE5YcmE3Q1NieWVmN09DRlBBYjBrcW8yOFFiNXhlOV9odXI1cFNPZHVodWliRVJGTjJnZU5vUDRzVUFlNDZtNzB1NkdIUkx0QlRwdnhGYTZ3RDNENzNrZnZ3aXRUN0rSAcgBQVVfeXFMTUhYZVVoclBJZGQ0RXNfQ3B5V1hPQ0FKT2lLSmNnNmViYVV2TmxHV1UyLUVETTRtdzFwTTFrYmVURTR1UG9NVnNsSldvQVlUUGJ6bnZHWWZKQ2hJRVZOMUNJTmtiQnZxUmpuS2o2cmk4cjExZHJlQS1KdG1JQ2syOUxDMWgtRXl1VzRQRHN1N3JSY3ZyQVpoYV8zVkR4RG43YXpqOHhjVmthQkFodEd5VXFRUUxfY1hLOUpIMlEybmFZNFpJWVZpS3o?oc=5",
-   "source": "Bloomberg Línea Brasil",
-   "published": "2026-12-09T22:22:42+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Copom eleva de 4,7% para 5,1% projeção de inflação para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRkF4RmxHSi1IemUtMFlrVUliUTBacUV0U21wNkxEWUVLenpHQUtJSkxfeFk5OTNjQWdqNld2aE9DTzBCbm1zM0pSQWpHQWdfODhLZkVJOXBQNmZZVGFyd19SV0tkaEc2ZlNpM2JUdktsa2l4Y3FCdkpoQ2FfYTY2VTg1NTE3SElfemt0TzNXME9rSkVxclBEaFlmRkluRURNU2c?oc=5",
-   "source": "Poder360",
-   "published": "2026-12-09T22:22:05+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ao vivo: XP e Monte Bravo analisam o Copom e a renda fixa para 2027",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGZBLUpuMzdwajU2TGZHTUhzTGZJM3JpOFVCTXdxTXJ2Qk1mQ2FfYTRTbWRPZUpuejg4c1VwVHZaNDh1QTJzQWlFeDc3bDJIWk1NVEZlbE1taTlYNzJPNDd3Q25RZ0RVZmxKV0RiZDB0QVJ6MWlyZmNSU1pYdnNqaXJvR2x1aXpSM0HSAY8BQVVfeXFMTkVkYk1FU1I2QkRTSGE4LVlIa3EySXNZR3RhVG5idGRidVlIZFZVYUY0cDRpd2JkXy1CZzZ4aEk2WG4wQmpnQWstOWN2ME51ZHpNblZfZWd0cVZOcExYZ2NNc1VCLWs3YjVsTzNWQVJyZ09aOUJJNklfajlzbURkdGJ1cjNQSTN6LUhTMEd1Wlk?oc=5",
-   "source": "InfoMoney",
-   "published": "2026-12-09T22:21:58+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Selic a 13,75%: 4 pontos para entender por que o Copom manteve a Selic pela segunda vez consecutiva",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQUWxNT0pleGJiRW5yYzNpbDI5d3JnX0VDYmNEdjlwcV80SU5tanhfVENKSHV1alV3U3ZxMlpQb3o2RktCandZeHV5Y09WNkc3SjFkblBfNEtVQ1Y2clBTQmxpRWVzTEdGT2NNSHVJbFkxV1d0N2pv?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-09T22:21:30+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "O Copom (Comitê de Política Monetária) manteve nesta quarta-feira (9), no último encontro de 2026, a taxa básica de juros (Selic) em 13,75% ao ano pela segunda vez seguida. Por unanimidade, a decisão foi tomada sob efeito da nomeação de Luiz Carlos",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02YjRTNDhtaUtBbmd5d1d1clM4WGpTVUJ2WHB5Y184eUhVU0FtcnBNQ1hSdlo3bEl6MkEtX3dHd3l5SEpaUklvdHAyZW9wOUVkaEE?oc=5",
-   "source": "Instagram",
-   "published": "2026-12-09T22:20:16+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "selic"
-   ]
-  },
-  {
-   "title": "BC: Copom segue acompanhando desenvolvimento da política fiscal",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbk15U1NMbHZDSTRxcF9rSUwtalY0V0FsdTNpanNkeUY3azY0eXhFc0g4TlBXblMwdFM2NXg2bGNfb1dXWXNJZDdhTEZsQkFiOWNkM2otM2dXQnBIaXBnc2hkUUtKbFMxeTJKX0ZfZ1FpY3FidDA4ZEtIREMwdVpwNHdUVE5tNlZqWWZvQkhYZld2aEVuR2dfLVh2RkV1Smt1VTNYM2dVVE9TNDdscDdBWU56MmpjbVFxRWp1dFFsZG41MjhfT3Myb01YMA?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T22:18:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Copom mantém Selic em 13,75% e prolonga período de crédito caro para trabalhadores",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVVBSlRqZWxNTkU5QXkxd1JVSFhYTUdJN05oSU93WGluYm4tN0Q0Vjk1cFV6a3g1UmktTlVBU2JOX3d1OVU2eGNjYXRQQU5Va2hKVHBLeWJUQzltZ1RCUW92ZWZmaWxBb0ttY2JHMmk1a185Nmk3cVRGeXVtWDFpc3lUQi1vX3dQd2RQYWYzM1loc1Q4TXBXSi1jaVYtTldCSFVDMnhOZllKWnRSRnB3VkpB?oc=5",
-   "source": "Rádio Peão Brasil",
-   "published": "2026-12-09T22:17:42+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic"
-   ]
-  },
-  {
-   "title": "Senado aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
+   "title": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
+   "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
    "source": "g1 Economia",
-   "published": "2026-12-09T22:17:06+00:00",
-   "image": "https://s2-g1.glbimg.com/58BURIAPyEFbUc854XB_sjurgUg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/l/r1PVB1TuApSBczRjnxbQ/55648579102-7f55cc52d5-k.jpg",
+   "published": "2026-12-10T23:45:08+00:00",
+   "image": "https://s2-g1.glbimg.com/AHD2Upw1-WIGfdWBWDWaHm1X2NA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/e/p/obPPhUTBaiFeWrYOCFpg/gb-08-corridor-destination1.jpg",
    "sources": 1,
    "category": "Governo e fiscal",
    "assets": []
   },
   {
-   "title": "Copom mantém Selic em 13,75% e encerra 2026 com juros elevados - Suno",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzSmQzMDJfTE81eU5ZSC1LSDhrZHFIVnpIaVVDOVRMMk4tUTJXWmo3OWI1TTg3ekRZZ1RyX3l4UmJ2WG5QelNmUHFNZmNMMkhITncwaDhscEVodFZ5OXdwWWZKX1NJbmMzMkl1Zk9EbGEyeWpT0gF6QVVfeXFMTUR4RWV2T2wtNEdpa2VtaUhYcVdtcE5Qc1BkVlAtcWxjM3ZxcXhHU1JsQ1VOTzl0bTZDZ3pwOFlXUmY0cmxIaXBEd0RTb2tCQWxNdmdNYTNlN1pNOTJnLXZuLXhiMkZ1QWQwdEhNcXI4STNoOHpYZlVWbkE?oc=5",
+   "title": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+   "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T23:44:43+00:00",
+   "image": "https://s2-g1.glbimg.com/RXxV339AOLOIswYvrL-rB3QIB6s=/smart/filters:strip_icc()/s2-g1.glbimg.com/DAyBqIJVqjoqDo9B1ScLS-RpsZk%3D/1280x0/filters%3Aformat%28jpeg%29/https%3A//thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/59/45/4064559",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "ipca"
+   ]
+  },
+  {
+   "title": "Reforma exigirá revisão completa para garantir competitividade, dizem tributaristas",
+   "link": "https://www.infomoney.com.br/minhas-financas/reforma-exigira-revisao-completa-para-garantir-competitividade-dizem-tributaristas/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T23:40:43+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/liverondeinvestirreformatributaria.png?fit=300%2C146&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T23:15:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQnJTYXdxdnBNN2VIVmxqbUJMYWlrWTBaRFpYMUR2MVZ0cHRXc2VSSTRBZzFoWE1JazdWdlRkTzN6b1EyaU5FbGZvRkhzN2M1OWJWcjVOVHFldF90YmJpcTAtSW4zWG5XdUczQUlNSWVHblZkb1paYktKalItNWFLSEZDUkE0UklNTE1mR0ZyVVN1SlhQMjdRSVAyTGdNVTVETFdma2FRaTVnckdMVTA2Yi1BdFc0VU41STloNnprQ3RWQQ?oc=5",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T23:15:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Reforma tira pedágio para negócios e turbina previdência: o 4º dia de Onde Investir",
+   "link": "https://www.infomoney.com.br/onde-investir/onde-investir-2027-reforma-tributaria-alta-renda-sucessao/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T23:07:26+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/oi27-thumb-dia-4.jpg?fit=300%2C169&quality=70&strip=all",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T22:56:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Urnas, fundão e elogios a Motta e Alcolumbre: os recados de Lula em diplomação",
+   "link": "https://www.infomoney.com.br/politica/urnas-fundao-e-elogios-a-motta-e-alcolumbre-os-recados-de-lula-em-diplomacao/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:55:35+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-12-10T221507Z_124766619_RC2A5PAYKKGZ_RTRMADP_3_BRAZIL-POLITICS.jpg?fit=300%2C200&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "BC mantém juros em 13,75% e Galípolo termina mais um ano dando prejuízos ao país - Sinpro-DF",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ3dLWGpmeDE1LVluRlVCQk9FTnkzcFljOExkaEFOalppamVOb0p2OWRBcGpVODYtMk9veDhBbmJubEdocFRHcUdCWTVGRVBXbVhpaEwzX1R6M2ZxblVvXzNGa3hkV1NaaGxyRDJITkxfVHFkY0FONXFsbTN3OFROZ05MVkN4TzdmeHRGa2VwcmpSX21uU09TTmNiZDB1WDJ1Ukc2Sk5Yekc5YTQ?oc=5",
+   "source": "Sinpro-DF",
+   "published": "2026-12-10T22:50:58+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic"
+   ]
+  },
+  {
+   "title": "Juros futuros fecham perto da estabilidade após decisões do Fed e do Copom",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaXZKdERVMkJYT0VESEZmamVaSk9jc2JjRTdGc082d193Ni16UXRkNEE5UjFzTG1WV3pDVWUxejc4dGloZmNMS0t2ZktZM3pjUmEwSUJUNU9YVktCNXZSRmhnUjZEWVRJWkhoOFJxWTliSUpvbWI0N2NNZjVSb09wVnJYTXFPTTdHXzlJNWFTTDZYZ0g2eTNXRDlzVEtyaGc0cmF2QXkxc3FhNEN6dVV2REp6WWoyWDF4RU1QbGJWbWtMTWFrWUE?oc=5",
+   "source": "CNN Brasil",
+   "published": "2026-12-10T22:45:15+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa perde 12,8 mil pontos em oito pregões e dólar dispara a R$ 5,78 - Suno",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GUFp6eU5BNHZHRm9pcnFpVTRpZHBKRHFjUmk4TnhRTFB1OVpnMElHbHA0Y1hSU1hiUGQ3WlV3eHZPNFNRYlBseHdxUHRFZy03S2tWOXFCdkozRllXbEh5ZnY4bFhSZWt4MWt6Y3hoX3J2OG9TMnfSAXtBVV95cUxPVUQxSktiUWdWNWxIa3JObUVnU0xGcGtsaXBGeEtweEZ4ako0cjlDa3VWamJuRXBGSEluZ1lZc2o0dEFJSncwdU9NQ3NqMlg0UUM3WnhGNEstbmlaVGRSZzNna3ItWk1HLUFXaUUwdUYzeUY4emxGZ2gyX00?oc=5",
    "source": "Suno - Investimentos Inteligentes",
-   "published": "2026-12-09T22:14:47+00:00",
+   "published": "2026-12-10T22:38:13+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Rafael Fonteles é convidado para o MEC e ganha espaço na sucessão de Lula",
+   "link": "https://www.infomoney.com.br/politica/rafael-fonteles-e-convidado-para-o-mec-e-ganha-espaco-na-sucessao-de-lula/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:11:16+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/10/SaveClip.App_719565411_18090106907526939_3345738196886058584_n.jpg?fit=300%2C249&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "IA em queda livre nos EUA contamina o IBOV, já sensível por bancos e Selic",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZzNQU3Ytd3ZESUVRQnFTUkRqckVJcnQ4VExqbXhVRExubEx3aEo0endPMXVPdkxGVWdSal81RnNTN3FKaUZiSWxQUzEtV0k0OG5pYlF1Qk50cVhkS2M4UzdGZjRGVnA4cDF5SUotU1I5OUNONUVmd1dQdEFqVjFJdWdZX003WHpKajMxcmJVeHI5d3NabE4ycXI0QnFleVJSSnh6QmRjNXFuLTdLdWZYZnBlX1loRjA2SE5ucGNIZ9IBvwFBVV95cUxPZzNQU3Ytd3ZESUVRQnFTUkRqckVJcnQ4VExqbXhVRExubEx3aEo0endPMXVPdkxGVWdSal81RnNTN3FKaUZiSWxQUzEtV0k0OG5pYlF1Qk50cVhkS2M4UzdGZjRGVnA4cDF5SUotU1I5OUNONUVmd1dQdEFqVjFJdWdZX003WHpKajMxcmJVeHI5d3NabE4ycXI0QnFleVJSSnh6QmRjNXFuLTdLdWZYZnBlX1loRjA2SE5ucGNIZw?oc=5",
+   "source": "Investidor10",
+   "published": "2026-12-10T22:08:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -690,10 +406,30 @@
    ]
   },
   {
-   "title": "Veja a íntegra do comunicado do Copom com manutenção da taxa Selic em 13,75%",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM1RlX3hwbTZSV1VkRjRHVnJ0VHFpRXA1TlIxZmZ1UEFDcFNsUEdGNGF4dWlWTDd6aVlxcUNuY0puWl9vcktJN1ZXOUptRFRMRC1ldGtSSXNUSzVkLUFYWHpLU1hsVTU0WmxyTzY4cjJxZjRVVkhNWXQ3RGgxVUhFeG9uMjVWVnpXMWlwUnhBemdlTVFFRzVUNExaYkJaVHdWb3JZRmxaaGVZTWlPZ0s1UXlRbElQQVl6b0pWS0ZhV2U3Ym1jTllNRnVGY1hIb1NfdXFLYkJPSmNrVDg?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-09T22:07:00+00:00",
+   "title": "Lula é diplomado pelo TSE e diz que quarto mandato marca o “fim de um ciclo”",
+   "link": "https://www.infomoney.com.br/politica/lula-e-diplomado-pelo-tse-e-diz-que-quarto-mandato-marca-o-fim-de-um-ciclo/",
+   "source": "InfoMoney",
+   "published": "2026-12-10T22:03:35+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/55700502142_28a628c4e4_b.jpg?fit=300%2C200&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Fazenda: Trabuco manterá chefes da Receita Federal e da PGFN",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T21:53:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Lula e Fed complicam o trabalho do Copom",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ2tRWFlIM3FVUDhjVTBxWUxRRVVvbWdLcVBOOUlxMmJUSkc5dkNxVWNBVk01dWJlRVhxNHYtaE1NV1JrQ1ZhcnQ3UlhSSmJOQWRlVVNqdTNuSzFCc20zUWtqaHUxYUJNOEVoZG9VS2tBMmRQUDVyd0k4RjVJQnlUaldBbw?oc=5",
+   "source": "Gazeta do Povo",
+   "published": "2026-12-10T21:49:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -702,10 +438,10 @@
    ]
   },
   {
-   "title": "O que mudou no comunicado do Copom que manteve a Selic em 13,75%? Veja a comparação",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtd3dHUmR4d2dXRERUakZ1c09MUTVIc2ozT0VPRGEwREQzeGUzWWZjdWJDblhFOXNnMkkyei1vVVVIYzI2SWRVZ0lsbHlIVUZob3RXM2Q1Zkx4ZVV0RlNSemNTYW5MR1l3R3hzajdyM0xWRjA1dVE2WVp0RmFVeU0?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-09T22:07:00+00:00",
+   "title": "Dólar sobe globalmente e DXY renova máxima em 21 meses com visão de juros mais altos",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFYzendMU0ZZSXI2OFpNOWxaYlJtd0xteTVBaExnU1o0OHJSdVhhYWh0YUZMdzlzbUk2Z2prQlk2U0RkdEZTeW9OeDRWLWwxSDJPYjBTc2dFN1BTb1c3czhQTlJsYWJmMGw2RGZnQVo3dU44WG14S2J3czBiTVF0MlJqUV9HZE0zS1RTc1k5SUFMYm5iTU8zcVhRaEE5TXNVN2hyZ19nYzhRUzhKOG1aVDhjSzBhTm03NTE4TFhXd1HSAcYBQVVfeXFMTWJvRV84Y09GTE5NbHhObERRTjVJcDdTb2UxZGVycDRtenRQOHBtS0tNbDBnc1RDTWFIOThYSC1lblkzeTJnT3FNekFTb1dCTkhub3cxMGJzUVUxVVRQYndWbHRfVl9iblZDdENmbmZmWDhESmJkUFZSX0lHMFZJeXdMLVlDZVd5RFhJaHp3WUNlS1ZjR2hqcHpaSmFkS01mOS10ZWs3a1loRmdUMVpDeUVQVlR4OV8zc3RfM2tHZ0k1UF9vU0tn?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-10T21:48:13+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -715,20 +451,276 @@
    ]
   },
   {
-   "title": "Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil",
-   "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T22:06:55+00:00",
-   "image": "https://s2-g1.glbimg.com/2syMBmyf0rj8juzDNDTRIhhtBf0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/J/3A8AqAQ1OXzIQmBHMXjA/whatsapp-image-2026-05-22-at-15.46.38.jpeg",
+   "title": "Juros futuros fecham com leve queda após decisão do Copom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQjE5ZTg3SmpNdmxoaWtCQ0plNFpwZjN3NWw3YnY3ME9UUDlhc2FwaWJON3FzWk9jdDVqUFZCWmk0OUtTSVJwckt1ekY3TjR2NUxwTEg0bHQ4NVRKVkI5RmVGVTB0MjBVbXN2dFQ1ZzhSQWFXMGRDZnVuZlVWU0N0eWtBZ3V6VlU2azhKdm81UE1iR0hEMDJ5OWtKal9QQQ?oc=5",
+   "source": "Canal Rural",
+   "published": "2026-12-10T21:37:50+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa despenca com pacote fiscal e Fed; CSN e Cosan caem mais de 8%",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwaXBZNmFrSEpvRVlpYktqTWtjTkpKY1dibHk1YkFyOFJjWXpqRXRhaVQySGw1X0tuc2F4cFpxRGJPOFRCZzhjX1E0SHdCeWJTSjRnekNEVk56M1lCNU1yUUZVTzZ5bW5XQ2c?oc=5",
+   "source": "ADVFN",
+   "published": "2026-12-10T21:35:40+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar fecha em alta de 1,71%",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGdBTW5DQkswdm8yYjJSaEFyeGRocnhKZjZxazctRFJReGJ1Nkx3bzZjS2VLWFE2OGwxT2p5enFka0o1bTZEcVZwQ2FySG9lS0N3QUxEdVo1RWJCY1c0ZFIwQk5QUEpkdXFtTGRzSkRYNEdPOWV6T1JDdFVjLWlwdFlEUQ?oc=5",
+   "source": "Agrolink",
+   "published": "2026-12-10T21:35:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar dispara com aposta em mais alta de juros nos EUA e pacote fiscal diluído",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRE5DdkNYN05FSFN6Qk9hcWFpbXNMQ1JDVXd1a2dBaEVmMlg2bjI2SmRIRUxocEVNbHpPUkI5WWxXUGx3eHI2RzR5OXZOQUFYNlJfU2tBaXZIMFpLZFIyZmhwcFBHY2FpOGJzREg2aUR2d1RieDQzNWZNTndwQWU2SlA3Yy1UbW1sMFRMVWp5VUdneHZ3NTYtc2wzY1IxQ0doOVV1a1hCWi02X2hjNkVxUWgzMTRZRlpQazBVbmN1LTdwOEtjS0E3ZWVuQ20yelIyZ0RRbUhpdUdhYW5MRG8wUw?oc=5",
+   "source": "UOL Economia",
+   "published": "2026-12-10T21:32:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Tesouro Direto hoje: taxas têm desempenhos mistos apesar de fiscal e receio de juros mais altos",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTmZ1aE1Xakl6VkRNUTVJNWlRMW12dHoxSEdZNTZkNDFBS29JUS1TVGxwV0RURW5zZmlPSnQwN0c3U19zWGdEcDhNOFJUVHVhMXNTdkRuRGJTT1E2cVdITF9UVmFIMnhVakdJN1VHSlJ4U3lkVndjOFI4bXB5dkdxZEJRRy1zeVdxbHYwRkEzSzZCcVRBekRFZGZ0aUVhWUlGbWZtOFRGWjNGS3o5NnBkQ0IwYzN5UUw0MWs4OGI5RDdGUjQzRV9vTkxHNEpKU2QtTHlQU2Y4aVpOSmlKdkY4WnpFRUE0OFotQmfSAe8BQVVfeXFMTkhaa1U0aFJjY0RINHFIYzlldWdqblJnbTFWMDRlZ0xwS2tEdDl5UTdlWHhyVlVzRmhZV2NuYUthS0FpUG1aOG9UbFozWDJqS0I1QVFRUUUxV2xHcW1IR1ZjRGtBSzlkSFdFU2FubXdOMjVTblZqSzlvYmxRVmloREFJV1VXdVRjT0c5ajJ2VmQtRDI4YV9kRVhQb2pJQWVabVJuQXVtcTNvN1pwSjBMVkVZb1R3cTNOWUk2MUozbm9xQTBwUUVaQW5oMk5RTzcyOHBPRVJBbDl3WDVxTXlNX0VZTWNPakdjZnkzZ2o4Vkk?oc=5",
+   "source": "Estadão",
+   "published": "2026-12-10T21:30:13+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar tem alta forte puxada por pacote fiscal e decisões do Fed e do Copom",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONm1jelBuV1ZJWEtGZC00WTdqY0t3N2Z2QkFMRjRFTkV6RlE2NzBKRXRXbi16b3YwUmhhOEwyaFlXLW9MRjdiRWR0bm1aaTBTUnNVSXRoR2lMYUVDODVpQVBST3FNakJDUTJuZ3dEZWpTOG54U1RKUHU3ZGJ6SVBzV2lFNXN5NlF4azFrcDZUQk56UGRhOTc5X3JsZW84OFlaS0d6dXRBSzdXT0RUMnBYNEl4OGl3VWYxZEJWdFJtY3dyS1Q2UHpYcFpxWEJNM1U?oc=5",
+   "source": "UOL Economia",
+   "published": "2026-12-10T21:28:07+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa cai mais de 1,5% e dólar sobe a R$ 5,78 com PEC fiscal desidratada e tombo das Bolsas de NY",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNy1LclB5RmZlNzNNdXBqcmkzWlMzOERTeXZzUUVpM25neE1lalZiWFpRQ256ZEJxcEdYQ21SVzFJUUV5aUhfWFhWdjZHM182bV9waENlYkRlR254ckVpRVZtX0doRENHOUlscDZLLUg5TnNSRVk0V0dydnduSkZGUE5JdlJKOEx0bUtSRE03UGp5aXE4SVFrMzFrblNfYmNod19SOC0wOW9oNkxiZjMwNDBWZGtmeGY5RmNTR3JOT3FsajZ3cTZGODgxWnd4eXJwVWJVTUxfRHbSAd4BQVVfeXFMTUFhalllMXhCS0V2czB5VTcyQmo2M3FRZENuS2o4RzBmY2wzRlY2dm5pOGRBc2ZpdU1kbFFKbFpjZkl4bU82NDYwQlNrV2xvMVh3ZHJpeGZndE9ycld4cjdoVm54N2FQVDJ2b09ITGprV0VkazRkSTdHb05OZkFsYUc0b0czeFFFaTVES3I1aklvY3RXb2hxRTljWkotYVMtUk5LUUNaeFpNcmdJZF9OcC1Wb0VPMGN1eThJZjMxYUc3aHNzSWREYTN5c1pRYVVkdzNnQUVSV0o0V3JsVVBB?oc=5",
+   "source": "Estadão",
+   "published": "2026-12-10T21:26:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Informações Financeiras - Enfoque",
+   "link": "https://news.google.com/rss/articles/CBMi_ANBVV95cUxQUUEycmFCbmEzSTktZXFpRWVPTklmWk9kWnlsUzVNM2ZxVld1QjNzbGJmNU5SWkVWNkVMMEVCTFl5YnlRdVZQbDZZTFhlWW5rU2V1MV9qQ2xGb3NudFNMYWJkMGJiN2w4YTdkUFhobWh5OG9abDNIWE9WY3c0YkRDaXhvTk5EVkxoeXhiSzJDZEhheWg2TnZMQktmbDgzZmZWOWY4ekVMT0pRZXZjd0VNTkcyZHQyRHM0Sjg4VElYeWZydHZTeVNmdUZ3VVRVZmhhV1J3c1BvZlhBU3oyNi1keHRqRm5FSV96LW9MWnN2U2QyNUpHakx6UXpyY29WQ2JoLTYxUDdXNmV6a2tEM0NZSXNUblBMWGxyLVJ4V1NaUkJMZTZBOHM5c0tmTGZIdmFKdUhUSUF5QldEb0cwSmF2NjVkUXhCNG45VWdpUTlmT3FsWjc1N0hOYm9tc0N0VFFsUmtadzBhUlYzZHpIOTdIeFZJaG5YdmEtM0tLYTNySF9TeFhEZmVUejhON3I0MHNLcTlqcm1iN3VMbTVQQXplclhzYjNTbzc4ckdiN2o3bHgxQzZIODFYbTd6bUZPZ19sTmJHSUFCTDVFM3g3ZUFpTmZ1UnJ3ZmxPbi1aRjdqMWM4VWZPbFc5MzlJbElvMllSbW9hdjJ6MVlBUTR0?oc=5",
+   "source": "Enfoque - Informações Financeiras",
+   "published": "2026-12-10T21:24:04+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa volta a ceder com mau humor em torno da nova PEC fiscal e queda em Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXBQZ2JqdGN2aExTeW1JM2o0Yl94Z2UxWTJTVlRueFNaa3ViWTU4NFJMeUNmMTlKVFlSSWhEeDZKRW1aN19aLVEyVjQ4MzdMQ3AwUGRrTk9TVG5aLWVGWXhWZmo2NHpPMXh0LVhVMllicTlwUjE2Y08xWkhMaHQxazBlbUR0R3hFOUZXdEpjQU82TWdOOTJTQThBZXJaTzk2dlptZ1BkR0FFcVZTY2tVS0VqVjZkUFJLMmFJTE1Vc3hNYmZZT3hrdXlQQ2NkZEtxRXR1LXVUTnRNM1JLMFHSAewBQVVfeXFMTUJleVJqLVlRWHY1UDV2X2lfQkg4b3B6RHA3WV9XckRtM1dJV1dYRGxXOThLUmZMU0hXcVFpeE1qU2ZfdHhFTUZfbmNfMUhyVVZPTEdYc0pKTGViOUtkZ053Q2tEZWF2d3FYQTFIcFh1d1RZU3JuOXlrUXVlTktIUkJBY1ZLbmdlcTFtczJiREUyc21xQnBUamoxV08wRUtvU0RFdUJmYktxUEdsZEV4ZlFTbGFyUTJFbnFPSWZranhoZHp1dmdaZzV6YUZaVlB3TFNzSnNnLXdUNF9GOW8xM2hDYnkteFFHQk1uV0E?oc=5",
+   "source": "Valor Econômico",
+   "published": "2026-12-10T21:23:40+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "📉 Fechamento de mercado | Dólar sobe 1,71% e Ibovespa cai 1,75% nesta quinta-feira (10) O dólar comercial fechou em alta de 1,71%, cotado a R$ 5,781. Já o Ibovespa recuou 1,75%, aos 165.155 pontos, em um pregão marcado pelas preocupações com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNUM4YXNIMWNuTjNoZGZQVXlCVE85Xy1hTUI2SFotNk9YM1JBUkhxQXR2YTZ1c2JLSVlxX2YwYmp0a2MxY0hlUFAweHJnSU1BRmFrcmRR?oc=5",
+   "source": "Instagram",
+   "published": "2026-12-10T21:23:08+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa fecha em queda com receios fiscais e perspectivas de juros elevados",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNjBFaUhWVTdweFB3anJrZUN0N0N5bkJXZ0szc2dmeFV1X2R1ZTByeHBMdHhxV1RFenR1Y2pjQmdiMGVmdVVINTRsZUx6MEFEU253emt2Nm95NmJaVUtZNHRtblBXbFNyZlBXc0NQQ3ZKem5WUFVXWVZaTllPMFh3YURsUktCRHBhVUprd0F2Z1pYbDFGdDgzQ2E3Rk00eFg4NUpOal9CMnYwNFhhZThjLTJFY0l1QkFubjdvYTVfZEZ4Y3RqOVFGMzJGeWNyVkpFTVE?oc=5",
+   "source": "UOL Economia",
+   "published": "2026-12-10T21:17:26+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Ibovespa cai 1,5%: visão de juros altos e pacote fiscal desidratado guiam forte baixa",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdnZ1c0tfTUtvUGxxLXJRSHJXNEx1RXl6SmVnb080ellVcFJqdFhMekdQY1Z5MGQ2RkRYam9oR0pNYnVoaTRSWmtTb2N0bVlxTnNNZEhZSDJ3cWcwZmdGcE1FcWVxbTN4UHBubVRmWWc5dlM0MVh1R0M0RTdENUc0STRqTlhxeTBrREYzckprNUdEVmxhUGU2YXhJbllpRi1OWDJvWVpWUVJIQUp1c0FmMW5OVkNuQdIBuwFBVV95cUxQMy1OeHplZ01OYUpWMUdTODNWejFTUW9jR3R4MTl6d3A3OU9rNkNLZWZFZ1JKUS1TMUVSTHJSZVNwaDNPeEtVVTVaZXZEZVRoQUYxR1NkVXBOUi1ob2hWQWFZOWFNSkVWdTU1UEFXMnNEbVVHS1FqUHFYQzdfQ0twTFM5X0tkVW5kTGtsYWVTUEpTMllFWXowRks2ZlBIVlpYSWR0dFc4RzhHWUx6czJ4MnNya3FTaERVTGRj?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-10T21:17:07+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar dispara 1,71% e se aproxima de R$ 5,80 com juros dos EUA e risco fiscal",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdnNOYTdxeHN4bzhXUFJpUEhQY1lvSm4wamZaN1duN09CZmJpYlZ4ak5kdTdONEtfcVRvQVBmRFdZWkJlcW1udHZpa3Ntc25lbXlVQ0JIdll0NlNjYVlTWUMyVFBWanFodnFqNWs2amN3aWIxUnZtajhLc3Y0YU1JN0NScko2U1ZpbmVidjBKNXpvdw?oc=5",
+   "source": "ADVFN",
+   "published": "2026-12-10T21:03:21+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "INSS alerta para golpes relacionados à prova de vida",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+   "source": "Agência Brasil",
+   "published": "2026-12-10T20:54:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Copom mantém Selic em 13,75% e Brasil encerrará 20º ano com juros de dois dígitos desde 2000",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcGpaUTlrWG9xUm1XWkhxSFRNQ3RuUTRSdDd0VE9ZcWZNbFBXTm5IdVkwdHUyV2ZvRmpieHBzV1poaUFOUC1oRkRlaENWMk1lby1hOGpfQ1ltM3pfMUYyWEpYYml2UlF0c0JEWXVnUTZwdk9NTkhsUkd6MHFCNmpjUzkxT1pOUVZkUU91Um5ubGdMUHdoNHlDdktHelZybU9KSVozWVdNNGxPTjEzYW5RQVM1MUVUN0d3RERQdmp5d0RIUzNlWVNteks2TDYyZWNJYndCMzRMMDZGYlg0S0hUeThVVXZ1ckE?oc=5",
-   "source": "Jornal do Comércio",
-   "published": "2026-12-09T22:03:43+00:00",
+   "title": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T20:47:28+00:00",
+   "image": "https://s2-g1.glbimg.com/p1wE1SVbt7CLvsD9tO4CKZW7dbM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/S/H/7RShsGTmadKQ5K9zMgBg/itau.jpg",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Juros futuros têm leve queda e destoam de ativos locais, de olho em atividade e Copom | Finanças",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1JCR1VzRXNlUnl1UlRSRVhfczZJM3RRcjRqbkdzRHVvNzlqTzFVQnV0ODJHTVo1ZmhNaUV3dUJTZUhIb0NoZXhxdXhJNWFkTUE1MGNVX3ZDQ3phWnBTTi1RYW8yUmVFamxrVVBjdTBncjlnbm02ZmIyYXRLalRDX1VFWEFCSUNFcVQzakR0Q2dvczNRWmxaUU5nXy1LRk5tbE1BNGFBMDg2eFpOUm1QWFJSeW9xR1FGVHJwS2JpWVU2d0EydGxtUDBmbmhlcDF1Y3hFTlB4X0FJQQ?oc=5",
+   "source": "Valor Econômico",
+   "published": "2026-12-10T20:24:34+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Tesouro Direto fica vesgo e não apenas por Selic mantida a 13,75% em 2026",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN3JuVVk1M0RZeDZyZE5iY3pDYlRXcUFLa2hjcC1SYTZrODJFTkpUdUVVOXptNUptczMxVmt1c184YVVnOEg0eVlNX3NFXzRTRUQ5SUpLSVpvaTlqYWIzdjdXQ3dMMnAyd2ljc1U1M1FTQ09SU0JJcUpRQXFKYk1FbXYzSmZubzVnTzhZcmZvcFRIRl9ULUhJaE9UU0tKMUEyTDh0T2hzeXJUWlI5ejJyajZkdEFJdU5vQ2t3VDRR0gG-AUFVX3lxTE03cm5VWTUzRFl4NnJkTmJjekNiVFdxQUtraGNwLVJhNms4MkVOSlR1RVU5em01Sm1zMzFWa3VzXzhhVWc4SDR5WU1fc0VfNFNFRDlJSktJWm9pOWphYjN2N1dDd0wycDJ3aWNzVTUzUVNDT1JTQklxSlFBcUpiTUVtdjNKZm5vNWdPOFlyZm9wVEhGX1QtSEloT1RTS0oxQTJMOHRPaHN5clRaUjl6MnJqNmR0QUl1Tm9Da3dUNFE?oc=5",
+   "source": "Investidor10",
+   "published": "2026-12-10T20:21:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar salta 1,7% e se aproxima dos R$ 5,80, de olho em exterior e no pacote fiscal",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRzlWRXNnRVVTN2c3LU9oSzYzUDFqQkVoSWdsVWJsaWNmcFFPV1d3NDgwR2N3dzVac3ZLOGhPX2Zsb2tIRzJrOGtiM3hsNEI1dXFfN1V3cDRwbV96ZzhRWjdtQklhY1o1bkNpLW1LQWlVWTdQYjNobkNweWU1QnJlUVFha2haTXZXVFkxdURyTjFlY3dQbmxNdkRnTWzSAaIBQVVfeXFMTklJLUpmMTRDbVpWOFFaQ01yT3RudjROZ1Zvd01aNUVzRldjQ1NveVBFQzFGSGNLMVYwcms5U2dPcWRqRURycE9xTXJTanZTVjFrVW95UjVxemhrSzBISlRuWW85Z0pCZl9zWXVwazZqSTU1TnhndE9VODcyWFZEQkVUUEtzazY0QTMwcWRBQy1NdXl0MHlkem5YTzlabk9qdTh3?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-10T20:16:30+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Dólar à vista avança com perspectiva de juros elevados nos EUA",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONldiMzlQVmNDSjloN0l6M3JkWTV2VXNJbkE3UDF3T2tRQ3ZPNDhnZTI4WmpMVS1tbFJVWkExRlY0dzE2UnFQWTJ6b3FpaFRnbFRRR1FLLUl0UXNQWjd3YkVpYjNfaTFGTmVVLV92a3liY2Z6NGxyUzUtUGttcnRvV0FGZGROb2VNNkc0TGk1Q3R6Y01lNUxYbnpobDNsbk5PWFJFVXhiODdKU3VZRmgxRDc4Q1U4dF82SUtqbNIBywFBVV95cUxQaHRQT1ItRWpuYnBMT2I1dmZnOTIyRXR1RG1TMXlDSWNwOFlqaFRiLTdKdWs5QkJqZEE1RUVmWkV6MlplYkhMT0RYNjZ5R3c0Y1BadXZIOUtoSHJVdVd1M0huZWNhYWZtRk9wWEVDbUE1TEYzc1JjOG8wS1p6NDNBXzBoUnM0MFNLRjRKa3YtdG5XOGFGUDRraXdzaFhOZVY3MTlXQ2Q3bUpQV1ExNW0wOW9uWHFhUXhaUl85OFpzR2c2RUtYR2tYUEZWUQ?oc=5",
+   "source": "Valor Econômico",
+   "published": "2026-12-10T20:12:18+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic"
+   ]
+  },
+  {
+   "title": "Dólar sobe mais de 1% e encosta em R$ 5,80 com perspectiva de Fed mais agressivo",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RcWtnX1dZSEtpUXZ4VmJibGktaVRwanRkQlFpWVRaZXlxVEMzVjlrOF9ZeEo5WmlVSG1Kb0RzcW1WZU1ZWW5EMEE3cnFvT2V5VWxmVWJnOEdoWjRNUldB?oc=5",
+   "source": "Money Times",
+   "published": "2026-12-10T20:07:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+   "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-10T19:52:29+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Copom mantém Selic em 13,75% ao ano pela primeira vez após sequência de cortes",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelJwdEl5Q1p5Y3dxMHpFQmdyekVxR19CVE9HZHRDQVNpT0pkYjBZVGhXOVZJRTYyUzRvS295OGtiTHlUem5JejVSdlBRcDJIUUR1THdfVnphcGVGclJWcFhtVnhYa0JJR3RxUFEtcHUzTHZYeGk3dUt6c2JYOTRmU0E3X3BuOGV5OHJ2R1hyY1NuM2stNlk2M01DSV9LZVo5ZmVpVkxrel9BRXFlakV0Tg?oc=5",
+   "source": "REDE BRASIL DE TELEVISÃO",
+   "published": "2026-12-10T19:42:35+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -737,25 +729,15 @@
    ]
   },
   {
-   "title": "Jensen Huang, CEO da Nvidia, terá salário de apenas US$ 1 por ano até 2028",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-09T22:02:46+00:00",
-   "image": "https://s2-g1.glbimg.com/jwR05MirddZvHRoULVuxRjrLmXM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/R/wkN0NxTzOt1aa7WLk76g/2026-12-03t162030z-1078411527-rc2f0pahr3kg-rtrmadp-3-nvidia-ceo-congress.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "SELIC PERMANECE IGUAL | O Comitê de Política Monetária (Copom) do Banco Central manteve a taxa de juros em 13,75% ao ano nesta quarta-feira, pela segunda reunião consecutiva. A decisão foi unânime.⁣ ⁣ A última decisão do ano veio em linha com",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRzd1WDg4UUx2U2J3QmdLQmYyYUltLTFVUVphSnRqR2hHMnhYXzN5c2NvaU5SM2h2MkF1SEhPSUxhVXRQLXFaTmtrWXI5TjQxdFE?oc=5",
-   "source": "Instagram",
-   "published": "2026-12-09T22:02:22+00:00",
+   "title": "Queda do real está perto do limite e dólar tende a R$ 5,50 em 2027, projeta estrategista",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWFELTg0UWR1RmlYZmkyLXFuUnJBWWJSNXdFdXE5S3l4SE1vaWhCV016WTJRUGJTSXE5ZFJMaTBBZWpoTXdmQUExT1JBdFNOWWVUZVpja0R6bHBOSE5vdTNJeXprbkJKOUo5RTZtcEdaSmJhN3Jvem5OZEtUTkdtNFJrMXNzVjlhVmlsNExmVG1VSmRxVklHWmlJU2hEZ1ctTzFJVnpIbUNiTXBEUmFZ?oc=5",
+   "source": "Exame",
+   "published": "2026-12-10T19:23:46+00:00",
    "image": "",
    "sources": 1,
-   "category": "Juros e inflação",
+   "category": "Câmbio",
    "assets": [
-    "selic"
+    "acoes"
    ]
   }
  ]
