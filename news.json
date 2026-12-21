@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:35:52.298546+00:00",
+ "generated_at": "2026-12-21T18:37:39.949806+00:00",
  "indicators": {
   "selic": {
    "v": 13.75,
@@ -7,48 +7,37 @@
   },
   "cdi": {
    "v": 13.65,
-   "d": "17/12/2026"
+   "d": "18/12/2026"
   },
   "ipca12": {
    "v": 4.82,
    "d": "01/11/2026"
   },
   "dolar": {
-   "v": 5.6807,
-   "d": "18/12/2026"
+   "v": 5.6759,
+   "d": "21/12/2026"
   }
  },
  "items": [
   {
-   "title": "Dólar cai a R$ 5,6593 apesar da alta no exterior, e Ibovespa sobe aos 165.061 pontos",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbG9FMllrZVZWY0lIZHM2RTBHaXg2MVk5VVVXRG11NktzamcyYjJpQ0lvSnNxMHVrQ3I0WTRCZDNjelhJeDJYOWpUbEJUM05vcnprdUZFOWtqLTJCWF8zSC0zdHBUWXFhWl9tRWMxM1FpN09EVXBqZUdLS3Rmay1ZeWZmU2l5RDFIdFE?oc=5",
-   "source": "OREPORTER.COM",
-   "published": "2026-12-18T21:30:46+00:00",
+   "title": "Mercado eleva projeção de inflação de 2027 para 5,38%",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdUJEM2tMb25LQ004UHFlci1HOWlsRk9tZ0QwV0RwVjdZOHg5UWhDS0RZeC1sSzc0T0xRM1I0eUVDVEl3SmRnQ3VuQmloaGNpTGZvaTcyMGdPVjlsUWRyM1lBcS1ubS02Ullmb1lWczVYTVlTWV9ZcGlMaElDZlRRdQ?oc=5",
+   "source": "A Crítica de Campo Grande",
+   "published": "2026-12-21T17:18:05+00:00",
    "image": "",
-   "sources": 2,
-   "category": "Câmbio",
+   "sources": 4,
+   "category": "Juros e inflação",
    "assets": [
-    "acoes"
+    "acoes",
+    "ipca"
    ]
   },
   {
-   "title": "Dólar fecha a R$ 5,65 e cai 1,58% na semana",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUHFfZHRSdExaR2VuMnVPRDR2d2NLR0FUOGhsdVdMdkx1d1hkOFYtSlBDajBHVXVkWnpVbVV6SjE1enFQcmwyTnZEa2Z4V1BYckZoUzFfTmF0emFlM21JenJPc0J6NEFmR2tQNm11TWdvdFhvRGMzcGFTa1JCX3hKblVxcHI5Tm9DQjNWOWE3b1VCYVpPc3dR?oc=5",
-   "source": "Agrolink",
-   "published": "2026-12-18T21:23:00+00:00",
-   "image": "",
-   "sources": 3,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa fecha próximo da estabilidade em dia de ajustes; Petrobras avança",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDc1WWlwX0hqcy1RcDh1MEtTeTRQVGltckIwN2x6dHNKSEF3cHUzek5GbWpqUldJSldMUUNVMVg3VGlCLVM5MlVxMzZsc09MZlB6WVdub0VfZ2tBSTZkZlNGT19tb3VQSDdCUk1FeFU2T1JnQ01VMGJNSXRMYmJlNlRydDJUaXc5cEtmOUo5a0Z3TTNSMGkwaGo1aXNFU2ZUWVh4WDJOTFU1aEJjOTdTZDJ3cHE3N3VjaWoyN1J4UE9WRmV6d2xjRG15Ym81UQ?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-18T21:07:30+00:00",
-   "image": "",
+   "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+   "source": "Agência Brasil",
+   "published": "2026-12-21T16:41:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
    "sources": 2,
    "category": "Empresas",
    "assets": [
@@ -56,48 +45,12 @@
    ]
   },
   {
-   "title": "Dólar recua a R$ 5,66 e acumula queda de 1,59% na semana",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYnllamZlaVBlNGlPWXdlcV9Qa1RKSzF1Y01pTWZwOGVaaUFhazVERFN3WlROcFNDM0N0Y2ZyU2diR1ZwbDVyVkpmMFp5X20wbzNFdVhPNlBWcnVpSDBqTHVtaUNibEtBR2tpR21WWnRUTFpEWExsbDc2aUNOeEY5d3U3RE5FTU1YdlpJRFlFdU0wYTU5cXZYM3NIcWZFNWZYSXFoX1lWdmMwMzQ?oc=5",
-   "source": "Times Brasil | CNBC",
-   "published": "2026-12-18T20:37:00+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa cai com revisão do PIB e Orçamento de 2027 no radar; dólar sobe",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMmQ5X3F6YlpwaFYzMkJDUWppNmFuaWRaQS01R2g0aWIxWU5qVW5seWU0NzFuSHZZX2RBUkxpWGx3Mkotemlna0JlOUhGTDI5Nm96bmJ1OGwyb0xfa2w0ZnNMQVFJNlZETTJpNEJXdlFzUkxNOWRRd3RaRkNBb1d2YXNYRDdSaWNoZ0lNajdFZ0JJMUVxendKeFNNY0JjNmtGOWhoR25R?oc=5",
-   "source": "CNN Brasil",
-   "published": "2026-12-18T18:19:22+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Governo e fiscal",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Bolsa recua com realização de lucros e incertezas fiscais; dólar cai",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOHhzZUV1aTNDV3hMMjFpSzRDakQwYVVZa2VtSHhJVFRVRkZUUi1wcDNnWWlwMHdyRE9HbnlaNFMwdWxJODEtWFEwT1didHZmZkJnREpBZTdvcThKMnlBb3JzRWhmTW9ORWJTcHJ0UlZUajBFM29CODVqT3pNSjdwZS1sYk9xbVRsYUtCQlBlXzhzTmtBX3c3c080Mm5vY0JhSDBLdlRISWYyNDJpWWlOME8yUGlYQ3pIU2pn?oc=5",
-   "source": "Jornal de Brasília",
-   "published": "2026-12-18T15:29:40+00:00",
-   "image": "",
-   "sources": 2,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar: moeda oscila a R$ 5,68 após forte queda e mercado monitora contas externas e cenário fiscal",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXQ4R0txODNGa3lzNzBDOGF0QlNwWDdpYVdiUV9WY19YVkFseG0xVHhMWEdZZUFhdjc5MkVXb3VwZnJsVGJvV0Fxa2dlZ3o5WkJpUDhGRmtseG1ZTkhtYmRBMWt5Wk55bEpFYkR3RDVHMDZCNVZOYk9YbGFhRXRiWUJPZnNSblU2YlY4WGhZZEdYeGowdTdPWmhKc0FoLXVTZ2xvc25maEdLNmZXOUl2OVUwREN0dWxtWlJTWVVSa1k2dTA?oc=5",
-   "source": "MINUTO MT",
-   "published": "2026-12-18T15:09:38+00:00",
-   "image": "",
-   "sources": 2,
+   "title": "Dólar e Ibovespa operam em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLWlXTUprZEtsQVlqd1hhMTFrVDI0UHQ1OHdGcm0yMnRUa3FTLWxWYmF2TVFReGQ1eTJ5QV9IOEF6aWgxNWRERVVabVB4cHhoMFY3eURoSDFiZmgxWGVEdTBRRUd0VDlYU2FtanRyS3JqRGw0LV8zeWxMYkNBS3JiQ1o3TnNXM1NLRlVCWGEzcXBIRFdHbFRoeFdXVmMtSDdFWktpRFVWa2tYRkNZZUZVeWlKdDlIcGhNdE14UmwxR1JscFpiLUZNQ3dXam12dllvc29B?oc=5",
+   "source": "Expressão Rondônia",
+   "published": "2026-12-21T16:02:07+00:00",
+   "image": "https://s2-g1.glbimg.com/jtEhk2PBzxG_p_Tjk_T7hW-tLew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/u/ANm8sNRum329AkIUyooQ/globo-canal-4-20261123-2000-frame-57575.jpeg",
+   "sources": 4,
    "category": "Governo e fiscal",
    "assets": [
     "acoes",
@@ -105,116 +58,125 @@
    ]
   },
   {
-   "title": "Arrecadação federal bate recorde de R$ 253,9 bilhões em novembro",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-   "source": "Agência Brasil",
-   "published": "2026-12-18T14:52:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "title": "Dólar sobe com inflação e adiamento da reforma tributária em foco",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaFRqdmFKSjhOWXhMeGV6RC15aVJ5YkEtNXVyVWUwc000b0huUXloU0dyV21sVDJzYnBiY0lvcmJBU2VZdkM0MllZMktEMjlBbDNSYUtiZ3JlY1pfelRva3dfTFVVbVRBaFZKZ0FfdVdaYk5yRUNRaENfd0ZqY1daR1h5VDg1bkVHbzM4R3Z0LThrS1hFOG1uQ1ZDTHh1LW5SRDJaLWdNQU9YT0lIbVE?oc=5",
+   "source": "Poder360",
+   "published": "2026-12-21T15:42:02+00:00",
+   "image": "",
+   "sources": 3,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Tempo real: Ibovespa sobe com Petrobras (PETR4) e externo positivo; dólar avança",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80c1BROW1qNmJuQWFvNGhVa1BGUGJtZHBQdzFmR1hRMXZ2d0xwQ2pMS3l2bTdXNzI2SmtyaXJLd2tQZk9HUGhNSzhmMWZHR3E4a0VBbUE4dlR6YlVZTjNoSVByZERGZ3Bqamc4UF9tcHBTUQ?oc=5",
+   "source": "Money Times",
+   "published": "2026-12-21T14:10:00+00:00",
+   "image": "",
    "sources": 2,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Boletim Focus: mercado reduz projeção do PIB de 2026 de 1,70% para 1,69%",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-21T13:12:50+00:00",
+   "image": "https://s2-g1.glbimg.com/vxsOnwpo8ssy1JGMi4Tlx6vXaH0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/y/WiBDy1SpqYHc85vyiGnA/54040227534-0491894320-k.jpg",
+   "sources": 3,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa sobe na abertura acompanhando exterior",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMm9QVnBvNzQwbWswcUlITVZoOTd0djFIVzlRbGdYdWpYcDFGOTFjYTlacXVSNml5T3ctNG9Kc3hpQlNneEE1bzZuVno0S3NOa2hWMnJYTzUzTHJZbGdLN01fYUhjMGpuTHBLV2JPcWRpNUo0TUp0WThKYUE2eHJvNUpFbFR3YmhOS2hfN1VaWXhib3IxYVV3TGlkVEdvR2ZqZW80dXd4eFRzaG8?oc=5",
+   "source": "UOL Economia",
+   "published": "2026-12-21T13:07:39+00:00",
+   "image": "",
+   "sources": 3,
    "category": "Empresas",
    "assets": [
     "acoes"
    ]
   },
   {
-   "title": "Números suspeitos: orçamento, BoJ e Micron testam busca do Ibovespa por terceira alta seguida",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONlNlTE9uRS1xY2hZMUxocXhYejFFVE5mOUNUN0liZzBpZGVJX0ZwcDl5YW1ETEc5aVd0YnlHRmZWNXlFRzk2WFJBUnllVjRDRDlZdTZ6dHhNdDhZUmlZQ0xjclJxZE5uWklhWkRGX01hbG1FcDRKTlpUZGxrR292V05XazkzY1hpaFZMWGJYVXJsTjFqUi1vSnNJU09RTFhOdmlvTXVJQQ?oc=5",
-   "source": "Seu Dinheiro",
-   "published": "2026-12-18T10:55:17+00:00",
+   "title": "Economistas preveem inflação mais alta e PIB e Selic menores no próximo ano",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMEtGdEwwM1F0eGRDRE94X212ZHBRS2g2OUo0V1VLeEpZS0FJWlNGakR6SGZlM19zNXcwVEt0VVJCT3BJNE9Odk1UY2RhT1N0UHgyMHYtQXBWMEFXVDdCUkEtQnc0b0RxMHJUYUhSc3NqcGl6Mk1tVUNucUhTcWI2aG9ERk5WZVUtSTQ0QWZJZzhlOW1CZ2E2ZFpCU2RPNkQxMkJmZzhEYnZtZmlhMnBSMUhCOWNFcHVETDhfZjFTeXJrd1plXzZ3?oc=5",
+   "source": "Notícias ao Minuto Brasil",
+   "published": "2026-12-21T13:00:00+00:00",
    "image": "",
    "sources": 2,
-   "category": "Governo e fiscal",
+   "category": "Juros e inflação",
    "assets": [
-    "acoes"
+    "acoes",
+    "selic",
+    "ipca"
    ]
   },
   {
-   "title": "Conselho do FGTS eleva limite e reduz juros do Minha Casa, Minha Vida",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/conselho-do-fgts-eleva-limite-e-reduz-juros-do-minha-casa-minha-vida",
-   "source": "Agência Brasil",
-   "published": "2026-12-17T21:11:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 2,
+   "title": "Focus: Mercado Reduz Previsão da Selic para 12,75% em 2027",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeHdlYzhOOE9FYkJjRFdNczBKSFNFd0ZPZ1liQlpQSkpGM2s0MWNIcG8xVWl2bFFpSWk1aUptRUgwX2hjVkVJVmRKdVd6SmVIWDhDYTkyZTZDZjRxRmRiNE5jaUhCNzRUR0pDUlhYR3JUalNtZFFOVURmMlRTbW00N2dCOWExSkZfQ1V1V284cTdOUE8zUGR5ZHo3RnFWazct?oc=5",
+   "source": "Forbes Brasil",
+   "published": "2026-12-21T12:56:59+00:00",
+   "image": "",
+   "sources": 4,
    "category": "Juros e inflação",
    "assets": [
     "selic"
    ]
   },
   {
-   "title": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
-   "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-17T21:10:21+00:00",
-   "image": "https://s2-g1.glbimg.com/Yxoo3Bv_SOskONs-RK0cWYt8ZvU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/e/E/BnnKXYQhe9tOTKa2EEog/aeroporto-de-brasilia-bento-viana.webp",
-   "sources": 2,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar cai e fecha a R$ 5,67, em linha com o exterior e com falas de Galípolo no radar; Ibovespa sobe",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/17/dolar-ibovespa.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-17T12:00:23+00:00",
-   "image": "https://s2-g1.glbimg.com/97CB5zNPaB2JuScWgLBhASUgy4A=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/8/w/SC7F9ETieI2CPsUDnQMw/2024-12-26t121802z-1-lynxmpekbp07d-rtroptp-4-turkey-money-counterfeit-dollars.jpg",
-   "sources": 2,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa fecha em alta de 0,02%, aos 165.061 pontos, nesta sexta-feira (18/12)",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aWDZXOUFlYmdhek9vTldVUEZvU2drY3FZNmFuUWRoSGtnTHROc1BXQ0lMYi1ZTUxRT1A0UVAzd3RUZDdpWFY5MDc3ZV93dmdQTU1XaEZjOWdUcEcxdjdCY2RqOHY0Zk55WGVB?oc=5",
-   "source": "Jovem Pan",
-   "published": "2026-12-18T21:32:00+00:00",
+   "title": "Sede física obrigatória e prazo para operar: CMN muda regras para instituições financeiras",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSGl4VzJiOXlGaU5ZbXVlM3JvMy1mbldJTUxJNE9aSnVMTU5UVUhVMnR1OXZSemdEdHNMQTIwSHIzZVBlLVRVWGxqb2xTUzZkcjF3Rl9WQlVhWmpfYmRuZ0lKTXA4a3V3MXFvNUpQVXUtM1pMQWEtTDlMS3BGS01nZ25ieWFrUGVIeWxMOEhyOUUxWEt0ZmI1TkJlSFlMenBLTktQSTdjeEpLYXJXS3lKN0ZaR3E0OHFtRGU0Z09ndFI4RkE?oc=5",
+   "source": "Money Times",
+   "published": "2026-12-21T18:29:00+00:00",
    "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Obra perdida há mais de 160 anos foi vendida por R$ 145, mas valia R$ 145 mil",
-   "link": "https://www.infomoney.com.br/mercados/obra-perdida-vendida-brecho-valia-145-mil/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T21:30:00+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/pintura-brecho.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Raízen: novas ações caem até 34% na estreia, enquanto RAIZ55 salta após recuperação",
-   "link": "https://www.infomoney.com.br/mercados/raizen-novas-acoes-caem-ate-27-na-estreia-enquanto-raiz55-sobe-apos-recuperacao/",
+   "title": "Bolsas da Europa fecham em alta com otimismo sobre IA em semana curta antes do Natal",
+   "link": "https://www.infomoney.com.br/mercados/bolsas-da-europa-fecham-em-alta-com-otimismo-sobre-ia-em-semana-curta-antes-do-natal/",
    "source": "InfoMoney",
-   "published": "2026-12-18T21:29:58+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/10/441891358.jpg?fit=300%2C200&quality=70&strip=all",
+   "published": "2026-12-21T18:26:27+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2024/08/2024-07-08T143833Z_2104650575_RC22R8AD65UE_RTRMADP_3_EUROPE-STOCKS.jpg?fit=300%2C195&quality=70&strip=all",
    "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
+   "category": "Geral",
+   "assets": []
   },
   {
-   "title": "Ibovespa e dólar fecham semana em queda; veja os destaques da Bolsa",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSWRxOG5pTVpUdl9zajB2czZRaHdUejE3VC15OHFzU1BETmVuLTVORmJMNkVSaGkycVU3WGtvbTdaMFJkUVo0cVh3Q3hFaXgyYm03S2JoREVFaXdRd1R6YjgtUmh0aTBFQ0d1a1p3MXlUd01BOTMwQnpPR3RDTjh5OHBDNmoxeDlfNlBLY0RuZGd3a05JRk81VVZRd3h4aFZUc2VrY1ZVNlJYdEtpY1V6VHg2b0ZXbG9jZFJ2WjNTZ0MwYjVrV3VrYzNmNHFDZw?oc=5",
-   "source": "Estadão",
-   "published": "2026-12-18T21:29:50+00:00",
-   "image": "",
+   "title": "Governo reverá regras para elevar tarifas e limitar entrada de produtos estrangeiros",
+   "link": "https://www.infomoney.com.br/politica/governo-revera-regras-para-elevar-tarifas-e-limitar-entrada-de-produtos-estrangeiros/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T18:24:35+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/2026-11-30T212511Z_384756243_RC2KYOAM7YWZ_RTRMADP_3_BRAZIL-POLITICS-LULA.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Câmbio",
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior, PETR4 e VALE3",
+   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-21122026/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T18:16:51+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/4.png?fit=300%2C186&quality=70&strip=all",
+   "sources": 1,
+   "category": "Empresas",
    "assets": [
     "acoes"
    ]
   },
   {
    "title": "Informações Financeiras - Enfoque",
-   "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxNMnU1ZTNhV3pwckVKMEpjd2dtbVJFTDl2eHBBenEyTTh3RmpoVFVqTW9xRjNPNVVMN2I3SkZUcUo1bG5GLUpzVEFFYWV6ZEhLMFRjdUR1UlBObWVGVmNVRTFBdUJtMFVxSmxxNHlPbFZhRGFVeElrdTlvU1dpYmI4by00WjgwdWlLeXRHY19US1dIVFNHYURudnZBMlJFdmVFVVZRS3JpdnN6LS1fZXd0VWR3bTBKYzlWNThjN2dDemdyZmpjWWRacTczQUZGaFBnV2F3TTZPbWpndEtTdGFwN2dXMUR6VmFQTTVNaFdGV2o5MFZkTmhQNXN4STFwWkV3OHZHQm96TWhVelpHSC1sakhPYW16NmlENmtPNHhuUlAzemV2bHZROUVma1dtTDBLdVVsY2pWM290NW5pb1kwX2tpOUQtWHBKeF9yOFpqaFlEZ080WHRjWGZzOUs3dTFBR25Yc3kzYmtyV2JXOFp3NV9CSnQyc2g1STVzZHFGVVI3ZlZtbzdjSVk1UFM4SERFeDBrbm9zTlo5alFJNzRhNFdqSU5Ga0ZuZ0lhWDNwcWQ0eGxJSFBTT1ZSZVRtazhNcWo0Z3lWMzh5SGxKZEhRZWJIakZkWFQ5MDdBLXRoeEptTUFiSERCNEQ0UGhaOHE2Y3dYVlFSTVZfUm81aWo0YTdXVkFuazBoamc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiARBVV95cUxQRnZvZEFfbmdIT2RLZG9Rdk9Va2VTaWFoZTcxaWN4cDBFemUySmljaFZVZFN5clljNGtmclBxR1NXc1VIUVJCMnlLWWJYTXZ2NGlzNnZhRWtRZDdOWkJIWTQ5eExadEJ5Y3R1QlUxT0VCZEhibFRZbWZTbFptalhsaEFsOTlMSkIwdU54bzZwMW9Ma2ZVbklYVnlVOGI4LVF5dWlYdmMzZkY2OUJlblZZdFJQaVhRQS01Q3gwbnNPYUJNVDNwVV9vczJhb3FHT0hOSGxtdmZTTjN6RkJzcG5QdUlnN1lpcm9GU1Y5YWFyRlhkMW43NUFsc1RwYk5GMjRyeXVNeDNIR0VQSW9KbEhkd2hWdG9QaU9IYl9qbGRwTWZrV0lENVVNdkxwSHVpZ2pkdklQNGlGX0N5aU93VjZucjFOS2l6YnB3UVhGd0NXbmczSEVsYzJZdzRLTTd6b29renNkMmtsRTdCSTZ2VmZmWkt1T0t2b1F3QU5Md1NZOHpTbnFpUkRDZHhZcVdHSFhBUG5RLTRqc29XNzVoakxNakFqY01XVEpqQXQ5S2FpRzNZd25zZU8yMjhoMWxHWm9HekFXNzBUcVE1WnBhdlJjVk9lbjNWTTdreXFTZTBVVVlFckpqTFp6YVJhSi0xZjV1YzNpUWxyUmpmX0IzR3BkMjdxTmRRd2My?oc=5",
    "source": "Enfoque - Informações Financeiras",
-   "published": "2026-12-18T21:29:02+00:00",
+   "published": "2026-12-21T18:02:22+00:00",
    "image": "",
    "sources": 1,
    "category": "Empresas",
@@ -223,220 +185,42 @@
    ]
   },
   {
-   "title": "MRV (MRVE3): venda de ativos avança, mas ritmo lento e perdas preocupam; ação cai 7%",
-   "link": "https://www.infomoney.com.br/mercados/mrv-mrve3-venda-de-ativos-avanca-mas-ritmo-lento-e-perdas-preocupam-acao-cai/",
+   "title": "Os governadores mais e menos populares do Brasil em 2026, segundo a AtlasIntel",
+   "link": "https://www.infomoney.com.br/politica/os-governadores-mais-e-menos-populares-do-brasil-em-2026-segundo-a-atlasintel/",
    "source": "InfoMoney",
-   "published": "2026-12-18T21:26:01+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/Empreendimento-MRV-Credito_Divulgacao.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa anda de lado, mas tem 3ª semana negativa seguida; dólar recua novamente",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T21:25:19+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/04/Ibovespa-ao-vivo-3.png?fit=300%2C186&quality=70&strip=all",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Suzano: ação sobe com nova projeção de investimentos favorecendo desalavancagem",
-   "link": "https://www.infomoney.com.br/mercados/suzano-suzb3-acao-sobe-com-nova-projecao-de-investimentos-favorecendo-desalavancagem/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T21:24:38+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2022/12/Suzano.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa destoa de ativos locais e fecha estável em dia de vencimento de opções",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVFVtVDlqTENqX01UTXlfbTJCcXA2Ty16cWg3ZVNpQVcwWXNVbGJFUm9FSlo1MEpJaXFXWjVyZmp2UUxGZnJCcGdfWC1TTUN1QTVPR2FkOVd5VzhNbjR3YURrMFUzOVpLbi1fSTd0Y19kQkl1a18zVkx4TG5xUFZqeURHUFI3bUZ1d1E4bmF6a19RcHJaQUwycUdTREFkNWFjS25vQjRCMFB1di1QMnZZWDRVM1FhOVJmajAwTTJwUVc0eVlaU01mcTdPbHNaZWROYlVV0gHiAUFVX3lxTE9XUmJ4M1J4OU5jcW12OGMzRl85Y09HMFdacm5zUHVkcmk0V0R6TVNXMHlnNXF4SE1fYVh1bzc2WTlfUDVvX2ZIRG4wM2xTRkFJUUNRRGVfaVpKbWd1UnNycUxldjI2NjRFSGNHYW9sWkxtdWpRZlhWQ0E2Rjd4RUNnNm5qVV91V0g5cVVGMmxDbGdrYVZzU1pGUG9BMmxXRHUtR3dDdGRsajZCZ2IwRlFaeFVsUWlodWFNRWdaYVVKMHJ6bkc0Y0dnLXN2S2M1OV9HdE1hejR3cW5ZNWJUVVlZMXc?oc=5",
-   "source": "Valor Econômico",
-   "published": "2026-12-18T21:21:45+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa fecha estável em 165.061 pts (18/12); PMAM3 sobe 18,2% na B3",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejMxOWtFTV9DLWcxYlhyLXhEOE9JVjZCN3ljSVpRQjNvSGFiZXVPemNLZGtSX2NNZ0o3WFN2UVhtdGNBTkZYWlpZQjV5ekdrOFFCVkN2bDRNVGhDaTFDYzVDc3ZIMmgyRXdNSG9raGU1VnNPX2x4dWpEYWczemYwaUlGUFo4OXZGUm1WTzlKMHBYM0x5cmFQYkFTX0xDdGt1TUhiTg?oc=5",
-   "source": "Visno Invest",
-   "published": "2026-12-18T21:20:51+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa fecha estável, enquanto bolsas dos EUA avançam",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXI0eXNhRTV6NTJSa3ZkczJTZXU1ajJzTFpSdllKbElEY2RwSkNWWGZ5U0tKUV9DbXRaSE1aYnVwOGVWWWlNSjhUbWhMdUI5TTZKWXJySXR5MTA5MnNpS2s3U1k4dHZYc0gtMVlTdXZqdDhZeVVhS05qd0RRTmdVdEJvYmFqLWNScFRTNVNrWQ?oc=5",
-   "source": "BPMoney",
-   "published": "2026-12-18T21:20:11+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Acordo para salvar BRB prevê criação de estatal e empréstimo de R$ 3 bi da Caixa",
-   "link": "https://www.infomoney.com.br/economia/acordo-para-salvar-brb-preve-criacao-de-estatal-e-emprestimo-de-r-3-bi-da-caixa/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T21:17:13+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/04/2025-04-10T143921Z_1_LYNXNPEL390SM_RTROPTP_4_BANCO-MASTER-M-A-BANCO-BRASILIA.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar recua 0,31% e fecha a R$ 5,6603 mesmo com alta da moeda no exterior",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXhwblhqQVU2NkJ5TTZwQk9GejNiaTdZazVBTmc4NHBCeTlLZWFLNTRoTllZYzR3VkhjS3NZblhzdEJHR1hyNmpQV19wTVBQWDFfTmVUOEdVUW5RWWFkZVhnQktRaGlaTGVFbDRPTWt6NVJ5TXh5UzNEdGFmNXFBeEllT2w?oc=5",
-   "source": "BPMoney",
-   "published": "2026-12-18T21:04:31+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar fecha em queda ante o real, apesar da valorização da moeda norte-americana no exterior",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSXhtLXF3bUwzSmNYWUMxOWZsUTBmbFdRQ3JBek9kQ0tNVmNZMU9kRUl5ZnhfLWl1cFcwRUZ1dlhhaFBSYVM5X1lzQ3hnTzYycC1nd0lQY2ZzU05OREJiVjVIUE9PY1g2MnBfcEJiT2V2RUVSU04ta2xTb3BRcFFiWGVsU0wwNXRfLTJ0SzhwNzdzTl84Z05BN1BsUHAwdDQtdC1nUlM1MUN2NmRYTUY5bVVkbUhleVBxQ2lYOVVia05DcHcwOEE?oc=5",
-   "source": "ADVFN",
-   "published": "2026-12-18T20:57:03+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar fecha em queda de 0,31%; saiba o que mexeu com o câmbio hoje",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX1JkOWRucWh0U2NYVUUzYXlUWV9zN3dyTWkyUmpEV0VkMkxuN2NUTy0zZExqN05lWWY1R1dPTllTYkM1S2RaVXVSb0lWc0lkUUdxYXJMemZRbFFVc2I5MTMxamdqZVEyc1NiOXdsTG90YmluVWhhRUtYdnk4Z0h5V1N2bmpnX3ZhZDQ2enp6dlA1eXhUUWdxT1UzZzcyUGZhNGRIZWhR?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-18T20:54:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Dólar hoje cai a R$ 5,65 ante o real em dia de avanço no exterior",
-   "link": "https://www.infomoney.com.br/mercados/dolar-hoje-abertura-fechamento-comercial-turismo-18122026/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T20:51:01+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2024/04/410071611.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "MRVE3 cai 7,2% e PMAM3 sobe 9,1% na B3; Ibovespa fica estável",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbmZiR25zNXVyTE5VWlhmYUJDZjFxYmhWeDBURW43VE5RX2kzemlGak02TEZEVFRRLWlBdkg5N1JaVFdKT0RNUVFoTXE4VUFBTTBfbWUxaXdYamlraFdpSWltRW1tUGJncVpzSVpxVW9jUk1ESWhNS3hGdjVHVVo2NFp1MXNPdVRkUEVGZjJ0VjlpdDNfclEzZTR3?oc=5",
-   "source": "Visno Invest",
-   "published": "2026-12-18T20:50:45+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Erika Hilton disputará prévias do PT à prefeitura de SP e buscará apoio de Lula",
-   "link": "https://www.infomoney.com.br/politica/erika-hilton-disputara-previas-do-pt-a-prefeitura-de-sp-e-buscara-apoio-de-lula/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T20:42:46+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/01/erikahilton.jpg?fit=300%2C185&quality=70&strip=all",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Por 7 a 3, STF mantém início da reforma tributária em 1º de janeiro",
-   "link": "https://www.infomoney.com.br/politica/por-7-a-3-stf-mantem-inicio-da-reforma-tributaria-em-1o-de-janeiro/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T20:42:42+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg?fit=300%2C200&quality=70&strip=all",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Tesouro divulga cronograma de leilões de títulos para 2027; veja nova prateleira",
-   "link": "https://www.infomoney.com.br/onde-investir/tesouro-divulga-cronograma-de-leiloes-de-titulos-para-2027-veja-nova-prateleira/",
-   "source": "InfoMoney",
-   "published": "2026-12-18T20:41:27+00:00",
-   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/06/tesouro-nacional-01.jpg?fit=300%2C191&quality=70&strip=all",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dólar fecha a R$ 5,659 com queda de 0,32% e Bolsa tem leve alta",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTXdtcFJsckdyakhyVVBkZFlHZ3dNSENYdHZxck9qZEMyUGoyNmI1QW9FWDJRZnlhcjk4Y1RHYWZabVVMSHpXQjhnNDJSQ05jaFBnMDFYempWWTR6MkMxVXRHemF1VkVxRXJjdzlMcm5oUjZwNWRGX3hvTGZVLU0zZl9Fd0VaQjJmV29VQVU1eHVjN3l5VmVrRUgtSFFpbEdkbVdVQW53?oc=5",
-   "source": "Poder360",
-   "published": "2026-12-18T20:37:06+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Soja recua até R$ 5 por saca no Brasil, dólar cai e Conab projeta safra de 181,6 milhões de toneladas",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQN2FDVUhnYWlsazk2NkNzT2JPN3N6eGJfeHpaN09MdTZwc19JM1REV25xSG1vcjVSMllfYjkwcUNPTTFqS2lleElBM2dlZFNoMWRBVGlYMzBMSU53WlV3NHpsdnIzQUFNME9ZYVgyNmlZbXJsR0hXSDhEWlptNnp3UEN3aklQUll1c05QcmJ0VGgzcFBzQTdkQi1PZllBNFVMR1llOTFPM1FrU1BsLWZ0RWQ5b0JnSUZyaXlkMzZuU3BtZnFlYkczc3pZTXd0bTIzZlBnRm9zOWpJWGFhZ2Z4bVJJX1dfdlZlLS1kQm9HbC1yZnF4bVln?oc=5",
-   "source": "Portal do Agronegócio",
-   "published": "2026-12-18T20:30:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-18T20:25:52+00:00",
-   "image": "https://s2-g1.glbimg.com/RO_IWaTs2PSKi-pivsYwWE6oJro=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/e/wfgA9zSfi4mKtTTNobag/2026-12-14t171913z-2009294704-rc2t7pa98gkn-rtrmadp-3-g20-summit.jpg",
+   "published": "2026-12-21T18:00:00+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2022/09/rafael-fonteles.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
    "category": "Geral",
    "assets": []
   },
   {
-   "title": "Dólar à vista cai 1,6% na semana com ajustes de fim de ano e ajuda do petróleo",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUJ1R0hZN3JEMmc4cDZRdTAtMEVaZjdoaDdSVzFMQXNtUnNlakJrRmNjNTF6M1U1NGlSZkVkbHNsWHZadjBkUkN6U3VPR1dhaUI3QWVBWW51Y0IwVTlMOXVWLVpoNmpaTmNEX2NKYXpUdEs0eFM3N2liRVV4cVhqOC1PTmk3QkJIUXYyZGc4NkQxNHZCZHdJZFIzY3Q5dXdteklRa1pXRS1aYWxOS3BLWmptLWcyY3BuWjBUS1I4ZVRUeGF0NEVST04xYm5ER2pQTkRsLXg5LUrSAecBQVVfeXFMUG80Z0VuWUdickYtLVkwZHBOcnQ1TDJmM3BpbERCV3g5S1c0SlEwdGZyVC1aak5GMDZZdl9qT2xDUzI3akZOb0VHSUdPS0lCZERRLS1QNUVXSmJQXzBZSml5V0xKbEVXM3dtMVVmSXpBQTJrNF9veHA3aURsUFpQN2RDSHVnejdwampxdExvamlubXR4N2NfQTZocFExSk9zbk9jcmNxS25NYkViYWJ3eGktaWp2ZVVCcmx4aTVsREJENTJpY0Y4TWJlUWFHNjBVaWZrWVpxcERBTGd0ZVphSURlQzVXN1dR?oc=5",
-   "source": "Valor Econômico",
-   "published": "2026-12-18T20:24:19+00:00",
+   "title": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+   "link": "https://www.infomoney.com.br/mercados/13o-do-salario-minimo-triplica-em-reais-desde-2010-mas-perde-forca-em-dolar/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T18:00:00+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/dolar.jpg?fit=300%2C167&quality=70&strip=all",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Quanto falta para você se aposentar? O Meu INSS ajuda a fazer as contas",
+   "link": "https://www.infomoney.com.br/minhas-financas/quanto-falta-para-aposentar-meu-inss-simulacao/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T18:00:00+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/11/Como-consultar-o-Meu-INSS.jpg?fit=300%2C172&quality=70&strip=all",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "13º do salário mínimo triplica em reais desde 2010, mas perde força em dólar",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTV4TW5QQWhPRE1DMDQ2Rk1EM2VtUloxVHZYN2xJcGNWbDlDRnB5UnRjclFWd2VYT2E2RE9JUnVSYnRQX2FMRTFBOVMwVDJVT3hCVHZ5UmEwemRWZlZkRW91VTZEVHZ2UHc3b1B2MkVBQkNRN2VYM2VLSXRGRS0xQ0xYZ0pXdXRfYTU3OWZubVNCeWpVZGU2ZVRvUVBkSkhHR0daQWRVRGtkMm1UckFLdFNJejjSAboBQVVfeXFMTnllLVdpcGQ5eW5EVV9HaHQ1VDkwWkduZ2R4R1l6QlhVZHI4aF81Y2tkQmRId2x1WTdYck1GeC1DY2xNS09PSl9DZVVHdF9QRmo1R3NXNkpWMFBQa19NaXlJT1QtcU04SG90RE52OWQ5Y1VUVmNUNlN2ZGtkTEV5WVdiU1N5UHZnT005ZWZJcnhvLXhBa3l3NFctWWd2eVlvX2xDb3BhRTk4Q2pvNUxWRFYtZ3hLNDkwdHdR?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-21T18:00:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -445,35 +229,63 @@
    ]
   },
   {
-   "title": "Veja o calendário de decisões de juros e de feriados da B3 em 2027",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZbU5fLTJ5bC1kbDdlbE0xWUdxeDc2VFRteEtoUkYtTW0zdU9HbzhaVTlvelR2eDREWjRhWTRIN3RCdkpDLXV6cVJfUm9PWWNJejgxWXR5VXk?oc=5",
-   "source": "TradeMap",
-   "published": "2026-12-18T20:02:00+00:00",
+   "title": "Ibovespa hoje sobe com Focus, exterior e cenário fiscal no radar",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa3lwbXZLUkV4WXV2aDJOMzdwMXJQVFBub0RGUWpXb2M4dDlrT1NUd3FmNFg5YlJCQXdzQ0I2Y3Q5SDcxcmpJMkkydU94RUlCU1c1dTFqY2pydzZTMFZmdU1mcFNWSmc2aE55dGJJd2ZJUDVzR18ya0QtYW10TkF3NGNvUWdYZy1PX0FGYjExQ0d0N19jNDh5NFh1VVB6dG9CX1htMnN4cUV0aU5wZUg4NWhyMmFUNVh2WTNVNjVjalNRXzlYRU9ud1p6ZWNOdGE3ZlFvM3JR?oc=5",
+   "source": "Estadão",
+   "published": "2026-12-21T17:58:00+00:00",
    "image": "",
    "sources": 1,
-   "category": "Juros e inflação",
+   "category": "Governo e fiscal",
    "assets": [
     "acoes",
-    "selic"
+    "ipca"
    ]
   },
   {
-   "title": "Café sobe na bolsa de Nova York com influência da queda do dólar",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1BjN1ByV0prYWNpZ0JJSUNYOXNfaVIxMGZZQ3lQM2dOVVFyNHV4allmTGZ1UmZWUzBzNnNvdW9qeV9rVmpMd3ltek81b2VGMlVpczVwQ1ZhNWVhaEw1M0I1T2hDWWpjVFFQa3JfS0tDdDREVkdHU19aS1YwcS1hbDh4MVMzMndEZGROX2hTRENiUmdzNldjb21GUDc1NEZ6Y24zNkdpWjl6ZHpPcE4tYW4yUjZsNzRhNTNBOWg4WnJod9IB0AFBVV95cUxNS0NxVUM3bGpjY2lPYmZydUZFNDhiZWtZNlp4WlNtS25pN1ZuYXlpQjlvN0pSQW1lTnR1TUw4dVUtVXctWHVkMDV4QmhsY1lZVmR3TEpEV2ZHX1dKMkQ2OWVQdEw3RkVQU2NOeVAwbEpmNTBkcmlSWkFsN3NjWVExcDQ5ejJYQ1lRNzh6R1UzaFB6d1E2TmU2c2p2NmtWVnRKb180Sm1Td1A2YVUxV1Y3QmhjS2ktamgwT2owS0xrYUlVTWpBRm9NeEsyYlk1SG9o?oc=5",
-   "source": "Globo Rural",
-   "published": "2026-12-18T19:58:31+00:00",
-   "image": "",
+   "title": "Sem supervisão, agentes da OpenAI promovem casamento, criam “filha” e trocam poesia",
+   "link": "https://www.infomoney.com.br/business/global/sem-supervisao-agentes-da-openai-promovem-casamento-criam-filha-e-trocam-poesia/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T17:50:12+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Logo-da-OpenAI.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
+   "category": "Geral",
+   "assets": []
   },
   {
-   "title": "Estrangeiros batem em retirada da B3 após a eleição sem “comprar” Fazenda de Trabuco",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVBGVjFOV25wM1Jxb3Z4Rmt3Y0t3OGJ3ZmJPZ01jOHQ1cVh4MGx1VkZRRTRDRnd1MncycGFqLXVSRTZ0WXZxdlM0Q3ZRVlpQME5HSkVncGowQUVnU1B3ZF9IQXUyRm1GT2d1S0R4S3N3NkxsWUlmQ2hZTnhzNzV1bUZFUWxPWHNvTmRmbkRoMFFVUlY5c2ZBLS14aTN6VC00NHFNMHJibG1xcUFoamd2RmtwcWU?oc=5",
-   "source": "NeoFeed",
-   "published": "2026-12-18T19:50:00+00:00",
+   "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+   "source": "Agência Brasil",
+   "published": "2026-12-21T17:46:00+00:00",
+   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Após falha com agentes de IA, OpenAI anuncia acesso restrito a modelos avançados",
+   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/openai-acesso-modelos-avancados.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-21T17:43:47+00:00",
+   "image": "https://s2-g1.glbimg.com/s_h74rPQywZiKkXc_lo_hcmGpHg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2024/2/W/ye9DjBR3eP0PGjN1BqoA/microsoftteams-image-32-.png",
+   "sources": 1,
+   "category": "Geral",
+   "assets": []
+  },
+  {
+   "title": "Reforma tributária: entenda o adiamento autorizado por Toffoli e o que falta decidir",
+   "link": "https://www.infomoney.com.br/politica/reforma-tributaria-entenda-o-adiamento-autorizado-por-toffoli-e-o-que-falta-decidir/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T17:41:24+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/reforma_tributaria.png?fit=300%2C191&quality=70&strip=all",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Ibovespa sobe 0,9% hoje; AZEV3 salta 22,6% e PMAM3 cai 15,4% na B3",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUlpjN1dMSXF1WjJDZ1J1bXY4QTFYU3A4bTJ3Z3NiQzdEM3UzRU5WSjItRm9jb0syYm5tcUxONEhHZlZVNTBUWlZHcG1EY3FrQ0E2d1VsMlV4N2tyQno2bWtaUlJySll0RGpJTFVTNFVkSmVpVXU4c291MnBONG5IakpCTS11UEVfSHExM3pGeEpiSTI5eUd6bmtobWZsUQ?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-21T17:35:45+00:00",
    "image": "",
    "sources": 1,
    "category": "Empresas",
@@ -482,10 +294,10 @@
    ]
   },
   {
-   "title": "Copom mantém Selic em 13,75% e aponta petróleo, El Niño e fim da escala 6×1 como justificativa",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTXBEbmttWEtiOHdZbFJpT05nZnJiZ2o0UG4wUklWcVRBdklVNXprQXVfaHREblNkQ1dGb2txaTNUUmxEYVZaOWRialJpT0haZEU4RW9mVHd6VE1jX1l2MDNWS3Flb2JWTlhtcDN0Q2FMREgyeWdPNVJzdGxMUHhWVDZoT05INjdJYUZnLWNMQ2cwS1ZKZFkyMjNlenlUYjRnYktxdnI3NzloMnpBT0xra1NpRWphclFfQlpBd1dIbjM5Qkx6eUE?oc=5",
-   "source": "Brasil Fora da Caverna",
-   "published": "2026-12-18T19:46:45+00:00",
+   "title": "Mercado projeta recuo da Selic no governo Lula, mas descarta taxa abaixo de 10%",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOTNCNm56Q3V0aU0ycHM3UHlNS3NzTlFGRUp1UVczSmdIQmMzQlJuaE9JelU3WWxUVm9aQURyNVREWmI4Y3d1UWY5ZDVkbnpPVVBMc2lnR2s5SzcxSnBmTmhKT1N4NW5uVjdCaDFnX18yWjRERkVjRnc1N2RpWFZtTjNJM3NyVUpWOGNRYkpPUldSNFdBR05ZOVU1QkF1WnZfYUJLSjJ4RFNiQkFPMEJlZGpxSQ?oc=5",
+   "source": "Brasil 247",
+   "published": "2026-12-21T17:29:03+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -495,9 +307,9 @@
   },
   {
    "title": "Dólar hoje: siga ao vivo o valor da cotação",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ0VNRFVBMTVDZHE4cG1wWkdRLXVDMlozdTNaU2M0cmRub3M5Q05BT0syaC0zQjBHMzRkWC1HSFRhT3hzZXMwR2lQOTRXX3hOMGxVelNiZlVRQ1IyTWJIanExYnk3cG9FOG9qUkhTUWNYejc1OThXNGtVSkVEWG5zYWo1R1RDZnlrbXVPUkxwUEQwamZ1SDRKTlNVZHdwMTlHU21JOHJ6UnVDc2xDNHdwdlpiaGphYjFmYW81TWM5X1NUMTZOZ0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVJBQ2l5WHNGMC1kVlZxTGw5NHNyNHNuYTBvTjdQQnRUa2ZEdVBYTU5LaUNFTnhWNlZQVWJyd0p1OVVPWjVEckN2eUxPTUdkQ3JQR2FHTU15ZEF4RTlUa3F3WVNTSmhsZGN4ZjN4aEI0WVVaSHJpeEJYZHpLOU5BbXBVRWhLVTlEOUFWMFBDcWhhUVFSX19HQnpZQnhaQTY5emRRRnRPOXYzM3F5WmtYMnNwbGI0aV9IMG5nRDk3dGlXSzBZdGc?oc=5",
    "source": "GZH",
-   "published": "2026-12-18T19:38:06+00:00",
+   "published": "2026-12-21T17:24:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -506,103 +318,22 @@
    ]
   },
   {
-   "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-   "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-18T19:26:46+00:00",
-   "image": "https://s2-g1.glbimg.com/HClNn5S2NG_XwaJCfxi7qxF92Dw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/A/BFyc7RSQGK4HqCvtvrCA/megaspeed.jpg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Tesouro quer reduzir fatia da dívida atrelada à Selic em 2027",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEJYX00wTHNnLVkzdzZtN1ljeWZ6UzREaUIySTY3WmZTSkZXNUtFNVVCSnBTaDFvdG9HUVcxRDgtNnFZa00xWG1ZZUpIQkthakxHNzZBZHhscENOZjJpcWx0SENLQmRPRDB3MC12VzFqRE8zWk9Fc2I2QXJ2S2FRdF9wd0wxNUFBRmNhR29sbWdlcERKSWYxbUtUUFpmWnNZM0JWSEJvZV8?oc=5",
-   "source": "Poder360",
-   "published": "2026-12-18T19:05:31+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/divida-publica-federal-pode-alcancar-ate-r-115-trilhoes-em-2027",
-   "source": "Agência Brasil",
-   "published": "2026-12-18T19:05:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdQUE1oSDFRQ3lmQ1NETUxCUzVaZlItYUVEaXBWcFV2UEllby0yc19UNHEycU01TDdSX0RtWjJYU1J0ODIyeVFOekFTOWJEREN4THVRQ0JwS2NEUldaUThUQ2VXOVNOR3ZzZHBLSFlkOXdEY0h2QjhwNFdRVUxzSG9TQlIybE1fSXBUYTNuOWZSRFkxYzdIZDVPVG1lel90SXVmYkdaTW90dkotUExLOWo0MHp2enpMdmxQa3ZR?oc=5",
-   "source": "Agência Brasil",
-   "published": "2026-12-18T19:05:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Geral",
-   "assets": []
-  },
-  {
-   "title": "Tesouro quer reduzir emissão de títulos atrelados à Selic e ampliar presença internacional",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUkxBcDJCT0xrb1NuWFhvT1FsMktvX2kyRFJtbzlxc3gyeUpnbUpCSE9SaWg4OVBtSWNDSHVNUFNyRUhfZWx0SXpCem90UFdMN2ZxVDR5cHZIQ0ttRHdicjk3Wm9ZYUVWV3lfSDRSWTRuWnNmd2RaS0tqYV9qbE0tUXJQOUJtWU9qX0ZPc3FsclFqRG5UbUNVU1JQd0dtQ3NBb2VXYUlkNHZ5TzNaYjdCQ2hoSHFEVVgzeXRFZ0htc0J1MFB3ZUNWYzZUNVp6SHlpdnBSR256TFhtdw?oc=5",
-   "source": "Folha de S.Paulo",
-   "published": "2026-12-18T19:04:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Açúcar fecha misto em Nova Iorque e Londres com dólar valorizado limitando ganhos",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONDRZbVgwWk0xbmowT3IyaTVJaTRwYlBIamhGNUg2QS1wZXZ1VXVPV3Q1VHRoeThkanBJa29OeUFEeHM5SEpBbTlROWtRYjlIaUhPX1FRV2UtWFpVOEhuczlQMTBMNEpadkZxNXFNUEZvOUw5dVQ2bzBRblNjbjNkMmlyc2FyMXRzejlFMDN4U3l6VlAzclM4LTZLS1NNTXZ0dENCaXdCaTktbEpQbUZPZEhBVERQRUNXTTJVaHlhNEl1dlNwM2xEZWhQbElLTjBRaEd2Y2htQkxlcWRSM1c1NTVfZE1DQks40gHuAUFVX3lxTFBXeURHOUo0SGtxR05paVc1SFlXNlV5SmxXaF9qU1BGYlpNM3gyRks1VExnR3loNk9JYWFCOUoxRndBRUxKek1jRW1EdDV2SW44b0M0T1JqY0V3UTk2RHFFQlMzR3hZc1dzLWIyNnV5QXM4NXBRakZvMlRnTWlwQnZWdEE0UURKcklUR0RxN1VNWDBjMFhlaGI4UUlwUjdERFhZT1lFUUpnejBMSU91Skx3QzhOVU90MUxUMTM2bS1aQk52LXdGUE9XUzJPYzZscmhoMHRFWUZLUkpkS2lrWnFqazF5c0IyV0o4RWxSYXc?oc=5",
-   "source": "Notícias Agrícolas",
-   "published": "2026-12-18T19:01:33+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Câmbio",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Euro cai pela 8ª semana ante dólar; Peru prevê inflação de 6,8%",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTDctQzR4anBNbVRDcmVUMVpHQmNPT3JjZzdSOGVQTHdVb1lNWnlmT2M4N0I5enl2MjNfWmk2Y3IxUFVnd05TYWhUMFU4ZVJ0dkF5UDY5dEtEWnNhOWpaQW5FTktDVXE4c0lTNFdral9rcVdGbkpiSk1EVkhNN3o1MVY3aGh2UFdZZXFmRW9FeWMtMVZNeDZBb3g1eFB1R1VmTEZKUG9fVU5SR0ZVcnhMVko5QzFEdnBQdGNwS2x1R3RPYnA5UEY2ZWVn?oc=5",
-   "source": "Gazeta do Povo",
-   "published": "2026-12-18T18:46:00+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "acoes",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa recua 0,22% hoje; PMAM3 sobe 9,1% e CSED3 cai 7,6% na B3",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnhnUFNmWHJCakJLZV9mcmE3dkt3RW9EdnhyQ1FkOHhIelRlY3NVaTlrTWxrNk1IeHd2Um4xYkhadjR4R1RkYlE3WVhVSVJYbTdaekZoNWZ6S0Uxb1Y2bVZqaC15MDM0eG9tbGdQdGpwWHlUanBPZmVBUWNvdmJzamk5RktpTjZnRVhQYzR3aTluV0VkckpWMEIzaEY?oc=5",
-   "source": "Visno Invest",
-   "published": "2026-12-18T18:40:45+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Empresas",
-   "assets": [
-    "acoes"
-   ]
-  },
-  {
-   "title": "Ibovespa Hoje Ao Vivo: Bolsa tem leve recuo; PETR4 sobe e VALE3 cai",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXFXYzBNLVhRZmlYaXBTX1h1ajItOExwWDc5X2lNU3lzeTFRQXVsRVo0WDBrRGQ3Sk5uUFlTQ0g5U2RQSWU0NmlZNnlrLWktMWQ4azAxeVhUdTZ5NG1TUFBLemptcjBVeG8tcGdrQTRtUHRyTDJQV0FQMU5NM3UyZHVoMmRfcHhVMkZJSkFNVQ?oc=5",
+   "title": "CDBs superam R$ 3 trilhões e já concentram 30% da renda fixa na B3",
+   "link": "https://www.infomoney.com.br/onde-investir/cdbs-3-trilhoes-renda-fixa-b3/",
    "source": "InfoMoney",
-   "published": "2026-12-18T18:38:44+00:00",
+   "published": "2026-12-21T17:18:17+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2026/12/Moedas-douradas-em-ascensao.jpg?fit=300%2C169&quality=70&strip=all",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa sobe com bom humor externo com IA e petróleo, mas minério limita - Suno",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOak9wLU5NMW5ERXRFNW10SjdMNmlNV2dLOHhfeXJXSTRRd0t2c3V0RW1sQ1lnQ1RJNy1tRjdjaElaRl9WSUt4WWF1RDhiczlkWU9JU2FLTUR6dnVZQ0RHb0Jsc1ppdFF6V1hQRU42VWVUNFlTcXJYZUI1aFJnNGpER016SjB4cGtGWmVzcjFiTHhPTTlWSzc5bVpoZm1GXzdlM0ZvV2I2bjRFdw?oc=5",
+   "source": "Suno - Investimentos Inteligentes",
+   "published": "2026-12-21T17:15:42+00:00",
    "image": "",
    "sources": 1,
    "category": "Empresas",
@@ -611,35 +342,102 @@
    ]
   },
   {
-   "title": "Dívida pública pode chegar a R$ 11,5 trilhões em 2027, prevê Tesouro Nacional",
-   "link": "https://g1.globo.com/economia/noticia/2026/12/18/divida-publica-pode-chegar-a-r-115-trilhoes-em-2027-preve-tesouro-nacional.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-18T17:57:36+00:00",
-   "image": "https://s2-g1.glbimg.com/BXnF6Ey4B91wTBkZWKVJ_hf5jFA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/K/o/xrGvPGTamDNsxUIUgCsg/orcamento-e-ancora.01-frame-4979.jpeg",
+   "title": "Toffoli valida acordo e adia cobrança CBS e IBS da reforma tributária para março",
+   "link": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/",
+   "source": "InfoMoney",
+   "published": "2026-12-21T17:13:57+00:00",
+   "image": "https://www.infomoney.com.br/wp-content/uploads/2025/09/2025-09-12T143253Z_1_LYNXNPEL8B0NG_RTROPTP_4_POLITICA-JULGAMENTO-BOLSONARO-ATA.jpg?fit=300%2C200&quality=70&strip=all",
    "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "ipca"
-   ]
+   "category": "Governo e fiscal",
+   "assets": []
   },
   {
-   "title": "Tesouro prevê dívida em até R$ 11,5 tri e quer reduzir peso da Selic",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOHlfVGxkVEZDU0pNU3llXzhnTGVoY25wV1V2azEtZ29KaVBfdldNY0dfc3VMTVJMWGFFWlVGM3hUeU93VjJ0N1Atc1JVUVdIc3Vtcm9qLU1LOTZMREZoYmRacm5iVlFEM2xpUHE1ZXpabkJKb3VxMF9Wdmg0dXFPekRuWi1jWmxGbkdrWkk2VVFyeWZVamlCenFURnQ2MllOZ0FyRE9KVmJsYzJmeldDVDRhYVNUb0lIYUdXNGhVWGJFLUlSYWc?oc=5",
-   "source": "UOL Economia",
-   "published": "2026-12-18T17:46:59+00:00",
-   "image": "",
-   "sources": 1,
-   "category": "Juros e inflação",
-   "assets": [
-    "selic",
-    "ipca"
-   ]
-  },
-  {
-   "title": "Ibovespa, dólar e juros futuros têm variações modestas no encerramento da semana",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iMUwxR3BMdlpmQzk3QVBjdXpFeVdkdl9MQVhydy1YT25yOXdNN09xdVhyZWNjMGdZbnZkWmVjT01RYjMwcDFRclhWNXNadmhra0N1X0s2UFJPT2dLaERzV2FvZVVQTG1vd2Q5dy1wQ1RGVEpzajZz?oc=5",
+   "title": "Cobre sobe com suspensão de mina no Chile e dólar mais fraco",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aVkNrSWNvUllDRlQtdjd1WW9sYUVZbW5sZ0h4bFJqQjdlcUU5eE04Ql9MekUtbUItUXI4QlpmbGhhYV9MNFcwaGJxT1NWdjcxc3pudUNRQkxjYUxUeVo0b2QtbTFITGx3OXU0QzU1TmtYWFM1RHpJ?oc=5",
    "source": "TradingView",
-   "published": "2026-12-18T16:53:04+00:00",
+   "published": "2026-12-21T17:13:23+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Arroba brasileira bate recorde em dólar, reduz vantagem frente aos concorrentes, mas segue competitiva",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWGRRZ2dxSHZlXzZPbGw4MXlpV05CMmpULUZ5SVJZb2JBWkNJa2RwODk1dkNYbnNCbTJJaGo0U2Z1dDZWWF9NbU9rVGVrV21ZVFllb2gxYnB5UHNUNTdIbzNjRFlQSFNIZEM4cE5KcWxxU3kwcnNtVmxPRzd2YjVQSHB5N1AwUk9YSU5aZWlaZGZYNVA4VG95bmpHR0hFZkVyQ2NFcnVGTEdmRF9wZXpYOVE2V0FLeXBvdWxyZGhJb3YyWE9lOXAtNmUxc0lBZ2NTY19qeVNGQjdzdHVWM2NYRVh3eWdtazZrVWk0cGlQN0gzeDJw0gH6AUFVX3lxTE5RUWo4dzRyRFFOUlFKbHh5LXpNb2dHdy1paUxja29VMzhpelN6ZXA3UjB0SmZ1aWNRNnJEZkZreHAyUXhTYkRDMUxqb2tRUWJSWEZidEtjbGZGNTlRM2xSOU10NUdRVWU2dklmdGgwQktrTkFqSHBTdFlVMk1VdUI3czVTd1Vsa1R6SlFaQTJPWTFZUnVjTG9LRmlNS25SX2ZaaFJwNVJ5ajU5b2Z2anR5X1o4czMxdFVsZ2lxR3l0X3FxQXFSZmFrLVl5OFA0aE1SYWhkSjlQLXRpaVk5b2xFLW1FbXBla1ZYZGdCRFRKM05DV0xFbllhM2c?oc=5",
+   "source": "Notícias Agrícolas",
+   "published": "2026-12-21T17:07:31+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Toffoli homologa adiamento da reforma tributária para 1º de março de 2027; decisão vai ao plenário do STF",
+   "link": "https://g1.globo.com/economia/noticia/2026/12/21/ministro-dias-toffoli-homologa-adiamento-da-reforma-tributaria.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-21T17:00:12+00:00",
+   "image": "https://s2-g1.glbimg.com/wpX9uL-eXMRdeXvUtG6mg6pSdew=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2023/s/e/sAzBvOROSjNejJw2ZwjA/globo-canal-5-1-34-frame-210017.jpeg",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": []
+  },
+  {
+   "title": "Regulamentação da IA: votação na Câmara é adiada para fevereiro de 2027",
+   "link": "https://g1.globo.com/politica/noticia/2026/12/21/regulamentacao-da-ia-votacao-na-camara-e-adiada-para-fevereiro-de-2027.ghtml",
+   "source": "g1 Economia",
+   "published": "2026-12-21T16:35:49+00:00",
+   "image": "https://s2-g1.glbimg.com/S2OormqJpa5Q9VWl7OstbpQp5Iw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/5/sfyyh5RKivDGA0sHorFg/55714704803-6a8233e4c3-k.jpg",
+   "sources": 1,
+   "category": "Governo e fiscal",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Boletim Cambial (21/12): Euro e Dólar PTAX",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94OTBtUzUtM3NjTGtha05NamRDeV9vNHdyTy1ZV1dfcU9wV1BiQkJhNkI4eVlwenlKVHdBNUtNRTdaenl0TnROanRoMjM1dlVqOWpIN1d1Y3Q?oc=5",
+   "source": "trademap.com.br",
+   "published": "2026-12-21T16:35:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "AZEV3 sobe 21,6% e ONCO3 cai 11,4%; Ibovespa avança 0,8% hoje",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVpMMTE3T1Z3a24yUUtPeW1zMzM5emFmdFJfV0JvRU5rbzZiVGxPeXVtd2k4NDluWHdRVzk1NTZtWGV5X2F3ZVNOS0J4d0MtR2ZQS25TS3FoUjNib2N2ZVF6NHl4cVhBa1RGYmNQczRZc0dPRDhaekRIQkVOSDB5SFJxVVFOVTZEckhXU1Z2VlVZRFNjRlgw?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-21T16:30:46+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Termina hoje! Abra sua conta Nomad com taxa zero na conversão de dólar ou euro",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMnd5LUdiNmtHbGxhVHhFeEdzVm1EOFJyNjlVQVdiT2Y1alU1cjdqVGlSWjZ2cXF3WlNkRU5xN2JjbVNvbFowTVcyazNGVjJZXzNqVHhuQm5VV3ctSG0xRHl1UExxclRTWS1oUXVRekJXX0FhdXJKa3RkSVR4NnNVcFprc09Pdw?oc=5",
+   "source": "Melhores Destinos",
+   "published": "2026-12-21T16:16:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Boletim Focus: previsão para os juros em 2027 cai, apesar da piora nas expectativas de inflação",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMW1zWFk1LTRqNGIwUnVfSlI3aFFUYmoxRjVvSEVhaUNFNXU5THNOQ3huMVVZZVFnelVVRlJPNXdnTExIS3ZIaW03aU1vOUFkNzV0S2xuQnpsRW9ZS0dJcWdWSWJWZG4wbWhhSk10NGFvTER4LW5YYV9ibjZsTFdKc2NoZHVOTWVpUWtITV9LNUU5c1ZuTjB5aHhlaENQTXJCaUo0WGtNWFNNMmYtR0N6NktqTE9qbFBVaUt1THk2c3RYdnhlelR4bmhoaDRqbzZRZXN1V3lOLU1DMF9VbWpqeTFJcnVkaWfSAewBQVVfeXFMT0tSOWVUOWgzNjhBNWhMNElpVGVTME9UV3RzSE9mSmxvWVlZdnNqU3dDWkVFMVZTY3cyVVE1VkZiZXdrWHRBWGhib2pnbWN6OElDcFVPcGpVNUt5cFJ0SjMxU3UzX0hvZW9hMC1WRUpNZ25jQjB3ajJKcGx5cDk2OVQ2Uldfa3lLUEI3NF9nLW1NcGxiaFkzeTNvNWlsaGJublFLTVBvUHM5bk10ZEVBUFFJdkRkdWxPYy1FZ2F5SXNFN2pVZU56TFdXcGVFc1dFOEgwX29RXzJRcGxpMGNQOWU5Wm5qVTFTQmV5dXQ?oc=5",
+   "source": "Estadão",
+   "published": "2026-12-21T15:50:37+00:00",
    "image": "",
    "sources": 1,
    "category": "Juros e inflação",
@@ -650,10 +448,10 @@
    ]
   },
   {
-   "title": "Boletim Cambial (18/12): Euro e Dólar PTAX",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Rb2U4WEZzUVpjdllGMXBHSUl3Y2Z1dDBETkZtQnpCNW5zRThFVnVTWE5QMWpSTG84UHdJZElBaU0yT1JnZzBULTVBV3lvUkhyVUpvQkh6WWw?oc=5",
-   "source": "TradeMap",
-   "published": "2026-12-18T16:40:00+00:00",
+   "title": "Cobre sobe com suspensão das operações de mina chilena e dólar mais fraco",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rQXZuek9XUHYwV01yWmg0UFVnUmwyRkpHNGlJNk8wTUJCQXdUeEUwYm9HcHUwNzU3WHVWcGtiempWU3pVN0RpOEkxWnUwUlJLZHBzd2ptZUc5bm05X0JtcFRiS1VGakduMTVEN05QYmQwM1Z3el93?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-21T15:38:23+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -662,43 +460,97 @@
    ]
   },
   {
-   "title": "Ao lado de Trabuco, Lula diz que ninguém pode gastar mais do que ganha: ‘Se errar no cálculo, quem paga é o povo brasileiro'",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/ao-lado-de-trabuco-lula-diz-que-ninguem-pode-gastar-mais-do-que-ganha-se-errar-no-calculo-quem-paga-e-o-povo-brasileiro.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-18T16:21:14+00:00",
-   "image": "https://s2-g1.glbimg.com/rtR6yby0Npo3oM7WpWeZVResQ0k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/B/4UmzfLQ3GcoxVYlpa3jQ/2026-12-01t143703z-1-lynxmpemb03go-rtroptp-4-brazil-economy-finance-minister.jpg",
-   "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
-  },
-  {
-   "title": "Bolsa brasileira perde R$ 33,5 bi em capital estrangeiro desde as eleições; o que esperar de 2027",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUmVMZjdWV0lDRzM0RFREZnUyQV9ZOFRBdVVzMlVOcmFSR2hlV3BqRnZ5MDNyaXFGVHE4T3laYXpiaV9HZzFpenpWNDNuazE1QlVZbFdhVUJ1YkJGbENPdm5YZkVtcV9lVW1FcWRxaUE5YWNGZFp4RlhmdWNHYjhERG5weHpyNElOeG9mbmR2OVU4MkQtWVFpTWhMUGNjZkRuUXFCVEF0T082bE1vRlB4elBhWWdCTHQ2QWVxVU9FUkx2a0MyODJMSHhVMFlxU192UmpLMDFIbDdUUGhsOVprTkoyZHJaTmR30gHuAUFVX3lxTE4zZ1J4djZwbWgwOV9vb3hSN0dEcVJ1aFJxTXNtb28tYl9lZ3c4VUFBdE5rbmVrVUJQc016Qjh4Tzk5VG1FdkVyZWt0UktHWHhkUmF1NUVhYWJvZXBzc1pxbERaVFN1ZFdvOTZkaGh4UFptbldudmwyYWdnYXZsU3cyR0JjODhqcjZzZ3VxaG5WNlkyU2dQTV9RTWxCblVGRlZ0ZTFOdlE2SkN1UjJ6TEZTbVBPV0JuZEdXQ2czTG94a1EzVEJNd2tFaWg4SEdua1ZET0prTXUwVEJNcVU4ZzNLRG5ISFczZ0l4WEwyZkE?oc=5",
-   "source": "Estadão",
-   "published": "2026-12-18T16:12:17+00:00",
+   "title": "Semana curta tem liquidez baixa, fluxo de saída de fim de ano e avanço nos juros com piora nas projeções de 2027",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbDd0aDU2MTJaTEd1Z1FpdnZsNHJfVHZTRkdCM21IUlluT0d6V0x5SW56d3lraFpCc1B1TkFuVTFQUDZoWTdsdmpKOXNqRGIzTEIyWTBYcFBseVk5MFJJNzgwWGN1cWpTa1ItWEltNGtMdXlFYXhSVUp0Rk5oSjJjRlJra05YajV1Rl9QT3hHTlItWVR0WUgyYk5LeXZUU0tGMFZ1WXFoemhiNFJ0UDliYjNldUdlUmtPUjEyUEdiNVE4QjFLWWhlRVowQkFYNHdOeWZtelZvVmJJMUR3NWtyRUZoRmJlM1hmQVNONElVTVYzMG9rTFF3U1IyTlVRZ9IBjAJBVV95cUxPaktocXpkWC1QTFpiSmhqWkxWMl9aX3hkc3FPdi1lSFJpak5WUnhXd0N6TzNMeGNOVzlYUVVhT0x1OEZmLTZ2ckp2aFJydWN5VUNjVllKcVpVMmQwUnlvUHA5d21jcWVQX1VNYTUtZjQxU3RlbXBuRjg1SVRDTEtjT0dzczgwQ1BYMnJRZXVrQlFKbF9ONkxNc2hoLXVpSWlnMHB4RnZnM3U0SmdYWnFKLXJHbi1RUXFHT0J4Rzk2cHNoZFNsZUhDMy1WZ0cybWxQWTlGN1hjOG51ejFDdm4tY0NtYnl3MHk3ZUl1VnNPRTdNTUd3Y2ZSUWd6VWxPYndWak80UlVLYjF0aVVM?oc=5",
+   "source": "Valor Econômico",
+   "published": "2026-12-21T15:34:00+00:00",
    "image": "",
    "sources": 1,
-   "category": "Geral",
-   "assets": []
+   "category": "Juros e inflação",
+   "assets": [
+    "selic"
+   ]
   },
   {
-   "title": "Tempo real: Ibovespa cai com fiscal e fraqueza de Wall Street; dólar recua",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQY2FINDEtZVA5bUVtYkFfUEUxT0FadW1MZDRFdEwySkFKMXlqOHl4QS13b1N2UTQtTXRodG5vNlpsUEFSRERQa2NsQ3hUekt0NzZGNGVvclFTWDNpYlFyaFpNMDFPSjdkeG9ZQUEyb1ZwUQ?oc=5",
-   "source": "Money Times",
-   "published": "2026-12-18T16:02:00+00:00",
+   "title": "Dólar a 5,67 e Bolsa sobe antes do Natal",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTV9KYUNQcHR0OUFBZkl4WHRjbDRwd1J3QjdwdjBwMVZGWlhRX0VoR3Q3ekdKd1lCUjVYUXpXcVNHdEVlYk8tX0VPUFpWaEs2cTNRSXgtcFprYml3aVMwWjZTUzNzZk5iSHZpaHlzZldxcmJmdFNSaGE3d18weUszQkJYY3AteWJCc0pDSEZGRm85WGdTeVE?oc=5",
+   "source": "Correio do Povo Penedo",
+   "published": "2026-12-21T15:22:05+00:00",
    "image": "",
    "sources": 1,
-   "category": "Governo e fiscal",
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar recua enquanto melhora do apetite por risco impulsiona ações",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lVWFMY1M3c2Vpazd5c3p0NXJGbXM3YV9oRTdTTnBLcVBZZ0tXbHR0WVItQ0IzTkpfZGdTbzVScGVGY0k0ODdxNTBZRVZXb1VSRTFvXzMzMjJDT05jbzJNVnFVaW12azVlOGJ3TXNlSld1dzVsaUk4?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-21T15:09:53+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar abre em alta a R$ 5,67 com cenário fiscal e inflação dos EUA no radar",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODBWZlhvaWM2cFpvb0M2WV9JTEdHTkNPcHdYRzZlMmlsREVXcmdxQjhJN2JGdEwwN25YTGlrYnh3amtKazZwdkhTSFo2aWpDbWFsSERUYTJZdjMxempvWmRJT1dycTFnUFZKQkhSTEFoMVh0ZDhTNkZZRkxKSjU3UVNMaHpuZkJUMVk1S095ckFuYkY5eVZqY29ndEk3YTFVNnFvcTJIb3l0bGo5Q2J5VVVQOEE4cEFfZWxSUWtFXy1YUQ?oc=5",
+   "source": "Diário da Manhã",
+   "published": "2026-12-21T15:09:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
    "assets": [
     "acoes",
     "ipca"
    ]
   },
   {
-   "title": "Dólar ‘casado’ tem leve piora e sinaliza saída de capital nesta sexta",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQODVwcUZRbW5QS1A4VWRGRGFyOFZoS3l2THBsUmpDZl90UmhLb01ySlN1QllIc0JwMGxRdkxyX1FBVEhZTGFaYk1DTnhuZEFqc2RaQ3VaMFlrY2MxZ0czOVk0b3pLTFZ3WHBtTE5yV0ZkOGNwUU9TQllUYXFSM0RXQi0wdVhxbXlyS2Fnb09UZkxVdW5ZU1JlMlJ1U0JOWUl4Zl9EQU44aElnSk9yYnctMVRQWTBDTUs1ZDdxZnh6MlhpVW_SAdIBQVVfeXFMTmV0aFFoT0NaV19haEdzUWJXeTVYZ0dZMmxUUS05Nm90VVhLTnZIbmdHU0JCMkJJcmVxQlpaSTVINGJ6T3J6aXhMdGJLTHk5RXlIbVlWU2VHcVRwcVB2RFk2MUN6aHVOQ0ZCSDl5UjlGWnlHSFhNVHExUWhsa1NLWDlsN0V5VkgwWFB5MWI5elMwN2UyWGNqa3VGRXJxSG5iTHVkMEtkRDQ0YUcyVEdiOVBkWUQxWXp6MThTd3NkUXJJdThPeDZIb0tibGtHNGlfTEJR?oc=5",
-   "source": "Valor Econômico",
-   "published": "2026-12-18T15:58:13+00:00",
+   "title": "Meio-Dia Mercado: O Ibovespa sobe, mas deterioração do Focus para 2027 acende alerta para a trajetória de juros e inflação",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRnJrY1dPQ2JFcHkwdTA4LXJGNVZFTEJaeFBfWnEzM1h4TUpCVnJydzFoUGItbmw3eTY1MWFyRnpTcW1YYk8xS3dEcFJBRFRjamxMS3ZWN180MU5GU0RGMnlaeXFvNDRJVHVXMTlGNUtGQnF3UWxlcFpSOTFScnU3WE5sV2Fwd0FxakpCTmhHdVpiX20wRVJXTjMxcEhaZ0gxZmU2VW03dl9yUjg3U2s3aTN3T0doNjBvSWFGQWk1V1g3MnpHTmEyb1BuRE9sd1dBSXhMRkxmNEhXcVpUYlJIOXpUMGVKOG9FT01RNQ?oc=5",
+   "source": "ADVFN",
+   "published": "2026-12-21T15:07:28+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa Hoje Ao Vivo: Bolsa sobe com exterior e tenta manter os 166 mil pontos",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0hjbnBkZVVHdENlRUFwMHp2anJINW5oWG92SFFzNS1vRktrTTlqM2hkdnl1QkRJTjE5ckd0QWhnaUswY3FrNFQ2ZHRDaXh2MUFjRDVONHNQQVdmUDN1MElzU2E2UWppOExnQjZNTlNBdTZGZmh4ZmxhTlJoTHNyZ0ZVUXRid256WEVrM1dBTQ?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-21T15:06:53+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa em Alta: Bolsa Sobe 1% e Chega a 167 Mil Pontos",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMkwzdG9JUTYtXzBkcTMxM25GZlUzaGcxV1RKYlEwSFlhS012dlFoM21INFpydE85RDgwNzZhSG5penZRTHlHaXlRT25RNk8xUW5IUjZzYUxMYTFBTEFyckhtNjdTa0FvLS1yejgweWoxdTlpZFc2bG1Dd0h1R0VQUF93czJqck5N?oc=5",
+   "source": "Jornal Brasília Capital",
+   "published": "2026-12-21T15:02:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Títulos de empresas brasileiras em dólar pagam o maior prêmio sobre debêntures desde 2023, diz estudo",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWDItWlVYTlZwRWpIQ1d2ZlBYcjcwd2RHOThOajc2Vkk4M183RmMyVkhlcnBQV0dUaHl5akcxWjY5Y3gxRHpFSXBuc1pZQzdMM19qa011ZnBUV0VrVFRkZk1xZ0IwNkt3QW80UVp0VUNjVVdfSjdnbmxFMEprb1FsWXAxR1pMR1hhRGFDVDZRUTkwMl8wN1hkMzRIcFRyNlNSTEthV2xFNUJkZ21RTEZWeDNINFB4N2RyY0xfZERPRWt1WXQzdEVQU0RIREVRbzRCUmc?oc=5",
+   "source": "Money Times",
+   "published": "2026-12-21T15:01:00+00:00",
    "image": "",
    "sources": 1,
    "category": "Câmbio",
@@ -707,24 +559,176 @@
    ]
   },
   {
-   "title": "Lula sanciona lei que amplia incentivos fiscais e beneficia catadores de recicláveis",
-   "link": "https://g1.globo.com/politica/noticia/2026/12/18/lula-sanciona-projeto-de-lei-que-preve-isencao-de-impostos-para-catadores.ghtml",
-   "source": "g1 Economia",
-   "published": "2026-12-18T15:45:25+00:00",
-   "image": "https://s2-g1.glbimg.com/TSy6HI8a2uP1rniz8qz4OfYfsKo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/z/AoddNiSzK1W6xxiNiB0A/55715818163-374057b9cb-k.jpg",
+   "title": "Focus: Mercado aumenta estimativa de inflação e dólar para 2027",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5GMkg4b0lMclZHQkR5ZDdwaDRLYm9jSW1MaEVzLXhLUGVlOWY5RW1tSFRGT3BSTC13WTFPTHVHYlNsT3VDV0VhcmgySmV0a2ZpajZQQmQ3b1FLMm1CTFBYNUlYNTdva0RFUjZVcS04QUwzdjA?oc=5",
+   "source": "Claudio Dantas",
+   "published": "2026-12-21T14:55:00+00:00",
+   "image": "",
    "sources": 1,
-   "category": "Governo e fiscal",
-   "assets": []
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
   },
   {
-   "title": "Salário mínimo deve chegar a R$ 1.743 em 2027",
-   "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-   "source": "Agência Brasil",
-   "published": "2026-12-18T15:43:00+00:00",
-   "image": "https://cdn.jsdelivr.net/gh/sergiosdlima/assets-ebc@1.0.0/abr/assets/images/logo-agenciabrasil.svg",
+   "title": "Ibovespa avança com apetite global por risco, mas minério limita ganhos",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY2RiWHZ1ckhNZVN2ams2TEJ1aDJMRlRNNm1SNWI5Q2tQVHRRR1lRZV9lcFJLbWJ3ODU0OFc3aHVwQkpEOVVfeDFPX1lXeGNsa2tJcmlnUWxjUFlhY3dfaUozV3h3eXR4UU9LRkFneDZIb2ZlODJyZHh2QmFCblV2akc3S016UFQ5VVdnaEFvY18zMnVpLXBnaGpUT0RfOUp2ZlNvQUpVZ3oxYWNCREdaWkcwaTk2NUhYVnBVbzRKWFU2bHhvX2xWMmFn?oc=5",
+   "source": "Tribuna do Sertão",
+   "published": "2026-12-21T14:55:00+00:00",
+   "image": "",
    "sources": 1,
-   "category": "Geral",
-   "assets": []
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa sobe na semana do Natal e tenta recuperar perdas de dezembro",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82X1pFbFQ4XzF6N2pPR1Bubk1GQURJelBaSVd4WnpVUUJMZUwzNENGM1dIOFVucnpRRE5uYWtZXzNqdnBwUVRJQnphWUcxME5uRHRvQk8tV050WHBfR1o0azRrR1RDNnJmaF9J?oc=5",
+   "source": "Exame",
+   "published": "2026-12-21T14:52:26+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa tenta se recuperar antes do Natal, com apoio da PETR4",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZmR5WkxGV2ZmZnI1Nkl4ZHNlSHREWjNNLWgyOGZkaG1zeWs1TG4yZnNKVHdaMGFoVG1vdXdOOGZnTC04Z25NNjdtMDNIcUIzdUdUeDZsNm9pNC1RaWNJUHR0QjdWQnBhRUhzeWpVTG5jVVVBbUF1MElhSlFOVlZXMzZtdGtqa2lQeUptWWRGM3QyZ01SSm0wNE5SOXVWN29QeURtamh4UDMxUdIBrwFBVV95cUxOTngwU18tZDU0RGpTQXlCY1AycUJpU3NveUFLZWVvc3pScTgtMTczTGhZTTlTQ3BoeTJJazd4clphclBiU3FvM193Q2lna3BQdEpqR1FmZ3B0YnZOeUlyMXM2UHdGM29XaW5TTkp2azAwaTZlV0Q3NmRJcnZVRjRWSmNrSWo0bGpWaXRLU240Z2lwR29kVmhsbXozdEpKc21tcHUtbFA5TmRXaWhxRHNF?oc=5",
+   "source": "Investidor10",
+   "published": "2026-12-21T14:50:47+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Ibovespa opera em alta após Focus e impulsionado por ações da Petrobras",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORFE4TTdnRUV3STZfWllhZEFiSGdoUEhJODVEZ05MQ09qZUl3SWdYdHlUMDVVWmlrSTV6M1ZpUDZGb3kyb3JZQ3B4UEQ3ejF1c0JYZkFjeWxHY1U2b1lUSVFzQjJCOWxsWkhDa2NfRWN3eGNqMV8zZXpWWGVvREhRdVVIQnRTbkszODJJanMxaG16SV9WdDlidnVBeXViSTVDRlZmclZR?oc=5",
+   "source": "Metrópoles",
+   "published": "2026-12-21T14:42:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Bonds ou debêntures: quais empresas brasileiras valem mais a pena em dólar e em real?",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUFPZUNtYXRkSE1NX0w4eHVnOEV1WWVsazlOM0xTSHlaeV9kQ25xcTJNbmg4SDNxdXFMWnQwT3lSZ0ItUmh1dVJFTGd2MXVzeGhkemN3NnY3V1Z3Z0FWN0tSMVE2LWZSLWdPc2E4M0N1eUhmaGxCT2pPUVFNT0RQb2xtalQ1OVN6T01DSmlLX3VYNFp4eVJiS1JvVnU3V2NvaVF2eFNkb2hiaG9kbFhucW1UVDdUMDV1V2x5UkFxczNXNW5nWGN5am9uNW5sQQ?oc=5",
+   "source": "Seu Dinheiro",
+   "published": "2026-12-21T14:36:22+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Boletim Focus: veja as novas estimativas para inflação, juros e PIB",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSTBjTHdqVTgtb2RMSWxpVnYxTldsQm1rdnFHSlB0OTM4SWJyMFpqb2h1YlppbXdEX0IxdEZjYWxsbEFtdWdyd05KUHowZjdXWnpaQ3d0MUdKeV85S1Jsa1R2NkYzLWktNTQ5YjIxX05uWkFnaVk5WnJGVllPT0hHdEFzRjJVcDFteXVzRzBrTXVuZ01YT013bk9qN19tRDRJb2FYUDNtONIBrAFBVV95cUxQUUJDQjZOa0tXLUt6VW5JS0RSSEdOa2xNZ0liZ2ZvcExGZmh0d2tFck42WUhzcFE0Sk5KY3lpek5xRTdyV1RRTkg4azZoVThXa25RSkNQMVZUc3p2M1I5NE5MTkxjT3ZvVlJBX1BaRktaZVBLUUs5eXNvTTBGVEd2Z1FzZFpKdDBOSGNoeVczU0tSblA0bXE3ejhZMUV3c1hYc2U1bU5mNTBMYkRz?oc=5",
+   "source": "Jornal do Brasil",
+   "published": "2026-12-21T14:25:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "selic",
+    "ipca"
+   ]
+  },
+  {
+   "title": "AZEV3 sobe 10,3% e Ibovespa avança 0,6% na bolsa nesta sessão",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmhjTFlWb2hfMHBoclhkdnJLZnVoWkc2dEg3RnFMTFE2bFVUakRIUUVneVktRzJydll2V1ZsMTV3bjFqWnlXcjcyZ05FVXVvQmpDSHR1dkJWUHNnS3hiNEpiVThxa1ZwdTZucUNoanc4VG9iVTBJVENCUktGS2trWE5oOTFJeWFIQWMxTV9tY1Zza1VtY0c2clNjcw?oc=5",
+   "source": "Visno Invest",
+   "published": "2026-12-21T14:20:47+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Soja dispara em Chicago e supera US$ 13 por bushel, mas dólar e safra recorde pressionam preços no Brasil",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNWllTFpKYlBYWlVwQmdfQmpSMUpDaDROOWxEOHNSVl9kSUNrRWdxZFhmNy02LWlWZVV6MjJ6Um1Tb19ETm92dHZHLXBUdXowQ25TcGtrdi1tdXRjdXRtRUVjNWN3cmdydU1TSlUxR1hWREoyRDllVTY1TGk2OFJqLUZLNHg2ZlBSMS1JeTFrcm1YVUhPQV9qV2dzSnVtVGlBU2hna0UzWHl5dFpDM0tvMVJzMXI5TTV3dXk2WXlUTk82WTRpQldnLTVHWE9aTnBjaWZ5bko1NV9ReUgycThVZTVIMzVueV9Vd1BpZ1NwaVZsZlRlXzVhZUlZems?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-21T14:20:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Focus eleva projeção do dólar para R$ 5,68 em 2026",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3ZvWDhNOTd3OTJRSVNKc09kVG1NYmI0Y19NWnMtTkN4Q0tpdHhVWlZ6S3d3TWNmYmEyVDRET2lrUG9KTV83V2ZTZm43M0RsaXcwU19xSHNIOVF3Z1MtTm1mUDIzOTgzdk1xNGpOYnQ4SnhVU0lHb2VLVDlSWkJ2Yi1jRnU5eHdXRzdyYndNVm1EXzA0cXFwVnJ3NTZLXzdDSC15czJUVzZ3N28xVjFjbVdB?oc=5",
+   "source": "Jornal de Brasília",
+   "published": "2026-12-21T14:18:53+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Dólar abre em alta após boletim Focus elevar projeção de inflação para 2027",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmV1lMM2FzT2lfb0ZzYkhBR0lsWVR5cDJoNE9VRVhTNmR5X1Z3VDhhazBYLVhlMFE3WWk2cFNRRDRCNW5pZWtNTWNkLUpoSGttTjBBVUExclB5TllOcUpLQlc2U1B1dVNYRzJCckpB?oc=5",
+   "source": "Metrópoles",
+   "published": "2026-12-21T14:13:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Juros e inflação",
+   "assets": [
+    "acoes",
+    "ipca"
+   ]
+  },
+  {
+   "title": "Ibovespa: o que explica início positivo da semana mais curta na bolsa brasileira?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTHBRN2RSSWVFTVVfTGo4MWtTMlQwWmY1WVJsd1ZWQ2tUeFFKZWp4TTdOTVhyRlpFbXB0SkJTNmktaTNiaGI1RXByX3NsdE1oSnBueU04cEZiLVdLeFFkcE1GZXJNbUdSMU9BX014aWY0cHVNSnRzZDVkNjRwSzF1ck85b0VrVUN3b2xteHRhNnhQWC00STZteHhTTEtGZDhOSzdvdTBBQ091cnRmUnJ5VjNXdXRmSXY3REHSAb8BQVVfeXFMTzFSelVwd0ctVE1WUFNBZ0Etbk5LZUkxOVVnQlJMSTQ0WjVKSVJudGJ2S2Z5QWtiWXdJQnBFUEt2V2Zzcmw3VUVTQldLcVhQTl9lOWpfQWZFZFJ0SmtzNk9SdUlQNC01VE1tbUliNzZIWlBmUEV4SUhxM2pVeVdudUlIQ1c3ckhySzJoVlRVdkphTjk5cHBua09fQUs0OUNwV0l5MzVvR0ZvMmRnTUZtT2ctYVVORTVmLUhJUHJWejA?oc=5",
+   "source": "InfoMoney",
+   "published": "2026-12-21T14:06:22+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Europa e futuros dos EUA sobem, e Ibovespa oscila perto dos 165 mil pontos",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ0xOVjdkUG5oWHUyTjV5dF9jaWJaV1ZvMmtUZ3FHREh2WF9DTTZQbngwdk9fNFM4VkFpLThSNFVMTTNkQ2RUODZQMzNVbk5IQWZFd1ZnS05fd1dpN1FaWGdzQnp4dmlVY2xEZ2M3ZmFCMUszalFsNHBwMG1JZXVKMVEwcVEyRDBXNFlPN2pDRTBUOEl0Y2dWN3dIcTZTZktkc3puSWJCdF9pcEFXMUtMN29nQkpETTN1Q2lFNlBZSlcxcVR1TWlFMS1ySzhwM0JrYjRfMkR1WWstVGhQME5FaHBWaw?oc=5",
+   "source": "Portal do Agronegócio",
+   "published": "2026-12-21T14:00:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Empresas",
+   "assets": [
+    "acoes"
+   ]
+  },
+  {
+   "title": "Presente de Natal? Dólar abre a semana a R$ 5,68, bolsa fica estável",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNEY4d2pjbE1UcF9zLXd6SDlvc0c0NUJwcTlYZGMxMUNBdnpPUkVpYlBCTlc0amttYTRrVjZ2ek03RjgzZFZwZkotV0VRczdGSmY5aXVEejBJZ0s1b3FIMUt6VG5LNldnLXlJSU0wQjJfUThQVEI5ZWZqZ0VtZ0o3WVFyc1l5bXV1QzVwQw?oc=5",
+   "source": "Jornal da Orla",
+   "published": "2026-12-21T14:00:00+00:00",
+   "image": "",
+   "sources": 1,
+   "category": "Câmbio",
+   "assets": [
+    "acoes"
+   ]
   }
  ]
 }
